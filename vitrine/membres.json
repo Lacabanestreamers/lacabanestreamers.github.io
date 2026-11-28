@@ -7,10 +7,10 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2423,
-  "followsGagnes30": 618,
+  "heuresLive30": 2337,
+  "followsGagnes30": 597,
   "periode": {
-   "du": "2026-10-29",
+   "du": "2026-10-30",
    "au": "2026-11-28"
   }
  },
@@ -44,7 +44,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 11,
     "jeu": "Crack",
     "titre": "🌈 Moment chill et rigolade avec Gigi✨",
     "depuis": "2026-11-28T14:13:26Z",
@@ -672,7 +672,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 12,
+    "viewers": 11,
     "jeu": "ROB RUN",
     "titre": "Jour 2 dans La SUICIDE SQUAD",
     "depuis": "2026-11-28T20:28:16Z",
@@ -880,13 +880,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 2,
-    "jeu": "Euro Truck Simulator 2",
-    "titre": "Coucou tout le monde, en train de faire du shopping de noël avec les passagers, tout va bien se passer !!!",
-    "depuis": "2026-11-28T19:52:02Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1154,5 +1148,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-28T22:07:38.742Z"
+ "maj": "2026-11-28T23:07:37.960Z"
 }
