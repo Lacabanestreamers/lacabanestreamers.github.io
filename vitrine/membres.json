@@ -44,7 +44,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 17,
+    "viewers": 15,
     "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
     "titre": "🌈 Moment chill et rigolade avec l'OP de LQ✨",
     "depuis": "2026-11-28T14:13:26Z",
@@ -553,7 +553,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Fall Guys",
+    "titre": "SATURDAY NIGHT 🎉 : On fête les 2 ans de stream de @Nysalie_ sur Fall Guys, puis Réact ✨ ! | Multi + React émission & docus YT",
+    "depuis": "2026-11-28T18:59:15Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_laelya_-440x248.jpg"
+   },
    "premierStream": "2025-10-10",
    "succes": [],
    "jeux": [
@@ -633,13 +639,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 11,
-    "jeu": "R.E.P.O.",
-    "titre": "🔞[Drop Perso]  Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-11-28T17:09:05Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1148,5 +1148,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-28T18:50:42.229Z"
+ "maj": "2026-11-28T19:07:36.201Z"
 }
