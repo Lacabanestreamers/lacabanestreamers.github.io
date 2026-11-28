@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2417,
+  "heuresLive30": 2420,
   "followsGagnes30": 618,
   "periode": {
    "du": "2026-10-29",
@@ -553,13 +553,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 10,
-    "jeu": "Fall Guys",
-    "titre": "SATURDAY NIGHT 🎉 : On fête les 2 ans de stream de @Nysalie_ sur Fall Guys, puis Réact ✨ ! | Multi + React émission & docus YT",
-    "depuis": "2026-11-28T18:59:15Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_laelya_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-10-10",
    "succes": [],
    "jeux": [
@@ -677,7 +671,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "ROB RUN",
+    "titre": "Jour 2 dans La SUICIDE SQUAD",
+    "depuis": "2026-11-28T20:28:16Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_luffishgaming-440x248.jpg"
+   },
    "premierStream": "2017-03-05",
    "succes": [
     {
@@ -1154,5 +1154,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-28T20:07:35.712Z"
+ "maj": "2026-11-28T21:07:35.658Z"
 }
