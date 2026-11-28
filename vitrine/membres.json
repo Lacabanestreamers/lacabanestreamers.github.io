@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2420,
+  "heuresLive30": 2423,
   "followsGagnes30": 618,
   "periode": {
    "du": "2026-10-29",
@@ -44,7 +44,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
+    "viewers": 10,
     "jeu": "Crack",
     "titre": "🌈 Moment chill et rigolade avec Gigi✨",
     "depuis": "2026-11-28T14:13:26Z",
@@ -672,7 +672,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 8,
+    "viewers": 12,
     "jeu": "ROB RUN",
     "titre": "Jour 2 dans La SUICIDE SQUAD",
     "depuis": "2026-11-28T20:28:16Z",
@@ -1154,5 +1154,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-28T21:07:35.658Z"
+ "maj": "2026-11-28T22:07:38.742Z"
 }
