@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2410,
+  "heuresLive30": 2412,
   "followsGagnes30": 616,
   "periode": {
    "du": "2026-10-29",
@@ -44,7 +44,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 15,
+    "viewers": 14,
     "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
     "titre": "🌈 Moment chill et rigolade avec l'OP de LQ✨",
     "depuis": "2026-11-28T14:13:26Z",
@@ -633,7 +633,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 10,
+    "jeu": "R.E.P.O.",
+    "titre": "🔞[Drop Perso]  Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-11-28T17:09:05Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1034,9 +1040,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 10,
-    "jeu": "Safari-TV",
-    "titre": "Session Tests en multi! Safari TV! #keymailer #SafariTV",
+    "viewers": 12,
+    "jeu": "Dumpster Gang",
+    "titre": "Session Tests en multi! Dumpster Gang, les ratons laveurs en furie!",
     "depuis": "2026-11-28T12:49:55Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1148,5 +1154,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-28T17:07:37.358Z"
+ "maj": "2026-11-28T18:07:37.999Z"
 }
