@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2415,
+  "heuresLive30": 2417,
   "followsGagnes30": 618,
   "periode": {
    "du": "2026-10-29",
@@ -44,9 +44,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 15,
-    "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
-    "titre": "🌈 Moment chill et rigolade avec l'OP de LQ✨",
+    "viewers": 13,
+    "jeu": "Crack",
+    "titre": "🌈 Moment chill et rigolade avec Gigi✨",
     "depuis": "2026-11-28T14:13:26Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
    },
@@ -554,7 +554,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 4,
+    "viewers": 10,
     "jeu": "Fall Guys",
     "titre": "SATURDAY NIGHT 🎉 : On fête les 2 ans de stream de @Nysalie_ sur Fall Guys, puis Réact ✨ ! | Multi + React émission & docus YT",
     "depuis": "2026-11-28T18:59:15Z",
@@ -880,7 +880,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Euro Truck Simulator 2",
+    "titre": "Coucou tout le monde, en train de faire du shopping de noël avec les passagers, tout va bien se passer !!!",
+    "depuis": "2026-11-28T19:52:02Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1148,5 +1154,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-28T19:07:36.201Z"
+ "maj": "2026-11-28T20:07:35.712Z"
 }
