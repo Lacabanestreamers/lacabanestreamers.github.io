@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2405,
+  "heuresLive30": 2410,
   "followsGagnes30": 616,
   "periode": {
    "du": "2026-10-29",
@@ -44,9 +44,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
-    "jeu": "Maquette",
-    "titre": "🌈 Moment chill et rigolade on continue les maquette de Noel✨",
+    "viewers": 15,
+    "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
+    "titre": "🌈 Moment chill et rigolade avec l'OP de LQ✨",
     "depuis": "2026-11-28T14:13:26Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
    },
@@ -373,13 +373,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-09",
-   "live": {
-    "viewers": 2,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "[FR] [DDV] 🔴 LIVE | DISNEY DREAMLIGHT VALLEY 🌸✨ GRAND NETTOYAGE DE LA VALLÉE 🧹 + SUITE DE LA NOUVELLE DLC ! 💖🏰",
-    "depuis": "2026-11-28T12:34:27Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evodp-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-10",
    "succes": [
     {
@@ -424,13 +418,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 5,
-    "jeu": "Safari-TV",
-    "titre": "On a plein de démos à tester avec @sakkiel ! Rejoignez nous! <3 (!ttc/!commandes) - clefs obtenues via keymailer",
-    "depuis": "2026-11-28T12:50:19Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -868,13 +856,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 10,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "[FR] DE RETOUR ! Est-ce qu'on termine le DLC The Keepsake Sea aujourd'hui ? 🧜‍♀️🪸 | Disney Dreamlight Valley | !discord !commandes",
-    "depuis": "2026-11-28T13:00:18Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-15",
    "succes": [],
    "jeux": [
@@ -1052,7 +1034,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 8,
+    "viewers": 10,
     "jeu": "Safari-TV",
     "titre": "Session Tests en multi! Safari TV! #keymailer #SafariTV",
     "depuis": "2026-11-28T12:49:55Z",
@@ -1166,5 +1148,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-28T16:07:36.138Z"
+ "maj": "2026-11-28T17:07:37.358Z"
 }
