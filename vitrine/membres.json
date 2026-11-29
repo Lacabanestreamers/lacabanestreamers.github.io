@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2350,
+  "heuresLive30": 2351,
   "followsGagnes30": 604,
   "periode": {
    "du": "2026-10-30",
@@ -843,7 +843,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
+    "viewers": 7,
     "jeu": "Art",
     "titre": "[FR] Matinée Chill : on continue le colo d'Hiver 🪾🌨️ | Coloriage Mystères | !discord !commandes",
     "depuis": "2026-11-29T08:00:42Z",
@@ -1134,5 +1134,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-29T08:37:20.522Z"
+ "maj": "2026-11-29T09:07:35.980Z"
 }
