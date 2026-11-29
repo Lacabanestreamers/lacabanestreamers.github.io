@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2339,
+  "heuresLive30": 2341,
   "followsGagnes30": 597,
   "periode": {
    "du": "2026-10-30",
@@ -568,7 +568,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 2,
+    "viewers": 1,
     "jeu": "Grand Theft Auto VI",
     "titre": "🏙️GTA 6 On continue l'aventure  !!!! 👀",
     "depuis": "2026-11-28T23:07:51Z",
@@ -672,7 +672,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 11,
+    "viewers": 20,
     "jeu": "ROB RUN",
     "titre": "Jour 2 dans La SUICIDE SQUAD",
     "depuis": "2026-11-28T20:28:16Z",
@@ -1148,5 +1148,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-29T00:07:36.089Z"
+ "maj": "2026-11-29T00:27:55.462Z"
 }
