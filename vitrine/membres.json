@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2376,
+  "heuresLive30": 2379,
   "followsGagnes30": 607,
   "periode": {
    "du": "2026-10-30",
@@ -406,13 +406,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 20,
-    "jeu": "The Artful Escape",
-    "titre": "Live chill du dimanche - Découverte de jeu One shot dans l'univers de la musique ! <3 (!ttc/!commandes)",
-    "depuis": "2026-11-29T15:20:53Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -539,7 +533,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 14,
+    "jeu": "Just Chatting",
+    "titre": "RÉACT CHILL🍿 : Les couples vont-ils se dire OUI ou NON ce soir💍?! - 90 Day Fiancé / 3 mois pour se marier | React émission TV & docus YT",
+    "depuis": "2026-11-29T19:41:19Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_laelya_-440x248.jpg"
+   },
    "premierStream": "2025-10-10",
    "succes": [],
    "jeux": [
@@ -861,7 +861,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "",
     "titre": "Coucou tout le monde,  en livraison sur la neige !!!",
     "depuis": "2026-11-29T18:47:25Z",
@@ -1026,7 +1026,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 9,
+    "viewers": 14,
     "jeu": "Art",
     "titre": "Dimanche pyjama, on dessine un peu avant de jouer <3",
     "depuis": "2026-11-29T11:35:18Z",
@@ -1140,5 +1140,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-29T19:07:36.788Z"
+ "maj": "2026-11-29T20:07:36.354Z"
 }
