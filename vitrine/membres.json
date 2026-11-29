@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2362,
+  "heuresLive30": 2365,
   "followsGagnes30": 605,
   "periode": {
    "du": "2026-10-30",
@@ -553,7 +553,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Grand Theft Auto VI",
+    "titre": "🏙️GTA 6 On continue l'aventure  !!!! 👀",
+    "depuis": "2026-11-29T14:41:52Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [],
    "jeux": [
@@ -764,7 +770,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "Poppy Playtime: Chapter 4 - Safe Haven",
     "titre": "POPPY PLAYTIME // Dimanche horreur avec le chapitre 4 de Poppy,  Objectif 160 MimiFollows ??  !discord !regles !don",
     "depuis": "2026-11-29T12:32:04Z",
@@ -860,13 +866,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 5,
-    "jeu": "World of Warcraft",
-    "titre": "Coucou tout le monde, je reprend lon aventure avec ma démos !!!",
-    "depuis": "2026-11-29T11:03:20Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1026,7 +1026,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 14,
+    "viewers": 15,
     "jeu": "Art",
     "titre": "Dimanche pyjama, on dessine un peu avant de jouer <3",
     "depuis": "2026-11-29T11:35:18Z",
@@ -1140,5 +1140,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-29T14:07:35.463Z"
+ "maj": "2026-11-29T15:07:34.861Z"
 }
