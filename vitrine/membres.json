@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2347,
+  "heuresLive30": 2348,
   "followsGagnes30": 597,
   "periode": {
    "du": "2026-10-30",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 8,
+    "viewers": 7,
     "jeu": "Fortnite",
     "titre": "Fortnite /PS5",
     "depuis": "2026-11-29T01:56:55Z",
@@ -1129,5 +1129,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-29T03:07:33.978Z"
+ "maj": "2026-11-29T04:07:36.030Z"
 }
