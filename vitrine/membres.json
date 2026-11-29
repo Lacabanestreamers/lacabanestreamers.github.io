@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2379,
+  "heuresLive30": 2382,
   "followsGagnes30": 607,
   "periode": {
    "du": "2026-10-30",
@@ -534,7 +534,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 14,
+    "viewers": 23,
     "jeu": "Just Chatting",
     "titre": "RÉACT CHILL🍿 : Les couples vont-ils se dire OUI ou NON ce soir💍?! - 90 Day Fiancé / 3 mois pour se marier | React émission TV & docus YT",
     "depuis": "2026-11-29T19:41:19Z",
@@ -1025,13 +1025,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 14,
-    "jeu": "Art",
-    "titre": "Dimanche pyjama, on dessine un peu avant de jouer <3",
-    "depuis": "2026-11-29T11:35:18Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1140,5 +1134,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-29T20:07:36.354Z"
+ "maj": "2026-11-29T21:07:36.724Z"
 }
