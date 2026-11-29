@@ -24,7 +24,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Games + Demos",
+    "titre": "Ghostbusters Spirits Unleashed /PS5",
+    "depuis": "2026-11-29T00:50:10Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -672,7 +678,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 20,
+    "viewers": 10,
     "jeu": "ROB RUN",
     "titre": "Jour 2 dans La SUICIDE SQUAD",
     "depuis": "2026-11-28T20:28:16Z",
@@ -1148,5 +1154,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-29T00:27:55.462Z"
+ "maj": "2026-11-29T01:07:34.941Z"
 }
