@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2359,
+  "heuresLive30": 2362,
   "followsGagnes30": 605,
   "periode": {
    "du": "2026-10-30",
@@ -764,7 +764,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "Poppy Playtime: Chapter 4 - Safe Haven",
     "titre": "POPPY PLAYTIME // Dimanche horreur avec le chapitre 4 de Poppy,  Objectif 160 MimiFollows ??  !discord !regles !don",
     "depuis": "2026-11-29T12:32:04Z",
@@ -861,7 +861,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "World of Warcraft",
     "titre": "Coucou tout le monde, je reprend lon aventure avec ma démos !!!",
     "depuis": "2026-11-29T11:03:20Z",
@@ -1026,7 +1026,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 17,
+    "viewers": 14,
     "jeu": "Art",
     "titre": "Dimanche pyjama, on dessine un peu avant de jouer <3",
     "depuis": "2026-11-29T11:35:18Z",
@@ -1049,8 +1049,8 @@
     "Loftia",
     "Grand Theft Auto VI",
     "Milki Delivery",
-    "Invokyr",
-    "Games + Demos"
+    "Art",
+    "Invokyr"
    ],
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/BlushingDelightfulStarlingPrimeMe-xTbXLKIvnOhaP7Rt",
@@ -1140,5 +1140,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-29T13:07:35.668Z"
+ "maj": "2026-11-29T14:07:35.463Z"
 }
