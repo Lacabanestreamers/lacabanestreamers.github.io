@@ -7,8 +7,8 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2374,
-  "followsGagnes30": 605,
+  "heuresLive30": 2376,
+  "followsGagnes30": 607,
   "periode": {
    "du": "2026-10-30",
    "au": "2026-11-29"
@@ -407,7 +407,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 14,
+    "viewers": 20,
     "jeu": "The Artful Escape",
     "titre": "Live chill du dimanche - Découverte de jeu One shot dans l'univers de la musique ! <3 (!ttc/!commandes)",
     "depuis": "2026-11-29T15:20:53Z",
@@ -860,7 +860,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "",
+    "titre": "Coucou tout le monde,  en livraison sur la neige !!!",
+    "depuis": "2026-11-29T18:47:25Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1020,7 +1026,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 16,
+    "viewers": 9,
     "jeu": "Art",
     "titre": "Dimanche pyjama, on dessine un peu avant de jouer <3",
     "depuis": "2026-11-29T11:35:18Z",
@@ -1134,5 +1140,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-29T18:07:37.469Z"
+ "maj": "2026-11-29T19:07:36.788Z"
 }
