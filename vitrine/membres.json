@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2316,
+  "heuresLive30": 2319,
   "followsGagnes30": 583,
   "periode": {
    "du": "2026-10-31",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 4,
+    "viewers": 9,
     "jeu": "Rocket League",
     "titre": "Rocket League/PS5",
     "depuis": "2026-11-29T23:03:19Z",
@@ -540,7 +540,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 18,
+    "viewers": 15,
     "jeu": "Just Chatting",
     "titre": "RÉACT CHILL🍿 : Les couples vont-ils se dire OUI ou NON ce soir💍?! - 90 Day Fiancé / 3 mois pour se marier | React émission TV & docus YT",
     "depuis": "2026-11-29T19:41:19Z",
@@ -566,7 +566,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 6,
+    "viewers": 4,
     "jeu": "Games + Demos",
     "titre": "Je test pour voir  !!!! 👀",
     "depuis": "2026-11-29T22:04:42Z",
@@ -1140,5 +1140,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-29T23:07:33.355Z"
+ "maj": "2026-11-29T23:58:37.596Z"
 }
