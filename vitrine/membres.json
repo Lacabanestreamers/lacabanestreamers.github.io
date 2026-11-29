@@ -7,8 +7,8 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2355,
-  "followsGagnes30": 604,
+  "heuresLive30": 2357,
+  "followsGagnes30": 605,
   "periode": {
    "du": "2026-10-30",
    "au": "2026-11-29"
@@ -836,13 +836,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 11,
-    "jeu": "Art",
-    "titre": "[FR] Matinée Chill : on continue le colo d'Hiver 🪾🌨️ | Coloriage Mystères | !discord !commandes",
-    "depuis": "2026-11-29T08:00:42Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-15",
    "succes": [],
    "jeux": [
@@ -1025,7 +1019,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 10,
+    "jeu": "Art",
+    "titre": "Dimanche pyjama, on dessine un peu avant de jouer <3",
+    "depuis": "2026-11-29T11:35:18Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1134,5 +1134,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-29T11:07:40.264Z"
+ "maj": "2026-11-29T12:07:36.715Z"
 }
