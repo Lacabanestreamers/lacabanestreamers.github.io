@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2382,
+  "heuresLive30": 2384,
   "followsGagnes30": 607,
   "periode": {
    "du": "2026-10-30",
@@ -534,7 +534,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 23,
+    "viewers": 16,
     "jeu": "Just Chatting",
     "titre": "RÉACT CHILL🍿 : Les couples vont-ils se dire OUI ou NON ce soir💍?! - 90 Day Fiancé / 3 mois pour se marier | React émission TV & docus YT",
     "depuis": "2026-11-29T19:41:19Z",
@@ -559,7 +559,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Games + Demos",
+    "titre": "Je test pour voir  !!!! 👀",
+    "depuis": "2026-11-29T22:04:42Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [],
    "jeux": [
@@ -860,13 +866,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 4,
-    "jeu": "",
-    "titre": "Coucou tout le monde,  en livraison sur la neige !!!",
-    "depuis": "2026-11-29T18:47:25Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1134,5 +1134,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-29T21:07:36.724Z"
+ "maj": "2026-11-29T22:07:36.383Z"
 }
