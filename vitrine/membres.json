@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2328,
+  "heuresLive30": 2333,
   "followsGagnes30": 590,
   "periode": {
    "du": "2026-10-31",
@@ -440,7 +440,7 @@
    "staff": false,
    "depuis": "2026-10-11",
    "live": {
-    "viewers": 8,
+    "viewers": 7,
     "jeu": "Dressmaker (2026)",
     "titre": "Mes 3 C : Café, Couture et Chill 👗🪡  !commandes",
     "depuis": "2026-11-30T09:47:34Z",
@@ -613,7 +613,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
+    "viewers": 7,
     "jeu": "FINAL FANTASY XVI",
     "titre": "🔞[⛄Badge de noël⛄]  Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-11-30T08:35:08Z",
@@ -744,7 +744,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 1,
+    "viewers": 3,
     "jeu": "Planet Crafter",
     "titre": "Vous pensez que pisser dusse ça aide",
     "depuis": "2026-11-30T09:32:27Z",
@@ -762,7 +762,8 @@
     "Slime Rancher 2",
     "Slime Rancher",
     "PowerWash Simulator",
-    "Kingdom Hearts Birth by Sleep"
+    "Kingdom Hearts Birth by Sleep",
+    "Planet Crafter"
    ],
    "clip": null
   },
@@ -807,13 +808,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 2,
-    "jeu": "Minecraft",
-    "titre": "Objectif : faire des potions",
-    "depuis": "2026-11-30T07:50:34Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_morganokonrin-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-12-03",
    "succes": [],
    "jeux": [
@@ -990,13 +985,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-21",
-   "live": {
-    "viewers": 2,
-    "jeu": "Cat Chaos Tidy Up",
-    "titre": "Cats Chaos on range les pitits chats",
-    "depuis": "2026-11-30T09:43:12Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rggk_obelix_14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-08-22",
    "succes": [],
    "jeux": [
@@ -1142,5 +1131,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-30T10:07:34.381Z"
+ "maj": "2026-11-30T11:07:41.358Z"
 }
