@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2361,
+  "heuresLive30": 2365,
   "followsGagnes30": 592,
   "periode": {
    "du": "2026-10-31",
@@ -362,7 +362,7 @@
    "staff": false,
    "depuis": "2026-10-09",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "Hogwarts Legacy",
     "titre": "[FR] [HL] HOGWARTS LEGACY : ON PART À LA DÉCOUVERTE DES SECRETS DE POUDLARD ! 🏰⚡",
     "depuis": "2026-11-30T15:15:59Z",
@@ -613,7 +613,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
+    "viewers": 15,
     "jeu": "R.E.P.O.",
     "titre": "🔞[⛄Badge de noël⛄]  Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-11-30T13:25:23Z",
@@ -696,7 +696,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Phasmophobia",
+    "titre": "La chasse est ouverte ! - !lurk !discord ft @calo_vt @shama_as",
+    "depuis": "2026-11-30T16:30:39Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lylu_live-440x248.jpg"
+   },
    "premierStream": "2025-10-29",
    "succes": [],
    "jeux": [
@@ -842,7 +848,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "[FR] Début de semaine ensemble, fin du DLC 🧜‍♀️🐚 | Disney Dreamlight Valley | !discord !commandes",
+    "depuis": "2026-11-30T17:00:11Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
+   },
    "premierStream": "2025-01-15",
    "succes": [],
    "jeux": [
@@ -880,7 +892,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 5,
     "jeu": "The Legend of Zelda: Ocarina of Time",
     "titre": "On chill mais on oublie pas de taper taper Ganon ✨  [!bs !fortune !insta !discord ]",
     "depuis": "2026-11-30T14:02:20Z",
@@ -1024,9 +1036,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 23,
-    "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
-    "titre": "On range des parfums! (opé Lightquest)",
+    "viewers": 26,
+    "jeu": "Sam, We Talked About This",
+    "titre": "On découvre Sam we talked about this! #samwetalkedaboutthis #Keymailer",
     "depuis": "2026-11-30T12:52:14Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1138,5 +1150,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-30T16:07:41.590Z"
+ "maj": "2026-11-30T17:07:37.888Z"
 }
