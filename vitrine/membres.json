@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2388,
+  "heuresLive30": 2395,
   "followsGagnes30": 601,
   "periode": {
    "du": "2026-10-31",
@@ -145,7 +145,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 9,
     "jeu": "VALORANT",
     "titre": "On monte en Silver 2 ou on redescent en Bronze 3",
     "depuis": "2026-11-30T18:20:42Z",
@@ -284,7 +284,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 3,
+    "viewers": 7,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27) Operation plats !",
     "depuis": "2026-11-30T19:27:54Z",
@@ -299,8 +299,8 @@
     }
    ],
    "jeux": [
-    "FINAL FANTASY XIV ONLINE",
     "Warframe",
+    "FINAL FANTASY XIV ONLINE",
     "Lies of P",
     "ARKNIGHTS: ENDFIELD",
     "Overwatch"
@@ -349,7 +349,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 12,
     "jeu": "Disney Dreamlight Valley",
     "titre": "✨ DisneyDreamlight Valley 💛| Chill & détente ensemble 💖",
     "depuis": "2026-11-30T20:15:43Z",
@@ -835,7 +835,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
+    "viewers": 6,
     "jeu": "Powder Park",
     "titre": "[FR] ~ Lundécouverte - Powder Park - Demo ~",
     "depuis": "2026-11-30T19:55:43Z",
@@ -848,7 +848,7 @@
     "PUMPKIN PANIC",
     "Just Chatting",
     "What Remains of Edith Finch",
-    "Psalm 2"
+    "Powder Park"
    ],
    "clip": null
   },
@@ -986,7 +986,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
+    "viewers": 6,
     "jeu": "World of Warcraft",
     "titre": "[DROP ✅] A la poursuite des dj ! tu viens groupir ? !discord",
     "depuis": "2026-11-30T18:47:54Z",
@@ -1157,5 +1157,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-30T21:07:35.186Z"
+ "maj": "2026-11-30T21:13:56.753Z"
 }
