@@ -539,13 +539,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 15,
-    "jeu": "Just Chatting",
-    "titre": "RÉACT CHILL🍿 : Les couples vont-ils se dire OUI ou NON ce soir💍?! - 90 Day Fiancé / 3 mois pour se marier | React émission TV & docus YT",
-    "depuis": "2026-11-29T19:41:19Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_laelya_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-10-10",
    "succes": [],
    "jeux": [
@@ -1140,5 +1134,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-29T23:58:37.596Z"
+ "maj": "2026-11-30T00:07:39.546Z"
 }
