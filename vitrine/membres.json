@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2365,
+  "heuresLive30": 2371,
   "followsGagnes30": 592,
   "periode": {
    "du": "2026-10-31",
@@ -361,13 +361,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-09",
-   "live": {
-    "viewers": 3,
-    "jeu": "Hogwarts Legacy",
-    "titre": "[FR] [HL] HOGWARTS LEGACY : ON PART À LA DÉCOUVERTE DES SECRETS DE POUDLARD ! 🏰⚡",
-    "depuis": "2026-11-30T15:15:59Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evodp-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-10",
    "succes": [
     {
@@ -613,7 +607,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 15,
+    "viewers": 11,
     "jeu": "R.E.P.O.",
     "titre": "🔞[⛄Badge de noël⛄]  Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-11-30T13:25:23Z",
@@ -697,7 +691,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 3,
+    "viewers": 7,
     "jeu": "Phasmophobia",
     "titre": "La chasse est ouverte ! - !lurk !discord ft @calo_vt @shama_as",
     "depuis": "2026-11-30T16:30:39Z",
@@ -849,7 +843,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
+    "viewers": 9,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Début de semaine ensemble, fin du DLC 🧜‍♀️🐚 | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-11-30T17:00:11Z",
@@ -892,7 +886,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
+    "viewers": 10,
     "jeu": "The Legend of Zelda: Ocarina of Time",
     "titre": "On chill mais on oublie pas de taper taper Ganon ✨  [!bs !fortune !insta !discord ]",
     "depuis": "2026-11-30T14:02:20Z",
@@ -1036,7 +1030,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 26,
+    "viewers": 24,
     "jeu": "Sam, We Talked About This",
     "titre": "On découvre Sam we talked about this! #samwetalkedaboutthis #Keymailer",
     "depuis": "2026-11-30T12:52:14Z",
@@ -1150,5 +1144,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-30T17:07:37.888Z"
+ "maj": "2026-11-30T18:07:40.518Z"
 }
