@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2336,
+  "heuresLive30": 2339,
   "followsGagnes30": 592,
   "periode": {
    "du": "2026-10-31",
@@ -221,7 +221,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 6,
     "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
     "titre": "🧴 Ranger 3 240 parfums, qu'est-ce qui pourrait mal tourner ? ✨ ft @galyssiane ( Opération commerciale par LQ)",
     "depuis": "2026-11-30T11:55:20Z",
@@ -367,7 +367,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-09",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Hogwarts Legacy",
+    "titre": "[FR] [HL] HOGWARTS LEGACY : ON PART À LA DÉCOUVERTE DES SECRETS DE POUDLARD ! 🏰⚡",
+    "depuis": "2026-11-30T12:37:03Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evodp-440x248.jpg"
+   },
    "premierStream": "2024-08-10",
    "succes": [
     {
@@ -413,7 +419,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 14,
     "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
     "titre": "OP Lightquest : Du cabinet de curiosités au poulailler parfumé ! avec @chezelodie (!ttc/!commandes)",
     "depuis": "2026-11-30T11:50:35Z",
@@ -866,7 +872,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "World of Warcraft",
+    "titre": "Coucou tout le monde,  je reprend ma ballade avec Ultra Verte ma démos !!!",
+    "depuis": "2026-11-30T12:58:22Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1005,7 +1017,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-16",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "GRAIN ROT",
+    "titre": "Rinka la petite étincelle dans un robot de bois :3",
+    "depuis": "2026-11-30T12:16:31Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinka_henbyou-440x248.jpg"
+   },
    "premierStream": "2025-06-23",
    "succes": [],
    "jeux": [
@@ -1022,7 +1040,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
+    "titre": "On range des parfums! (opé Lightquest)",
+    "depuis": "2026-11-30T12:52:14Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1131,5 +1155,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-30T12:07:35.564Z"
+ "maj": "2026-11-30T13:07:35.462Z"
 }
