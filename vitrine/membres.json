@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2319,
+  "heuresLive30": 2321,
   "followsGagnes30": 583,
   "periode": {
    "du": "2026-10-31",
@@ -25,10 +25,10 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 9,
-    "jeu": "Rocket League",
-    "titre": "Rocket League/PS5",
-    "depuis": "2026-11-29T23:03:19Z",
+    "viewers": 6,
+    "jeu": "Uncharted: Drake's Fortune",
+    "titre": "Uncharted collection/PS4",
+    "depuis": "2026-11-30T00:37:28Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
    },
    "premierStream": null,
@@ -559,13 +559,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 4,
-    "jeu": "Games + Demos",
-    "titre": "Je test pour voir  !!!! 👀",
-    "depuis": "2026-11-29T22:04:42Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [],
    "jeux": [
@@ -573,7 +567,7 @@
     "Grand Theft Auto VI",
     "Fortnite",
     "League of Legends",
-    "Just Chatting"
+    "Games + Demos"
    ],
    "clip": {
     "url": "https://www.twitch.tv/lagonbleu_976/clip/AmorphousSpeedyLorisShadyLulu-fu6Jo969fd7HCGF5",
@@ -1134,5 +1128,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-30T00:07:39.546Z"
+ "maj": "2026-11-30T01:07:35.929Z"
 }
