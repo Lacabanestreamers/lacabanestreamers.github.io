@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2323,
+  "heuresLive30": 2324,
   "followsGagnes30": 583,
   "periode": {
    "du": "2026-10-31",
@@ -24,13 +24,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": {
-    "viewers": 10,
-    "jeu": "Uncharted: Drake's Fortune",
-    "titre": "Uncharted collection/PS4",
-    "depuis": "2026-11-30T00:37:28Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1121,5 +1115,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-30T03:07:35.221Z"
+ "maj": "2026-11-30T04:07:33.662Z"
 }
