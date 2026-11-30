@@ -8,10 +8,10 @@
   "affilies": 41,
   "nouveaux30": 3,
   "heuresLive30": 2324,
-  "followsGagnes30": 583,
+  "followsGagnes30": 590,
   "periode": {
    "du": "2026-10-31",
-   "au": "2026-11-29"
+   "au": "2026-11-30"
   }
  },
  "agenda": [],
@@ -240,8 +240,8 @@
     }
    ],
    "jeux": [
-    "Special Events",
     "Planet Zoo 2",
+    "Special Events",
     "Disney Dreamlight Valley",
     "Dispatch",
     "Invokyr"
@@ -495,8 +495,8 @@
    "succes": [],
    "jeux": [
     "Stardew Valley",
-    "DEVOUR",
     "Leaf it Alone",
+    "DEVOUR",
     "Art"
    ],
    "clip": null
@@ -716,10 +716,10 @@
    "succes": [],
    "jeux": [
     "Writing & Reading",
-    "Art",
     "Agent A: A Puzzle In Disguise",
     "Co-working & Studying",
-    "Fortnite"
+    "Fortnite",
+    "Genshin Impact"
    ],
    "clip": null
   },
@@ -789,7 +789,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Minecraft",
+    "titre": "Objectif : faire des potions",
+    "depuis": "2026-11-30T07:50:34Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_morganokonrin-440x248.jpg"
+   },
    "premierStream": "2024-12-03",
    "succes": [],
    "jeux": [
@@ -906,7 +912,7 @@
     "Terrible Lizards",
     "Waterpark Simulator",
     "Phasmophobia",
-    "R.E.P.O."
+    "Jurassic Architect"
    ],
    "clip": null
   },
@@ -922,8 +928,7 @@
    "premierStream": "2026-05-02",
    "succes": [],
    "jeux": [
-    "Disney Dreamlight Valley",
-    "Planet Zoo 2"
+    "Disney Dreamlight Valley"
    ],
    "clip": null
   },
@@ -955,9 +960,7 @@
    "jeux": [
     "The Dark Pictures Anthology: House of Ashes",
     "The Witcher 3: Wild Hunt Remastered",
-    "Pratfall",
-    "Split Fiction",
-    "Just Chatting"
+    "Split Fiction"
    ],
    "clip": null
   },
@@ -1115,5 +1118,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-30T04:07:33.662Z"
+ "maj": "2026-11-30T07:56:30.085Z"
 }
