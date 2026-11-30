@@ -7,8 +7,8 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2371,
-  "followsGagnes30": 592,
+  "heuresLive30": 2376,
+  "followsGagnes30": 601,
   "periode": {
    "du": "2026-10-31",
    "au": "2026-11-30"
@@ -144,7 +144,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "VALORANT",
+    "titre": "On monte en Silver 2 ou on redescent en Bronze 3",
+    "depuis": "2026-11-30T18:20:42Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aulit42369-440x248.jpg"
+   },
    "premierStream": "2025-10-09",
    "succes": [
     {
@@ -606,13 +612,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 11,
-    "jeu": "R.E.P.O.",
-    "titre": "🔞[⛄Badge de noël⛄]  Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-11-30T13:25:23Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -843,7 +843,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
+    "viewers": 11,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Début de semaine ensemble, fin du DLC 🧜‍♀️🐚 | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-11-30T17:00:11Z",
@@ -885,13 +885,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 10,
-    "jeu": "The Legend of Zelda: Ocarina of Time",
-    "titre": "On chill mais on oublie pas de taper taper Ganon ✨  [!bs !fortune !insta !discord ]",
-    "depuis": "2026-11-30T14:02:20Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_oko_san_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-24",
    "succes": [
     {
@@ -973,7 +967,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "World of Warcraft",
+    "titre": "[DROP ✅] A la poursuite des dj ! tu viens groupir ? !discord",
+    "depuis": "2026-11-30T18:47:54Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_r3skyo-440x248.jpg"
+   },
    "premierStream": "2023-03-23",
    "succes": [],
    "jeux": [
@@ -1029,13 +1029,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 24,
-    "jeu": "Sam, We Talked About This",
-    "titre": "On découvre Sam we talked about this! #samwetalkedaboutthis #Keymailer",
-    "depuis": "2026-11-30T12:52:14Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1144,5 +1138,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-30T18:07:40.518Z"
+ "maj": "2026-11-30T19:07:37.702Z"
 }
