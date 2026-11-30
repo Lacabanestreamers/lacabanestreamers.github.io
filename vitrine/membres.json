@@ -7,8 +7,8 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2333,
-  "followsGagnes30": 590,
+  "heuresLive30": 2336,
+  "followsGagnes30": 592,
   "periode": {
    "du": "2026-10-31",
    "au": "2026-11-30"
@@ -220,7 +220,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 11,
+    "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
+    "titre": "🧴 Ranger 3 240 parfums, qu'est-ce qui pourrait mal tourner ? ✨ ft @galyssiane ( Opération commerciale par LQ)",
+    "depuis": "2026-11-30T11:55:20Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
+   },
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -406,7 +412,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
+    "titre": "OP Lightquest : Du cabinet de curiosités au poulailler parfumé ! avec @chezelodie (!ttc/!commandes)",
+    "depuis": "2026-11-30T11:50:35Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
+   },
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -440,7 +452,7 @@
    "staff": false,
    "depuis": "2026-10-11",
    "live": {
-    "viewers": 7,
+    "viewers": 12,
     "jeu": "Dressmaker (2026)",
     "titre": "Mes 3 C : Café, Couture et Chill 👗🪡  !commandes",
     "depuis": "2026-11-30T09:47:34Z",
@@ -612,13 +624,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 7,
-    "jeu": "FINAL FANTASY XVI",
-    "titre": "🔞[⛄Badge de noël⛄]  Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-11-30T08:35:08Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -743,13 +749,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 3,
-    "jeu": "Planet Crafter",
-    "titre": "Vous pensez que pisser dusse ça aide",
-    "depuis": "2026-11-30T09:32:27Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-08",
    "succes": [
     {
@@ -1131,5 +1131,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-30T11:07:41.358Z"
+ "maj": "2026-11-30T12:07:35.564Z"
 }
