@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2380,
+  "heuresLive30": 2388,
   "followsGagnes30": 601,
   "periode": {
    "du": "2026-10-31",
@@ -284,7 +284,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 1,
+    "viewers": 3,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27) Operation plats !",
     "depuis": "2026-11-30T19:27:54Z",
@@ -352,7 +352,7 @@
     "viewers": 11,
     "jeu": "Disney Dreamlight Valley",
     "titre": "✨ DisneyDreamlight Valley 💛| Chill & détente ensemble 💖",
-    "depuis": "2026-11-30T19:46:11Z",
+    "depuis": "2026-11-30T20:15:43Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
    },
    "premierStream": "2025-05-25",
@@ -478,7 +478,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 5,
+    "viewers": 7,
     "jeu": "Just Chatting",
     "titre": "FR_VT - Ranger des grenouilles avec @ykraes",
     "depuis": "2026-11-30T19:44:34Z",
@@ -860,13 +860,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 11,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "[FR] Début de semaine ensemble, fin du DLC 🧜‍♀️🐚 | Disney Dreamlight Valley | !discord !commandes",
-    "depuis": "2026-11-30T17:00:11Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-15",
    "succes": [],
    "jeux": [
@@ -930,7 +924,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 9,
+    "viewers": 10,
     "jeu": "The Sims 4",
     "titre": "THE SIMS 4 [FR] | Live constru : Camp WoodWind Phasmophobia 🛠️🏠| !discord",
     "depuis": "2026-11-30T19:54:29Z",
@@ -992,7 +986,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 4,
     "jeu": "World of Warcraft",
     "titre": "[DROP ✅] A la poursuite des dj ! tu viens groupir ? !discord",
     "depuis": "2026-11-30T18:47:54Z",
@@ -1163,5 +1157,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-30T20:07:35.725Z"
+ "maj": "2026-11-30T21:07:35.186Z"
 }
