@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2346,
+  "heuresLive30": 2354,
   "followsGagnes30": 592,
   "periode": {
    "du": "2026-10-31",
@@ -221,7 +221,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 24,
+    "viewers": 21,
     "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
     "titre": "🧴 Ranger 3 240 parfums, qu'est-ce qui pourrait mal tourner ? ✨ ft @galyssiane ( Opération commerciale par LQ)",
     "depuis": "2026-11-30T11:55:20Z",
@@ -367,13 +367,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-09",
-   "live": {
-    "viewers": 9,
-    "jeu": "Hogwarts Legacy",
-    "titre": "[FR] [HL] HOGWARTS LEGACY : ON PART À LA DÉCOUVERTE DES SECRETS DE POUDLARD ! 🏰⚡",
-    "depuis": "2026-11-30T12:37:03Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evodp-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-10",
    "succes": [
     {
@@ -419,7 +413,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 15,
+    "viewers": 12,
     "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
     "titre": "OP Lightquest : Du cabinet de curiosités au poulailler parfumé ! avec @chezelodie (!ttc/!commandes)",
     "depuis": "2026-11-30T11:50:35Z",
@@ -625,7 +619,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
+    "viewers": 12,
     "jeu": "R.E.P.O.",
     "titre": "🔞[⛄Badge de noël⛄]  Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-11-30T13:25:23Z",
@@ -873,7 +867,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 5,
     "jeu": "World of Warcraft",
     "titre": "Coucou tout le monde,  je reprend ma ballade avec Ultra Verte ma démos !!!",
     "depuis": "2026-11-30T12:58:22Z",
@@ -898,9 +892,9 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 2,
+    "viewers": 6,
     "jeu": "The Legend of Zelda: Ocarina of Time",
-    "titre": "On chill mais on oublie de taper taper Ganon ✨  [!bs !fortune !insta !discord ]",
+    "titre": "On chill mais on oublie pas de taper taper Ganon ✨  [!bs !fortune !insta !discord ]",
     "depuis": "2026-11-30T14:02:20Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_oko_san_-440x248.jpg"
    },
@@ -1048,7 +1042,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 14,
+    "viewers": 6,
     "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
     "titre": "On range des parfums! (opé Lightquest)",
     "depuis": "2026-11-30T12:52:14Z",
@@ -1162,5 +1156,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-30T14:07:39.252Z"
+ "maj": "2026-11-30T15:07:35.476Z"
 }
