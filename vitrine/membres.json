@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2298,
+  "heuresLive30": 2301,
   "followsGagnes30": 591,
   "periode": {
    "du": "2026-11-01",
@@ -456,7 +456,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 15,
+    "jeu": "Foundation",
+    "titre": "FR_VT - On va créer notre propre ville???",
+    "depuis": "2026-12-01T13:09:17Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
+   },
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -505,7 +511,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 0,
+    "viewers": 15,
     "jeu": "Miniatures & Models",
     "titre": "✦ MINIATURE NOËL ✦ ! Ça chill un maaax ☕ | 18H : Giveaway Dédicace pour les 430 follows ! | #rushto500follows | !liens",
     "depuis": "2026-12-01T13:06:34Z",
@@ -583,8 +589,8 @@
    "depuis": "2026-09-20",
    "live": {
     "viewers": 5,
-    "jeu": "Games + Demos",
-    "titre": "🐰Test d'un petit jeu en avant première -> Cosmic Holidays",
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "🐰Retour chez mickey et ses amis",
     "depuis": "2026-12-01T12:35:47Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_liiapin-440x248.jpg"
    },
@@ -613,7 +619,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "R.E.P.O.",
+    "titre": "🔞[⛄Badge de noël⛄] Team REPO pas de tout repos !!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-12-01T13:08:25Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -868,7 +880,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 1,
     "jeu": "World of Warcraft",
     "titre": "Coucou tout le monde,  je reprend ma ballade avec ma hunt !!!",
     "depuis": "2026-12-01T12:11:59Z",
@@ -1147,5 +1159,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-01T13:07:36.468Z"
+ "maj": "2026-12-01T14:07:40.281Z"
 }
