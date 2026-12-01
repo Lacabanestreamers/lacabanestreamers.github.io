@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2315,
+  "heuresLive30": 2320,
   "followsGagnes30": 591,
   "periode": {
    "du": "2026-11-01",
@@ -385,13 +385,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 4,
-    "jeu": "World of Warcraft",
-    "titre": "DU GAMBLING ET 2 BOOSTER !!!!!!!!!! DU GAMBLIIIIIIIIIING ET 2 FKING BOOSTER !!!!!!!! ON DROP LE POULET ???",
-    "depuis": "2026-12-01T16:53:13Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galaadours-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-06-06",
    "succes": [],
    "jeux": [
@@ -511,7 +505,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 24,
+    "viewers": 18,
     "jeu": "Miniatures & Models",
     "titre": "✦ MINIATURE NOËL ✦ ! Ça chill un maaax ☕ | 18H : Giveaway Dédicace pour les 430 follows ! | #rushto500follows | !liens",
     "depuis": "2026-12-01T13:06:34Z",
@@ -613,13 +607,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 10,
-    "jeu": "R.E.P.O.",
-    "titre": "🔞[⛄Badge de noël⛄] Team REPO pas de tout repos !!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-01T13:08:25Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1039,9 +1027,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 14,
-    "jeu": "Front Page",
-    "titre": "Quelle sera la Front Page aujourd'hui?",
+    "viewers": 18,
+    "jeu": "Fearwoods",
+    "titre": "Le bois qui fait peur #fearwoods #keymailer",
     "depuis": "2026-12-01T14:13:28Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1118,7 +1106,7 @@
    "staff": false,
    "depuis": "2026-11-07",
    "live": {
-    "viewers": 16,
+    "viewers": 17,
     "jeu": "Disney Dreamlight Valley",
     "titre": "⭐ DDV | J6 - On continue Keepsake Sea | !discord !lurk",
     "depuis": "2026-12-01T15:53:50Z",
@@ -1159,5 +1147,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-01T17:07:39.690Z"
+ "maj": "2026-12-01T18:07:40.710Z"
 }
