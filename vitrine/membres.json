@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2325,
+  "heuresLive30": 2331,
   "followsGagnes30": 598,
   "periode": {
    "du": "2026-11-01",
@@ -51,7 +51,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 7,
+    "jeu": "Crack",
+    "titre": "🌈 Moment chill et rigolade avec Gigi✨",
+    "depuis": "2026-12-01T20:23:22Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
+   },
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -100,7 +106,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-14",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Invokyr",
+    "titre": "🎲 Mardi c'est Survie ! | On avait demandé une soirée jeux de société tranquille... 💜 @Galyssiane | ❗cmd ❗rs ❗clip",
+    "depuis": "2026-12-01T20:26:43Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asakha-440x248.jpg"
+   },
    "premierStream": "2021-12-06",
    "succes": [],
    "jeux": [
@@ -403,7 +415,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 10,
+    "jeu": "Invokyr",
+    "titre": "Deux aventuriers, un jeu maudit et zéro instinct de survie… | Invokyr avec @asakha (!ttc/!commandes)",
+    "depuis": "2026-12-01T20:24:19Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
+   },
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -457,7 +475,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 11,
+    "viewers": 12,
     "jeu": "Moon Sweepers",
     "titre": "FR_VT - On a pas fini mais sa avance !!",
     "depuis": "2026-12-01T19:31:32Z",
@@ -535,7 +553,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 10,
+    "viewers": 8,
     "jeu": "Just Chatting",
     "titre": "RÉACT CHILL🍿 : Rien ne va plus, misez tout ! 🎲🔥- 90 Day Fiancé / 3 mois pour se marier | React émission TV & docus Y",
     "depuis": "2026-12-01T19:20:40Z",
@@ -651,7 +669,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "ROB RUN",
+    "titre": "WIPE ROB RUN ! ON REPART DE ZÉRO 💸 OBJECTIF : FAIRE DES TUNES !",
+    "depuis": "2026-12-01T20:27:20Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_luffishgaming-440x248.jpg"
+   },
    "premierStream": "2017-03-05",
    "succes": [
     {
@@ -765,7 +789,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 3,
+    "viewers": 6,
     "jeu": "Poppy Playtime: Chapter 4 - Safe Haven",
     "titre": "POPPY PLAYTIME // JE SUIS NULLE !!!!! C'est dure d'avancer avec moi, mais c'est OK!  !discord !regles !don",
     "depuis": "2026-12-01T19:07:26Z",
@@ -822,7 +846,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "The Sims 4",
     "titre": "[FR] ~ Sims 4 - Challenge des Festivités- Halloween #8 ~",
     "depuis": "2026-12-01T19:56:53Z",
@@ -879,13 +903,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 2,
-    "jeu": "American Truck Simulator",
-    "titre": "Coucou tout le monde, je prend la route sous la neige !!!",
-    "depuis": "2026-12-01T18:25:41Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1050,13 +1068,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 15,
-    "jeu": "Fearwoods",
-    "titre": "Le bois qui fait peur #fearwoods #keymailer",
-    "depuis": "2026-12-01T14:13:28Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1165,5 +1177,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-01T20:07:37.716Z"
+ "maj": "2026-12-01T21:07:35.031Z"
 }
