@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2331,
+  "heuresLive30": 2339,
   "followsGagnes30": 598,
   "periode": {
    "du": "2026-11-01",
@@ -117,7 +117,8 @@
    "succes": [],
    "jeux": [
     "PEAK",
-    "Demonologist"
+    "Demonologist",
+    "Invokyr"
    ],
    "clip": {
     "url": "https://www.twitch.tv/asakha/clip/KindLivelyEelOMGScoots-luCRTx39gW7YkmYI",
@@ -475,7 +476,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 12,
+    "viewers": 8,
     "jeu": "Moon Sweepers",
     "titre": "FR_VT - On a pas fini mais sa avance !!",
     "depuis": "2026-12-01T19:31:32Z",
@@ -670,7 +671,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 6,
     "jeu": "ROB RUN",
     "titre": "WIPE ROB RUN ! ON REPART DE ZÉRO 💸 OBJECTIF : FAIRE DES TUNES !",
     "depuis": "2026-12-01T20:27:20Z",
@@ -686,8 +687,8 @@
    ],
    "jeux": [
     "Grand Theft Auto VI",
-    "Call of Duty: Modern Warfare 4",
     "ROB RUN",
+    "Call of Duty: Modern Warfare 4",
     "Rocket League",
     "Special Events"
    ],
@@ -789,7 +790,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 6,
+    "viewers": 7,
     "jeu": "Poppy Playtime: Chapter 4 - Safe Haven",
     "titre": "POPPY PLAYTIME // JE SUIS NULLE !!!!! C'est dure d'avancer avec moi, mais c'est OK!  !discord !regles !don",
     "depuis": "2026-12-01T19:07:26Z",
@@ -845,13 +846,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 3,
-    "jeu": "The Sims 4",
-    "titre": "[FR] ~ Sims 4 - Challenge des Festivités- Halloween #8 ~",
-    "depuis": "2026-12-01T19:56:53Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mysti94-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-11",
    "succes": [],
    "jeux": [
@@ -1177,5 +1172,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-01T21:07:35.031Z"
+ "maj": "2026-12-01T22:07:35.733Z"
 }
