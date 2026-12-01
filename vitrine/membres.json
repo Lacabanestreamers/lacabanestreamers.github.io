@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2286,
+  "heuresLive30": 2287,
   "followsGagnes30": 584,
   "periode": {
    "du": "2026-11-01",
@@ -460,7 +460,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 10,
+    "viewers": 7,
     "jeu": "Just Chatting",
     "titre": "FR_VT - Ranger des grenouilles avec @ykraes",
     "depuis": "2026-11-30T19:44:34Z",
@@ -480,9 +480,9 @@
     }
    ],
    "jeux": [
-    "R.E.P.O.",
     "Minecraft",
     "Moon Sweepers",
+    "R.E.P.O.",
     "Valheim",
     "Fire Emblem: Fortune's Weave"
    ],
@@ -1121,5 +1121,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-11-30T23:07:35.472Z"
+ "maj": "2026-12-01T00:07:35.171Z"
 }
