@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2306,
+  "heuresLive30": 2310,
   "followsGagnes30": 591,
   "periode": {
    "du": "2026-11-01",
@@ -457,7 +457,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 13,
+    "viewers": 8,
     "jeu": "Foundation",
     "titre": "FR_VT - On va créer notre propre ville???",
     "depuis": "2026-12-01T13:09:17Z",
@@ -511,7 +511,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 14,
+    "viewers": 22,
     "jeu": "Miniatures & Models",
     "titre": "✦ MINIATURE NOËL ✦ ! Ça chill un maaax ☕ | 18H : Giveaway Dédicace pour les 430 follows ! | #rushto500follows | !liens",
     "depuis": "2026-12-01T13:06:34Z",
@@ -614,7 +614,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 9,
     "jeu": "R.E.P.O.",
     "titre": "🔞[⛄Badge de noël⛄] Team REPO pas de tout repos !!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-01T13:08:25Z",
@@ -1039,7 +1039,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 8,
+    "viewers": 14,
     "jeu": "Front Page",
     "titre": "Quelle sera la Front Page aujourd'hui?",
     "depuis": "2026-12-01T14:13:28Z",
@@ -1117,7 +1117,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-07",
-   "live": null,
+   "live": {
+    "viewers": 11,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "⭐ DDV | J6 - On continue Keepsake Sea | !discord !lurk",
+    "depuis": "2026-12-01T15:53:50Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_unoceandedouceur-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1153,5 +1159,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-01T15:07:39.964Z"
+ "maj": "2026-12-01T16:07:52.751Z"
 }
