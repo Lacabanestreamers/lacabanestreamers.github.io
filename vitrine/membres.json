@@ -8,10 +8,10 @@
   "affilies": 41,
   "nouveaux30": 3,
   "heuresLive30": 2290,
-  "followsGagnes30": 584,
+  "followsGagnes30": 588,
   "periode": {
    "du": "2026-11-01",
-   "au": "2026-11-30"
+   "au": "2026-12-01"
   }
  },
  "agenda": [],
@@ -105,7 +105,6 @@
    "succes": [],
    "jeux": [
     "PEAK",
-    "R.E.P.O.",
     "Demonologist"
    ],
    "clip": {
@@ -188,8 +187,8 @@
    "premierStream": "2025-10-04",
    "succes": [],
    "jeux": [
-    "Mazebound: Hunt, Gather, Run!",
     "Disney Dreamlight Valley",
+    "Mazebound: Hunt, Gather, Run!",
     "Pokémon Mystery Dungeon: Explorers of Sky",
     "Dressmaker (2026)",
     "Stardew Valley"
@@ -241,8 +240,8 @@
    ],
    "jeux": [
     "Planet Zoo 2",
-    "Special Events",
     "Disney Dreamlight Valley",
+    "Special Events",
     "Dispatch",
     "Invokyr"
    ],
@@ -277,7 +276,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27) Café, blabla et farm !",
+    "depuis": "2026-12-01T07:55:15Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -392,8 +397,6 @@
    "jeux": [
     "World of Warcraft",
     "Just Chatting",
-    "Special Events",
-    "Chicken Feet",
     "Dub Together"
    ],
    "clip": null
@@ -417,10 +420,10 @@
    ],
    "jeux": [
     "Writing & Reading",
-    "R.E.P.O.",
     "7 Days to Die",
     "Just Chatting",
-    "PEAK"
+    "PEAK",
+    "Photomaly"
    ],
    "clip": {
     "url": "https://www.twitch.tv/galyssiane/clip/ScaryThankfulDelicataTwitchRaid-QBP5Gnp2QweGTPqk",
@@ -495,9 +498,7 @@
    "succes": [],
    "jeux": [
     "Stardew Valley",
-    "Leaf it Alone",
-    "DEVOUR",
-    "Art"
+    "Leaf it Alone"
    ],
    "clip": null
   },
@@ -539,9 +540,9 @@
    "jeux": [
     "Just Chatting",
     "Planet Zoo 2",
-    "Fall Guys",
     "Saloon Simulator",
-    "Dungeons & Dynasties"
+    "Dungeons & Dynasties",
+    "After the Wane"
    ],
    "clip": null
   },
@@ -657,8 +658,8 @@
     "Grand Theft Auto VI",
     "Call of Duty: Modern Warfare 4",
     "ROB RUN",
-    "Special Events",
-    "Rocket League"
+    "Rocket League",
+    "Special Events"
    ],
    "clip": null
   },
@@ -689,10 +690,10 @@
    "succes": [],
    "jeux": [
     "Phasmophobia",
-    "Demonologist",
     "Toilet 8",
     "R.E.P.O.",
-    "PEAK"
+    "PEAK",
+    "The Exit 8"
    ],
    "clip": {
     "url": "https://www.twitch.tv/lylu_live/clip/AuspiciousFurtiveIcecreamRickroll-kcduvxiUynDc6cle",
@@ -769,9 +770,9 @@
    "jeux": [
     "Stardew Valley",
     "Poppy Playtime: Chapter 4 - Safe Haven",
-    "The Baby In Yellow",
     "Aniimo",
-    "Among the Sleep"
+    "Among the Sleep",
+    "The Baby In Yellow"
    ],
    "clip": {
     "url": "https://www.twitch.tv/melpastelplay/clip/RelentlessBombasticHerdOSfrog-qSj7wJk8ySrIdTbU",
@@ -796,8 +797,6 @@
    "jeux": [
     "Minecraft",
     "Just Chatting",
-    "Fall Guys",
-    "Starlit Adventures",
     "Solarpunk"
    ],
    "clip": null
@@ -1046,7 +1045,7 @@
     "Grand Theft Auto VI",
     "Art",
     "Milki Delivery",
-    "Invokyr"
+    "Games + Demos"
    ],
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/SpikyPerfectRuffM4xHeh-3ceqRbO91wWoH2KD",
@@ -1136,5 +1135,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-01T03:07:36.001Z"
+ "maj": "2026-12-01T08:07:47.072Z"
 }
