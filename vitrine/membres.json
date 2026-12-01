@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2289,
+  "heuresLive30": 2290,
   "followsGagnes30": 584,
   "periode": {
    "du": "2026-11-01",
@@ -553,13 +553,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 1,
-    "jeu": "Dead Island 2",
-    "titre": "Go decouper des zombie 👀",
-    "depuis": "2026-12-01T00:56:16Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [],
    "jeux": [
@@ -1142,5 +1136,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-01T02:07:36.887Z"
+ "maj": "2026-12-01T03:07:36.001Z"
 }
