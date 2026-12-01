@@ -7,8 +7,8 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2295,
-  "followsGagnes30": 588,
+  "heuresLive30": 2297,
+  "followsGagnes30": 591,
   "periode": {
    "du": "2026-11-01",
    "au": "2026-12-01"
@@ -277,7 +277,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 13,
+    "viewers": 11,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27) Café, blabla et farm !",
     "depuis": "2026-12-01T07:55:15Z",
@@ -607,13 +607,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 12,
-    "jeu": "Once Human",
-    "titre": "🔞[⛄Badge de noël⛄]  Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-01T08:11:45Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1141,5 +1135,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-01T11:07:45.111Z"
+ "maj": "2026-12-01T12:07:36.887Z"
 }
