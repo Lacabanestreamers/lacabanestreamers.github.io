@@ -4,10 +4,10 @@
  "texte": "Une communauté d'entraide et de motivation entre streamers. Viens découvrir nos membres et passe leur dire bonjour en live !",
  "lienDiscord": "",
  "chiffres": {
-  "membres": 46,
-  "affilies": 42,
-  "nouveaux30": 3,
-  "heuresLive30": 2270,
+  "membres": 48,
+  "affilies": 44,
+  "nouveaux30": 5,
+  "heuresLive30": 2272,
   "followsGagnes30": 575,
   "periode": {
    "du": "2026-11-03",
@@ -90,6 +90,20 @@
    "jeux": [
     "R.E.P.O."
    ],
+   "clip": null
+  },
+  {
+   "login": "angels_mch",
+   "nom": "Angels_Mch",
+   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/28288ecb-fe9e-4d41-abd7-b42c44031540-profile_image-300x300.png",
+   "bio": "Bonjour à toi ! Bienvenue sur ma chaine twitch !  Ici il y a pleins de jeux et de styles diffèrents. Je fais beaucoup de découvertes de nouveaux jeux pour se faire un avis.si je suis en stream c'est que le travail est fini alors viens on profite du jeu et a bientôt dans le tchat. ",
+   "type": "affiliate",
+   "staff": false,
+   "depuis": "2026-12-03",
+   "live": null,
+   "premierStream": null,
+   "succes": [],
+   "jeux": [],
    "clip": null
   },
   {
@@ -785,6 +799,20 @@
    "clip": null
   },
   {
+   "login": "mme_bhs",
+   "nom": "Mme_BHS",
+   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/81b42d3c-54ee-44cf-915c-1b2fe3b20c32-profile_image-300x300.png",
+   "bio": "🎮 Salut et bienvenue sur ma chaîne! Ici, on se retrouve pour du gaming, des moments fun et surtout une bonne ambiance. 🔥N’hésite pas à rejoindre le live, discuter dans le chat et passer un bon moment avec nous !👉 Follow pour ne pas manquer les prochains lives ! 🎃",
+   "type": "affiliate",
+   "staff": false,
+   "depuis": "2026-12-03",
+   "live": null,
+   "premierStream": null,
+   "succes": [],
+   "jeux": [],
+   "clip": null
+  },
+  {
    "login": "morganokonrin",
    "nom": "MorganOkonrin",
    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/630cd4f7-b13c-42b3-b940-315aad97390e-profile_image-300x300.jpeg",
@@ -1041,7 +1069,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 19,
+    "viewers": 13,
     "jeu": "Just Place It: Tidy Up the Cozy House",
     "titre": "Journée rangement! #justplaceittidyupthecozyhouse #keymailer",
     "depuis": "2026-12-02T20:09:41Z",
@@ -1084,13 +1112,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-28",
-   "live": {
-    "viewers": 15,
-    "jeu": "Cyberpunk 2077",
-    "titre": "😈 PROJECT R - Session BETA TEST Cyberpunk RP 😈 !rs !discord !projectr",
-    "depuis": "2026-12-02T20:00:17Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tata_gazouille-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-19",
    "succes": [
     {
@@ -1154,5 +1176,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-02T23:07:36.887Z"
+ "maj": "2026-12-02T23:33:05.486Z"
 }
