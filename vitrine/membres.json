@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2267,
+  "heuresLive30": 2270,
   "followsGagnes30": 583,
   "periode": {
    "du": "2026-11-02",
@@ -52,9 +52,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
-    "jeu": "Crack",
-    "titre": "🌈 Moment chill et rigolade avec Gigi✨",
+    "viewers": 4,
+    "jeu": "Perfectly Folded",
+    "titre": "🌈 Moment chill en rangeant des vêtements ✨",
     "depuis": "2026-12-01T20:23:22Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
    },
@@ -69,9 +69,9 @@
    "jeux": [
     "Disney Dreamlight Valley",
     "Silver Service",
-    "Just Chatting",
     "7 Days to Die",
-    "Outbound"
+    "Outbound",
+    "Just Chatting"
    ],
    "clip": {
     "url": "https://www.twitch.tv/aly0806/clip/BashfulDoubtfulEchidnaCharlietheUnicorn-1kzsNBOImx8ROVc-",
@@ -463,13 +463,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 8,
-    "jeu": "Moon Sweepers",
-    "titre": "FR_VT - On a pas fini mais sa avance !!",
-    "depuis": "2026-12-01T19:31:32Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -484,9 +478,9 @@
     }
    ],
    "jeux": [
-    "Minecraft",
     "Moon Sweepers",
     "R.E.P.O.",
+    "Minecraft",
     "Valheim",
     "Fire Emblem: Fortune's Weave"
    ],
@@ -561,13 +555,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 2,
-    "jeu": "VALORANT",
-    "titre": "Sa reprend valorant le désastres !!!!!",
-    "depuis": "2026-12-01T22:16:14Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [],
    "jeux": [
@@ -1148,5 +1136,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-01T23:07:34.129Z"
+ "maj": "2026-12-02T00:07:37.611Z"
 }
