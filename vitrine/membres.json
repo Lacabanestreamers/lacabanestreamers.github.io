@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2293,
+  "heuresLive30": 2300,
   "followsGagnes30": 593,
   "periode": {
    "du": "2026-11-02",
@@ -387,7 +387,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
+    "viewers": 9,
     "jeu": "World of Warcraft",
     "titre": "[DROP] Nouveau mode de jeu sur retail !",
     "depuis": "2026-12-02T15:52:35Z",
@@ -718,13 +718,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-14",
-   "live": {
-    "viewers": 3,
-    "jeu": "Co-working & Studying",
-    "titre": "☕ Co-work décembre : on avance nos projets au chaud sous le plaid",
-    "depuis": "2026-12-02T13:14:38Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mandouee-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-10-23",
    "succes": [],
    "jeux": [
@@ -847,7 +841,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "[FR] C'est Mercredi, c'est DDV ! 😋💜 | Disney Dreamlight Valley | !discord !commandes",
+    "depuis": "2026-12-02T17:00:20Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
+   },
    "premierStream": "2025-01-15",
    "succes": [],
    "jeux": [
@@ -899,7 +899,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
+    "viewers": 7,
     "jeu": "The Legend of Zelda: Ocarina of Time",
     "titre": "Changement de programme on va sur Zelda ✨  [!bs !fortune !insta !discord ]",
     "depuis": "2026-12-02T13:58:12Z",
@@ -1013,7 +1013,7 @@
    "staff": false,
    "depuis": "2026-10-21",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "Cat Chaos Tidy Up",
     "titre": "Cats Chaos on range les pitits chats",
     "depuis": "2026-12-02T15:58:05Z",
@@ -1057,7 +1057,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 12,
+    "viewers": 22,
     "jeu": "Just Place It: Tidy Up the Cozy House",
     "titre": "Journée rangement! #justplaceittidyupthecozyhouse #keymailer",
     "depuis": "2026-12-02T14:05:59Z",
@@ -1164,5 +1164,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-02T16:07:37.298Z"
+ "maj": "2026-12-02T17:07:37.754Z"
 }
