@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2272,
+  "heuresLive30": 2274,
   "followsGagnes30": 590,
   "periode": {
    "du": "2026-11-02",
@@ -278,7 +278,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27) Café, blabla et farm !",
     "depuis": "2026-12-02T08:31:11Z",
@@ -989,7 +989,7 @@
    "staff": false,
    "depuis": "2026-10-21",
    "live": {
-    "viewers": 1,
+    "viewers": 3,
     "jeu": "Cat Chaos Tidy Up",
     "titre": "Cats Chaos on range les pitits chats",
     "depuis": "2026-12-02T09:01:15Z",
@@ -1134,5 +1134,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-02T09:07:35.359Z"
+ "maj": "2026-12-02T10:07:38.730Z"
 }
