@@ -8,10 +8,10 @@
   "affilies": 41,
   "nouveaux30": 3,
   "heuresLive30": 2271,
-  "followsGagnes30": 583,
+  "followsGagnes30": 590,
   "periode": {
    "du": "2026-11-02",
-   "au": "2026-12-01"
+   "au": "2026-12-02"
   }
  },
  "agenda": [],
@@ -136,10 +136,10 @@
    ],
    "jeux": [
     "The Red Strings Club",
-    "Outbound",
     "PICO PARK",
     "Slay the Spire II",
-    "The Witch's Bakery"
+    "The Witch's Bakery",
+    "Just Chatting"
    ],
    "clip": null
   },
@@ -189,8 +189,8 @@
    "succes": [],
    "jeux": [
     "Disney Dreamlight Valley",
-    "Mazebound: Hunt, Gather, Run!",
     "Pokémon Mystery Dungeon: Explorers of Sky",
+    "Mazebound: Hunt, Gather, Run!",
     "Dressmaker (2026)",
     "Stardew Valley"
    ],
@@ -242,9 +242,9 @@
    "jeux": [
     "Planet Zoo 2",
     "Disney Dreamlight Valley",
-    "Special Events",
     "Dispatch",
-    "Invokyr"
+    "Invokyr",
+    "The Sims 4"
    ],
    "clip": {
     "url": "https://www.twitch.tv/chezelodie/clip/HungryAttractiveAardvarkCharlieBitMe-7mXwXFj9QsmXC_0k",
@@ -654,7 +654,7 @@
     "ROB RUN",
     "Call of Duty: Modern Warfare 4",
     "Rocket League",
-    "Special Events"
+    "Grand Theft Auto V"
    ],
    "clip": null
   },
@@ -732,7 +732,6 @@
    "jeux": [
     "Slime Rancher 2",
     "Slime Rancher",
-    "PowerWash Simulator",
     "Kingdom Hearts Birth by Sleep",
     "Planet Crafter"
    ],
@@ -760,7 +759,7 @@
     "Poppy Playtime: Chapter 4 - Safe Haven",
     "Aniimo",
     "Among the Sleep",
-    "The Baby In Yellow"
+    "Poppy Playtime: Chapter 3 - Deep Sleep"
    ],
    "clip": {
     "url": "https://www.twitch.tv/melpastelplay/clip/RelentlessBombasticHerdOSfrog-qSj7wJk8ySrIdTbU",
@@ -991,7 +990,7 @@
     "Sort A Lot",
     "Anime Shop Simulator ✨",
     "TV Archive: Tidy Up Together",
-    "TCG Card Collection: Tidy Up"
+    "Dying Light"
    ],
    "clip": null
   },
@@ -1123,5 +1122,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-02T02:07:39.885Z"
+ "maj": "2026-12-02T08:07:36.444Z"
 }
