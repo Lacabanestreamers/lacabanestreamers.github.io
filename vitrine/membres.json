@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2287,
+  "heuresLive30": 2293,
   "followsGagnes30": 593,
   "periode": {
    "du": "2026-11-02",
@@ -220,13 +220,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 6,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "✨ DDV : Le DLC ne se finira pas tout seul ! 😄",
-    "depuis": "2026-12-02T12:40:42Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -392,7 +386,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "World of Warcraft",
+    "titre": "[DROP] Nouveau mode de jeu sur retail !",
+    "depuis": "2026-12-02T15:52:35Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galaadours-440x248.jpg"
+   },
    "premierStream": "2023-06-06",
    "succes": [],
    "jeux": [
@@ -464,7 +464,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 10,
+    "viewers": 11,
     "jeu": "The Legend of Zelda: Ocarina of Time",
     "titre": "FR_VT - Partie 2 - Jouons de l'Ocarina !!",
     "depuis": "2026-12-02T12:57:59Z",
@@ -615,7 +615,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 13,
     "jeu": "Overwatch",
     "titre": "🔞[⛄Badge de noël⛄] Once human? oui. Mais on peu changer a tout moment !!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-02T13:30:54Z",
@@ -728,8 +728,8 @@
    "premierStream": "2024-10-23",
    "succes": [],
    "jeux": [
-    "Writing & Reading",
     "Co-working & Studying",
+    "Writing & Reading",
     "Agent A: A Puzzle In Disguise",
     "Fortnite",
     "Genshin Impact"
@@ -899,7 +899,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "The Legend of Zelda: Ocarina of Time",
     "titre": "Changement de programme on va sur Zelda ✨  [!bs !fortune !insta !discord ]",
     "depuis": "2026-12-02T13:58:12Z",
@@ -1012,7 +1012,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-21",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Cat Chaos Tidy Up",
+    "titre": "Cats Chaos on range les pitits chats",
+    "depuis": "2026-12-02T15:58:05Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rggk_obelix_14-440x248.jpg"
+   },
    "premierStream": "2026-08-22",
    "succes": [],
    "jeux": [
@@ -1051,7 +1057,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 8,
+    "viewers": 12,
     "jeu": "Just Place It: Tidy Up the Cozy House",
     "titre": "Journée rangement! #justplaceittidyupthecozyhouse #keymailer",
     "depuis": "2026-12-02T14:05:59Z",
@@ -1158,5 +1164,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-02T15:07:38.228Z"
+ "maj": "2026-12-02T16:07:37.298Z"
 }
