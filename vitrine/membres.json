@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2300,
+  "heuresLive30": 2307,
   "followsGagnes30": 593,
   "periode": {
    "du": "2026-11-02",
@@ -387,7 +387,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
+    "viewers": 12,
     "jeu": "World of Warcraft",
     "titre": "[DROP] Nouveau mode de jeu sur retail !",
     "depuis": "2026-12-02T15:52:35Z",
@@ -464,7 +464,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 11,
+    "viewers": 4,
     "jeu": "The Legend of Zelda: Ocarina of Time",
     "titre": "FR_VT - Partie 2 - Jouons de l'Ocarina !!",
     "depuis": "2026-12-02T12:57:59Z",
@@ -561,7 +561,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "VALORANT",
+    "titre": "🔴 LIVE VALORANT 🎯 EST-CE QUE CE SILVER VA ENFIN TOMBER ?! 😭🔥",
+    "depuis": "2026-12-02T17:54:34Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [],
    "jeux": [
@@ -614,13 +620,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 13,
-    "jeu": "Overwatch",
-    "titre": "🔞[⛄Badge de noël⛄] Once human? oui. Mais on peu changer a tout moment !!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-02T13:30:54Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -639,7 +639,7 @@
     "Tomb Raider",
     "FINAL FANTASY XIV ONLINE",
     "Special Events",
-    "Baldur's Gate 3"
+    "Overwatch"
    ],
    "clip": {
     "url": "https://www.twitch.tv/lilyth_minerva/clip/MuddyWealthyGooseKlappa-SugGfs3RjHObnpm2",
@@ -842,7 +842,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 6,
+    "viewers": 12,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] C'est Mercredi, c'est DDV ! 😋💜 | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-02T17:00:20Z",
@@ -899,7 +899,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 7,
+    "viewers": 9,
     "jeu": "The Legend of Zelda: Ocarina of Time",
     "titre": "Changement de programme on va sur Zelda ✨  [!bs !fortune !insta !discord ]",
     "depuis": "2026-12-02T13:58:12Z",
@@ -1013,7 +1013,7 @@
    "staff": false,
    "depuis": "2026-10-21",
    "live": {
-    "viewers": 3,
+    "viewers": 5,
     "jeu": "Cat Chaos Tidy Up",
     "titre": "Cats Chaos on range les pitits chats",
     "depuis": "2026-12-02T15:58:05Z",
@@ -1026,7 +1026,7 @@
     "Sort A Lot",
     "Anime Shop Simulator ✨",
     "TV Archive: Tidy Up Together",
-    "Dying Light"
+    "Cat Chaos Tidy Up"
    ],
    "clip": null
   },
@@ -1057,7 +1057,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 22,
+    "viewers": 21,
     "jeu": "Just Place It: Tidy Up the Cozy House",
     "titre": "Journée rangement! #justplaceittidyupthecozyhouse #keymailer",
     "depuis": "2026-12-02T14:05:59Z",
@@ -1164,5 +1164,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-02T17:07:37.754Z"
+ "maj": "2026-12-02T18:07:40.255Z"
 }
