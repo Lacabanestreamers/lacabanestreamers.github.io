@@ -7,7 +7,7 @@
   "membres": 46,
   "affilies": 42,
   "nouveaux30": 4,
-  "heuresLive30": 2318,
+  "heuresLive30": 2325,
   "followsGagnes30": 595,
   "periode": {
    "du": "2026-11-02",
@@ -51,7 +51,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "🌈 Moment chill sur DDV ✨",
+    "depuis": "2026-12-02T20:43:42Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
+   },
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -278,7 +284,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 4,
+    "viewers": 7,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)Night routine !",
     "depuis": "2026-12-02T19:25:25Z",
@@ -329,7 +335,7 @@
     "Splatoon 3",
     "The Survivalists",
     "Pokémon Quest",
-    "My Hero Ultra Rumble"
+    "Tomodachi Life: Living the Dream"
    ],
    "clip": {
     "url": "https://www.twitch.tv/elegaming__/clip/SpoopyBoringMallardFeelsBadMan-vDr0WGbZWjbjdcqD",
@@ -349,7 +355,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 9,
+    "viewers": 8,
     "jeu": "Disney Dreamlight Valley",
     "titre": "✨ DisneyDreamlight Valley 💛| Chill & détente ensemble 💖",
     "depuis": "2026-12-02T19:32:09Z",
@@ -567,13 +573,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 5,
-    "jeu": "VALORANT",
-    "titre": "🔴 LIVE VALORANT 🎯 EST-CE QUE CE SILVER VA ENFIN TOMBER ?! 😭🔥",
-    "depuis": "2026-12-02T17:54:34Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [],
    "jeux": [
@@ -705,7 +705,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 4,
+    "viewers": 8,
     "jeu": "Sons of the Forest",
     "titre": "Allons botter des kuku ! - SONS OF THE FOREST Ft @sahaku__ !lurk !discord",
     "depuis": "2026-12-02T19:30:08Z",
@@ -1071,10 +1071,10 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 14,
+    "viewers": 13,
     "jeu": "Just Place It: Tidy Up the Cozy House",
     "titre": "Journée rangement! #justplaceittidyupthecozyhouse #keymailer",
-    "depuis": "2026-12-02T14:05:59Z",
+    "depuis": "2026-12-02T20:09:41Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
    "premierStream": null,
@@ -1115,7 +1115,7 @@
    "staff": false,
    "depuis": "2026-09-28",
    "live": {
-    "viewers": 4,
+    "viewers": 16,
     "jeu": "Cyberpunk 2077",
     "titre": "😈 PROJECT R - Session BETA TEST Cyberpunk RP 😈 !rs !discord !projectr",
     "depuis": "2026-12-02T20:00:17Z",
@@ -1184,5 +1184,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-02T20:07:36.414Z"
+ "maj": "2026-12-02T21:07:37.017Z"
 }
