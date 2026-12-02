@@ -220,7 +220,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 10,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "✨ DDV : Le DLC ne se finira pas tout seul ! 😄",
+    "depuis": "2026-12-02T12:40:42Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
+   },
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -361,7 +367,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-09",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "[FR] [DDV] ✨ LA SUITE DE L'AVENTURE ! De la magie, des mystères et des surprises 🏰",
+    "depuis": "2026-12-02T12:15:52Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evodp-440x248.jpg"
+   },
    "premierStream": "2024-08-10",
    "succes": [
     {
@@ -457,7 +469,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 7,
+    "jeu": "The Legend of Zelda: Ocarina of Time",
+    "titre": "FR_VT - Partie 2 - Jouons de l'Ocarina !!",
+    "depuis": "2026-12-02T12:57:59Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
+   },
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -700,7 +718,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-14",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Co-working & Studying",
+    "titre": "☕ Co-work décembre : on avance nos projets au chaud sous le plaid",
+    "depuis": "2026-12-02T13:05:38Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mandouee-440x248.jpg"
+   },
    "premierStream": "2024-10-23",
    "succes": [],
    "jeux": [
@@ -1122,5 +1146,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-02T12:07:36.045Z"
+ "maj": "2026-12-02T13:07:36.371Z"
 }
