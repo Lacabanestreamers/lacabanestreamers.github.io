@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2271,
+  "heuresLive30": 2272,
   "followsGagnes30": 590,
   "periode": {
    "du": "2026-11-02",
@@ -278,7 +278,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 3,
+    "viewers": 5,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27) Café, blabla et farm !",
     "depuis": "2026-12-02T08:31:11Z",
@@ -988,7 +988,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-21",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Cat Chaos Tidy Up",
+    "titre": "Cats Chaos on range les pitits chats",
+    "depuis": "2026-12-02T09:01:15Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rggk_obelix_14-440x248.jpg"
+   },
    "premierStream": "2026-08-22",
    "succes": [],
    "jeux": [
@@ -1128,5 +1134,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-02T08:47:22.831Z"
+ "maj": "2026-12-02T09:07:35.359Z"
 }
