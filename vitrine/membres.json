@@ -4,11 +4,11 @@
  "texte": "Une communauté d'entraide et de motivation entre streamers. Viens découvrir nos membres et passe leur dire bonjour en live !",
  "lienDiscord": "",
  "chiffres": {
-  "membres": 45,
-  "affilies": 41,
-  "nouveaux30": 3,
-  "heuresLive30": 2307,
-  "followsGagnes30": 593,
+  "membres": 46,
+  "affilies": 42,
+  "nouveaux30": 4,
+  "heuresLive30": 2314,
+  "followsGagnes30": 595,
   "periode": {
    "du": "2026-11-02",
    "au": "2026-12-02"
@@ -386,13 +386,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 12,
-    "jeu": "World of Warcraft",
-    "titre": "[DROP] Nouveau mode de jeu sur retail !",
-    "depuis": "2026-12-02T15:52:35Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galaadours-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-06-06",
    "succes": [],
    "jeux": [
@@ -464,7 +458,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
+    "viewers": 8,
     "jeu": "The Legend of Zelda: Ocarina of Time",
     "titre": "FR_VT - Partie 2 - Jouons de l'Ocarina !!",
     "depuis": "2026-12-02T12:57:59Z",
@@ -789,6 +783,20 @@
    }
   },
   {
+   "login": "miilae",
+   "nom": "Miilae",
+   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2ad64630-009c-4ff7-9c1d-ba02465b7ec0-profile_image-300x300.jpeg",
+   "bio": "Moi c'est Milaé , 34 ans. Je joue à DBD, CS, aux simulations de vie et aux jeux d'aventure...Bref a peut prêt a tout sauf à des jeux ou je suis douée ! J'aime rire, partager et passer de bons moments même quand mes plans partent complètement en vrille ! Ici c'est humour et bienveillance !",
+   "type": "affiliate",
+   "staff": false,
+   "depuis": "2026-12-02",
+   "live": null,
+   "premierStream": null,
+   "succes": [],
+   "jeux": [],
+   "clip": null
+  },
+  {
    "login": "morganokonrin",
    "nom": "MorganOkonrin",
    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/630cd4f7-b13c-42b3-b940-315aad97390e-profile_image-300x300.jpeg",
@@ -842,14 +850,20 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 12,
+    "viewers": 10,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] C'est Mercredi, c'est DDV ! 😋💜 | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-02T17:00:20Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
    },
    "premierStream": "2025-01-15",
-   "succes": [],
+   "succes": [
+    {
+     "type": "palier",
+     "palier": 350,
+     "date": "2026-12-02"
+    }
+   ],
    "jeux": [
     "Disney Dreamlight Valley",
     "Art",
@@ -898,13 +912,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 9,
-    "jeu": "The Legend of Zelda: Ocarina of Time",
-    "titre": "Changement de programme on va sur Zelda ✨  [!bs !fortune !insta !discord ]",
-    "depuis": "2026-12-02T13:58:12Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_oko_san_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-24",
    "succes": [
     {
@@ -1012,21 +1020,15 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-21",
-   "live": {
-    "viewers": 5,
-    "jeu": "Cat Chaos Tidy Up",
-    "titre": "Cats Chaos on range les pitits chats",
-    "depuis": "2026-12-02T15:58:05Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rggk_obelix_14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-08-22",
    "succes": [],
    "jeux": [
     "The Cozy Board Game Shop: Tidy Up",
     "Sort A Lot",
     "Anime Shop Simulator ✨",
-    "TV Archive: Tidy Up Together",
-    "Cat Chaos Tidy Up"
+    "Cat Chaos Tidy Up",
+    "TV Archive: Tidy Up Together"
    ],
    "clip": null
   },
@@ -1057,7 +1059,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 21,
+    "viewers": 18,
     "jeu": "Just Place It: Tidy Up the Cozy House",
     "titre": "Journée rangement! #justplaceittidyupthecozyhouse #keymailer",
     "depuis": "2026-12-02T14:05:59Z",
@@ -1164,5 +1166,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-02T18:07:40.255Z"
+ "maj": "2026-12-02T19:06:31.127Z"
 }
