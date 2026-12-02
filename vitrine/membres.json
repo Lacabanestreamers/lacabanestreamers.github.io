@@ -7,7 +7,7 @@
   "membres": 45,
   "affilies": 41,
   "nouveaux30": 3,
-  "heuresLive30": 2270,
+  "heuresLive30": 2271,
   "followsGagnes30": 583,
   "periode": {
    "du": "2026-11-02",
@@ -51,13 +51,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 4,
-    "jeu": "Perfectly Folded",
-    "titre": "🌈 Moment chill en rangeant des vêtements ✨",
-    "depuis": "2026-12-01T20:23:22Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -1136,5 +1130,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-02T00:07:37.611Z"
+ "maj": "2026-12-02T01:07:35.279Z"
 }
