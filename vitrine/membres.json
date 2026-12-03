@@ -7,7 +7,7 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2291,
+  "heuresLive30": 2294,
   "followsGagnes30": 604,
   "periode": {
    "du": "2026-11-03",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 6,
+    "viewers": 8,
     "jeu": "Rocket League",
     "titre": "Rocket League/PS5",
     "depuis": "2026-12-03T12:21:28Z",
@@ -1093,7 +1093,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Quiet Bloom",
+    "titre": "Session découverte! #quietbloomFullgame#keymailer",
+    "depuis": "2026-12-03T13:51:31Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1188,5 +1194,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-03T13:07:39.501Z"
+ "maj": "2026-12-03T14:07:36.778Z"
 }
