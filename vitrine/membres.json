@@ -624,7 +624,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 22,
+    "viewers": 18,
     "jeu": "FINAL FANTASY XIV ONLINE",
     "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-03T08:22:27Z",
@@ -968,13 +968,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 9,
-    "jeu": "The Sims 4",
-    "titre": "THE SIMS 4 [FR] | On termine la constu du Camp WoodWind ? | !discord",
-    "depuis": "2026-12-03T08:18:45Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1182,5 +1176,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-03T11:18:25.312Z"
+ "maj": "2026-12-03T12:07:37.334Z"
 }
