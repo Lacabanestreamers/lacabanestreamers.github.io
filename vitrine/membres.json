@@ -7,10 +7,10 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2331,
-  "followsGagnes30": 607,
+  "heuresLive30": 2262,
+  "followsGagnes30": 579,
   "periode": {
-   "du": "2026-11-03",
+   "du": "2026-11-04",
    "au": "2026-12-03"
   }
  },
@@ -178,7 +178,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 2,
     "jeu": "VALORANT",
     "titre": "On essaie de remonter en silver après la descente aux enfers",
     "depuis": "2026-12-03T19:51:50Z",
@@ -335,13 +335,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 1,
-    "jeu": "The Survivalists",
-    "titre": "🏝The survivalists ~ On continue la survie ! - !réseaux",
-    "depuis": "2026-12-03T18:06:03Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -595,7 +589,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 2,
+    "viewers": 5,
     "jeu": "Tomb Raider: Definitive Edition",
     "titre": "👀LIVE TOMB RAIDER 🏹À LA RECHERCHE DES SECRET OUBLIÉ... 😱💎👀",
     "depuis": "2026-12-03T21:22:53Z",
@@ -1107,13 +1101,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 7,
-    "jeu": "Potions Galore",
-    "titre": "La suite des potions! #potionsgalore",
-    "depuis": "2026-12-03T13:51:31Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1208,5 +1196,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-03T22:07:34.840Z"
+ "maj": "2026-12-03T23:07:35.949Z"
 }
