@@ -7,7 +7,7 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2304,
+  "heuresLive30": 2308,
   "followsGagnes30": 604,
   "periode": {
    "du": "2026-11-03",
@@ -139,7 +139,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-22",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Cat Mail Co.",
+    "titre": "Enfin le stream girlz tout cosy",
+    "depuis": "2026-12-03T18:01:01Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asalie-440x248.jpg"
+   },
    "premierStream": "2025-07-27",
    "succes": [
     {
@@ -317,7 +323,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 0,
+    "jeu": "The Survivalists",
+    "titre": "🏝The survivalists ~ On continue la survie ! - !réseaux",
+    "depuis": "2026-12-03T18:06:03Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
+   },
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -624,7 +636,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 14,
+    "viewers": 17,
     "jeu": "Dead by Daylight",
     "titre": "🔞[⛄Badge de noël⛄]  Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-03T08:22:27Z",
@@ -805,13 +817,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": {
-    "viewers": 7,
-    "jeu": "Better Mart Simulator",
-    "titre": "La patronne est la ! tous le monde au travail !!",
-    "depuis": "2026-12-03T15:52:35Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -887,7 +893,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 18,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Farming ? Déco ? Dreamsnap ? Aucune idée de ce qu'on fait mais on joue 😉✨ | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-03T17:00:23Z",
@@ -1196,5 +1202,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-03T17:07:38.523Z"
+ "maj": "2026-12-03T18:07:39.747Z"
 }
