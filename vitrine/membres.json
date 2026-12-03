@@ -7,8 +7,8 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2308,
-  "followsGagnes30": 604,
+  "heuresLive30": 2313,
+  "followsGagnes30": 607,
   "periode": {
    "du": "2026-11-03",
    "au": "2026-12-03"
@@ -140,7 +140,7 @@
    "staff": false,
    "depuis": "2026-09-22",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "Cat Mail Co.",
     "titre": "Enfin le stream girlz tout cosy",
     "depuis": "2026-12-03T18:01:01Z",
@@ -324,7 +324,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 0,
+    "viewers": 1,
     "jeu": "The Survivalists",
     "titre": "🏝The survivalists ~ On continue la survie ! - !réseaux",
     "depuis": "2026-12-03T18:06:03Z",
@@ -340,8 +340,8 @@
    ],
    "jeux": [
     "Minecraft",
-    "Splatoon 3",
     "The Survivalists",
+    "Splatoon 3",
     "Pokémon Quest",
     "Tomodachi Life: Living the Dream"
    ],
@@ -635,13 +635,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 17,
-    "jeu": "Dead by Daylight",
-    "titre": "🔞[⛄Badge de noël⛄]  Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-03T08:22:27Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -893,7 +887,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 18,
+    "viewers": 16,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Farming ? Déco ? Dreamsnap ? Aucune idée de ce qu'on fait mais on joue 😉✨ | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-03T17:00:23Z",
@@ -929,7 +923,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "World of Warcraft",
+    "titre": "Coucou tout le monde, petit live pour découvrir l’univers macabre des entrelacs de l’histoire  !!!",
+    "depuis": "2026-12-03T18:40:43Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1102,7 +1102,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 14,
+    "viewers": 15,
     "jeu": "Potions Galore",
     "titre": "La suite des potions! #potionsgalore",
     "depuis": "2026-12-03T13:51:31Z",
@@ -1202,5 +1202,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-03T18:07:39.747Z"
+ "maj": "2026-12-03T19:07:34.915Z"
 }
