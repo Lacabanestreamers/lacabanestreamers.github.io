@@ -7,7 +7,7 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2290,
+  "heuresLive30": 2291,
   "followsGagnes30": 604,
   "periode": {
    "du": "2026-11-03",
@@ -24,7 +24,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Rocket League",
+    "titre": "Rocket League/PS5",
+    "depuis": "2026-12-03T12:21:28Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -624,9 +630,9 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 18,
-    "jeu": "FINAL FANTASY XIV ONLINE",
-    "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
+    "viewers": 20,
+    "jeu": "Just Chatting",
+    "titre": "🔞[⛄Badge de noël⛄] BAZAR SHOW !!!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-03T08:22:27Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
    },
@@ -833,7 +839,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Just Chatting",
+    "titre": "OMG je montre mon visage et on react à mes vidéos !",
+    "depuis": "2026-12-03T12:45:05Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_morganokonrin-440x248.jpg"
+   },
    "premierStream": "2024-12-03",
    "succes": [],
    "jeux": [
@@ -1176,5 +1188,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-03T12:07:37.334Z"
+ "maj": "2026-12-03T13:07:39.501Z"
 }
