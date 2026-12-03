@@ -7,7 +7,7 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2294,
+  "heuresLive30": 2298,
   "followsGagnes30": 604,
   "periode": {
    "du": "2026-11-03",
@@ -24,13 +24,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": {
-    "viewers": 8,
-    "jeu": "Rocket League",
-    "titre": "Rocket League/PS5",
-    "depuis": "2026-12-03T12:21:28Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -630,7 +624,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 20,
+    "viewers": 17,
     "jeu": "Just Chatting",
     "titre": "🔞[⛄Badge de noël⛄] BAZAR SHOW !!!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-03T08:22:27Z",
@@ -840,7 +834,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "Just Chatting",
     "titre": "OMG je montre mon visage et on react à mes vidéos !",
     "depuis": "2026-12-03T12:45:05Z",
@@ -1094,7 +1088,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 6,
+    "viewers": 12,
     "jeu": "Quiet Bloom",
     "titre": "Session découverte! #quietbloomFullgame#keymailer",
     "depuis": "2026-12-03T13:51:31Z",
@@ -1194,5 +1188,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-03T14:07:36.778Z"
+ "maj": "2026-12-03T15:07:39.252Z"
 }
