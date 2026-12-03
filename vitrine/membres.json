@@ -7,7 +7,7 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2318,
+  "heuresLive30": 2325,
   "followsGagnes30": 607,
   "periode": {
    "du": "2026-11-03",
@@ -51,7 +51,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 15,
+    "jeu": "Dressmaker (2026)",
+    "titre": "🌈 Moment chill entre tissues et machine a coudre dans la couture ✨",
+    "depuis": "2026-12-03T20:28:36Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
+   },
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -140,7 +146,7 @@
    "staff": false,
    "depuis": "2026-09-22",
    "live": {
-    "viewers": 7,
+    "viewers": 5,
     "jeu": "Cat Mail Co.",
     "titre": "Enfin le stream girlz tout cosy",
     "depuis": "2026-12-03T18:01:01Z",
@@ -158,8 +164,8 @@
     "The Red Strings Club",
     "PICO PARK",
     "Slay the Spire II",
-    "The Witch's Bakery",
-    "Cat Mail Co."
+    "Cat Mail Co.",
+    "The Witch's Bakery"
    ],
    "clip": null
   },
@@ -172,7 +178,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 9,
     "jeu": "VALORANT",
     "titre": "On essaie de remonter en silver après la descente aux enfers",
     "depuis": "2026-12-03T19:51:50Z",
@@ -304,7 +310,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 6,
+    "viewers": 12,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27) Night chill and plats !",
     "depuis": "2026-12-03T19:25:17Z",
@@ -336,7 +342,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 1,
+    "viewers": 2,
     "jeu": "The Survivalists",
     "titre": "🏝The survivalists ~ On continue la survie ! - !réseaux",
     "depuis": "2026-12-03T18:06:03Z",
@@ -898,13 +904,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 11,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "[FR] Farming ? Déco ? Dreamsnap ? Aucune idée de ce qu'on fait mais on joue 😉✨ | Disney Dreamlight Valley | !discord !commandes",
-    "depuis": "2026-12-03T17:00:23Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -935,13 +935,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 3,
-    "jeu": "World of Warcraft",
-    "titre": "Coucou tout le monde, petit live pour découvrir l’univers macabre des entrelacs de l’histoire  !!!",
-    "depuis": "2026-12-03T18:40:43Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1114,7 +1108,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 11,
+    "viewers": 10,
     "jeu": "Potions Galore",
     "titre": "La suite des potions! #potionsgalore",
     "depuis": "2026-12-03T13:51:31Z",
@@ -1137,8 +1131,8 @@
     "Loftia",
     "Grand Theft Auto VI",
     "Art",
-    "Milki Delivery",
-    "Just Place It: Tidy Up the Cozy House"
+    "Potions Galore",
+    "Milki Delivery"
    ],
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/SpikyPerfectRuffM4xHeh-3ceqRbO91wWoH2KD",
@@ -1214,5 +1208,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-03T20:07:35.414Z"
+ "maj": "2026-12-03T21:07:36.243Z"
 }
