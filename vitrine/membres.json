@@ -7,8 +7,8 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2288,
-  "followsGagnes30": 597,
+  "heuresLive30": 2290,
+  "followsGagnes30": 604,
   "periode": {
    "du": "2026-11-03",
    "au": "2026-12-03"
@@ -624,7 +624,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 25,
+    "viewers": 22,
     "jeu": "FINAL FANTASY XIV ONLINE",
     "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-03T08:22:27Z",
@@ -1182,5 +1182,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-03T11:07:40.739Z"
+ "maj": "2026-12-03T11:18:25.312Z"
 }
