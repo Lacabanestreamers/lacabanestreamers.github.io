@@ -7,7 +7,7 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2313,
+  "heuresLive30": 2318,
   "followsGagnes30": 607,
   "periode": {
    "du": "2026-11-03",
@@ -140,7 +140,7 @@
    "staff": false,
    "depuis": "2026-09-22",
    "live": {
-    "viewers": 5,
+    "viewers": 7,
     "jeu": "Cat Mail Co.",
     "titre": "Enfin le stream girlz tout cosy",
     "depuis": "2026-12-03T18:01:01Z",
@@ -159,7 +159,7 @@
     "PICO PARK",
     "Slay the Spire II",
     "The Witch's Bakery",
-    "Just Chatting"
+    "Cat Mail Co."
    ],
    "clip": null
   },
@@ -171,7 +171,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "VALORANT",
+    "titre": "On essaie de remonter en silver après la descente aux enfers",
+    "depuis": "2026-12-03T19:51:50Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aulit42369-440x248.jpg"
+   },
    "premierStream": "2025-10-09",
    "succes": [
     {
@@ -297,7 +303,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27) Night chill and plats !",
+    "depuis": "2026-12-03T19:25:17Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -887,7 +899,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 16,
+    "viewers": 11,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Farming ? Déco ? Dreamsnap ? Aucune idée de ce qu'on fait mais on joue 😉✨ | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-03T17:00:23Z",
@@ -924,7 +936,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "World of Warcraft",
     "titre": "Coucou tout le monde, petit live pour découvrir l’univers macabre des entrelacs de l’histoire  !!!",
     "depuis": "2026-12-03T18:40:43Z",
@@ -1102,7 +1114,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 15,
+    "viewers": 11,
     "jeu": "Potions Galore",
     "titre": "La suite des potions! #potionsgalore",
     "depuis": "2026-12-03T13:51:31Z",
@@ -1202,5 +1214,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-03T19:07:34.915Z"
+ "maj": "2026-12-03T20:07:35.414Z"
 }
