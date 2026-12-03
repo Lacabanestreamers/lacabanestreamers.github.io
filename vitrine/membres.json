@@ -7,7 +7,7 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2272,
+  "heuresLive30": 2273,
   "followsGagnes30": 575,
   "periode": {
    "du": "2026-11-03",
@@ -1068,13 +1068,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 13,
-    "jeu": "Just Place It: Tidy Up the Cozy House",
-    "titre": "Journée rangement! #justplaceittidyupthecozyhouse #keymailer",
-    "depuis": "2026-12-02T20:09:41Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1176,5 +1170,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-02T23:33:05.486Z"
+ "maj": "2026-12-03T01:07:37.438Z"
 }
