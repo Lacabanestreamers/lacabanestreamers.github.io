@@ -7,7 +7,7 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2273,
+  "heuresLive30": 2277,
   "followsGagnes30": 597,
   "periode": {
    "du": "2026-11-03",
@@ -629,7 +629,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "FINAL FANTASY XIV ONLINE",
+    "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-12-03T08:22:27Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -786,7 +792,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 4,
+    "viewers": 12,
     "jeu": "Stardew Valley",
     "titre": "Stardew Valley // On va draguer tout le monde, mais c'est OK!  * On est bientôt 160 !!!!!!!!!discord !regles !don",
     "depuis": "2026-12-03T07:43:42Z",
@@ -980,7 +986,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "The Sims",
+    "titre": "THE SIMS [FR] | On redécouvre les Sims 1, je sens que ça va être drôle | !discord",
+    "depuis": "2026-12-03T08:18:45Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
+   },
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1160,7 +1172,7 @@
    "staff": false,
    "depuis": "2026-11-07",
    "live": {
-    "viewers": 1,
+    "viewers": 8,
     "jeu": "Disney Dreamlight Valley",
     "titre": "⭐ DDV | J7 - On continue Keepsake Sea | !discord !lurk",
     "depuis": "2026-12-03T08:05:16Z",
@@ -1194,5 +1206,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-03T08:07:38.591Z"
+ "maj": "2026-12-03T09:07:34.614Z"
 }
