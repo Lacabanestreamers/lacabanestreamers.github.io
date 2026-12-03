@@ -7,7 +7,7 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2283,
+  "heuresLive30": 2288,
   "followsGagnes30": 597,
   "periode": {
    "du": "2026-11-03",
@@ -624,7 +624,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 25,
     "jeu": "FINAL FANTASY XIV ONLINE",
     "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-03T08:22:27Z",
@@ -734,13 +734,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-14",
-   "live": {
-    "viewers": 2,
-    "jeu": "Writing & Reading",
-    "titre": "☕ Lecture de décembre : on avance nos lectures au chaud sous le plaid",
-    "depuis": "2026-12-03T08:01:57Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mandouee-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-10-23",
    "succes": [],
    "jeux": [
@@ -785,13 +779,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-25",
-   "live": {
-    "viewers": 13,
-    "jeu": "Stardew Valley",
-    "titre": "Stardew Valley // On va draguer tout le monde, mais c'est OK!  * On est bientôt 160 !!!!!!!!!discord !regles !don",
-    "depuis": "2026-12-03T07:43:42Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melpastelplay-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-26",
    "succes": [
     {
@@ -981,7 +969,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 11,
+    "viewers": 9,
     "jeu": "The Sims 4",
     "titre": "THE SIMS 4 [FR] | On termine la constu du Camp WoodWind ? | !discord",
     "depuis": "2026-12-03T08:18:45Z",
@@ -1165,13 +1153,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-07",
-   "live": {
-    "viewers": 10,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "⭐ DDV | J7 - On continue Keepsake Sea | !discord !lurk",
-    "depuis": "2026-12-03T08:05:16Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_unoceandedouceur-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1200,5 +1182,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-03T10:07:37.824Z"
+ "maj": "2026-12-03T11:07:40.739Z"
 }
