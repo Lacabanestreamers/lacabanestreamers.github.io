@@ -140,7 +140,7 @@
    "staff": false,
    "depuis": "2026-09-22",
    "live": {
-    "viewers": 7,
+    "viewers": 6,
     "jeu": "Petit Planet",
     "titre": "Petit(e) planète ?",
     "depuis": "2026-12-04T16:04:38Z",
@@ -992,7 +992,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 14,
+    "viewers": 18,
     "jeu": "The Sims 4",
     "titre": "THE SIMS 4 [FR] | Episode 21 : Agathe accouche d'une petite fille et se remari avec Duane ?! 🏠| !perfectlife !agathe",
     "depuis": "2026-12-04T12:28:46Z",
@@ -1212,5 +1212,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T16:53:11.026Z"
+ "maj": "2026-12-04T17:07:35.058Z"
 }
