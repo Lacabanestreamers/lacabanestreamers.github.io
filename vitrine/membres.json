@@ -7,11 +7,11 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2270,
-  "followsGagnes30": 579,
+  "heuresLive30": 2271,
+  "followsGagnes30": 581,
   "periode": {
    "du": "2026-11-04",
-   "au": "2026-12-03"
+   "au": "2026-12-04"
   }
  },
  "agenda": [],
@@ -151,9 +151,9 @@
    "jeux": [
     "The Red Strings Club",
     "Cat Mail Co.",
-    "PICO PARK",
     "Slay the Spire II",
-    "The Witch's Bakery"
+    "The Witch's Bakery",
+    "Just Chatting"
    ],
    "clip": null
   },
@@ -496,8 +496,8 @@
     "Moon Sweepers",
     "R.E.P.O.",
     "Minecraft",
-    "Valheim",
-    "The Legend of Zelda: Ocarina of Time"
+    "The Legend of Zelda: Ocarina of Time",
+    "Fire Emblem: Fortune's Weave"
    ],
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/StylishHardDumplingsKeyboardCat-4n8KJW3moAm-5oLY",
@@ -520,8 +520,8 @@
    "premierStream": "2025-08-30",
    "succes": [],
    "jeux": [
-    "Stardew Valley",
-    "Leaf it Alone"
+    "Leaf it Alone",
+    "Stardew Valley"
    ],
    "clip": null
   },
@@ -534,7 +534,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 0,
+    "viewers": 8,
     "jeu": "Miniatures & Models",
     "titre": "✦ MINIATURE NOËL ✦ On la fini cette maison pain d'épice ? | ✦ NOUVEAUTÉS BOUTIQUE ! ✦ !boutique | #rushto500follows | !liens",
     "depuis": "2026-12-04T07:06:55Z",
@@ -646,9 +646,9 @@
    "jeux": [
     "R.E.P.O.",
     "FINAL FANTASY XIV ONLINE",
-    "Special Events",
     "Overwatch",
-    "Baldur's Gate 3"
+    "Baldur's Gate 3",
+    "Just Chatting"
    ],
    "clip": {
     "url": "https://www.twitch.tv/lilyth_minerva/clip/MuddyWealthyGooseKlappa-SugGfs3RjHObnpm2",
@@ -740,7 +740,6 @@
    "jeux": [
     "Writing & Reading",
     "Co-working & Studying",
-    "Agent A: A Puzzle In Disguise",
     "Fortnite",
     "Genshin Impact"
    ],
@@ -1192,5 +1191,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T07:07:39.184Z"
+ "maj": "2026-12-04T07:46:49.189Z"
 }
