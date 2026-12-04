@@ -7,7 +7,7 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2271,
+  "heuresLive30": 2274,
   "followsGagnes30": 581,
   "periode": {
    "du": "2026-11-04",
@@ -292,7 +292,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 1,
+    "viewers": 4,
     "jeu": "Petit Planet",
     "titre": "On teste Petit Planet de chez Hoyoverse !",
     "depuis": "2026-12-04T07:56:30Z",
@@ -540,7 +540,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 8,
+    "viewers": 17,
     "jeu": "Miniatures & Models",
     "titre": "✦ MINIATURE NOËL ✦ On la fini cette maison pain d'épice ? | ✦ NOUVEAUTÉS BOUTIQUE ! ✦ !boutique | #rushto500follows | !liens",
     "depuis": "2026-12-04T07:06:55Z",
@@ -635,7 +635,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Invokyr",
+    "titre": "🔞[⛄Badge de noël⛄] petit live pas prévu !!!!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-12-04T08:33:34Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -785,7 +791,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 6,
+    "viewers": 10,
     "jeu": "Stardew Valley",
     "titre": "Stardew Valley // On va draguer tout le monde, mais c'est OK!  !discord !regles !don",
     "depuis": "2026-12-04T07:52:57Z",
@@ -1203,5 +1209,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T08:07:34.777Z"
+ "maj": "2026-12-04T09:07:42.596Z"
 }
