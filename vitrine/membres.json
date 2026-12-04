@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2300,
+  "heuresLive30": 2302,
   "followsGagnes30": 591,
   "periode": {
    "du": "2026-11-04",
@@ -140,7 +140,7 @@
    "staff": false,
    "depuis": "2026-09-22",
    "live": {
-    "viewers": 6,
+    "viewers": 8,
     "jeu": "Petit Planet",
     "titre": "Petit(e) planète ?",
     "depuis": "2026-12-04T16:04:38Z",
@@ -159,7 +159,7 @@
     "Cat Mail Co.",
     "Slay the Spire II",
     "The Witch's Bakery",
-    "Just Chatting"
+    "Petit Planet"
    ],
    "clip": null
   },
@@ -991,13 +991,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 18,
-    "jeu": "The Sims 4",
-    "titre": "THE SIMS 4 [FR] | Episode 21 : Agathe accouche d'une petite fille et se remari avec Duane ?! 🏠| !perfectlife !agathe",
-    "depuis": "2026-12-04T12:28:46Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1212,5 +1206,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T17:07:35.058Z"
+ "maj": "2026-12-04T18:07:40.713Z"
 }
