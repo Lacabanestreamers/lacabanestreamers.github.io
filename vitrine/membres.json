@@ -139,7 +139,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-22",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Petit Planet",
+    "titre": "Petit(e) planète ?",
+    "depuis": "2026-12-04T16:04:38Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asalie-440x248.jpg"
+   },
    "premierStream": "2025-07-27",
    "succes": [
     {
@@ -742,13 +748,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-14",
-   "live": {
-    "viewers": 4,
-    "jeu": "Petit Planet",
-    "titre": "🪐 NOUVELLE AVENTURE EN VUE ! On découvre Petit Planet, le cozy game de HoYoverse ! 🏡💫",
-    "depuis": "2026-12-04T13:02:29Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mandouee-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-10-23",
    "succes": [],
    "jeux": [
@@ -933,7 +933,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 4,
     "jeu": "World of Warcraft",
     "titre": "Coucou tout le monde, je continue l'aventure  !!!",
     "depuis": "2026-12-04T12:31:26Z",
@@ -1218,5 +1218,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T15:30:23.634Z"
+ "maj": "2026-12-04T16:07:39.375Z"
 }
