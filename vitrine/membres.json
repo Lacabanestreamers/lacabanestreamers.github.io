@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2304,
+  "heuresLive30": 2310,
   "followsGagnes30": 599,
   "periode": {
    "du": "2026-11-04",
@@ -51,7 +51,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 10,
+    "jeu": "Just Chatting",
+    "titre": "🌈 Moment chill en soirée pyjpyj ✨",
+    "depuis": "2026-12-04T20:29:08Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
+   },
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -235,7 +241,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
+    "viewers": 6,
     "jeu": "CRACK",
     "titre": "✨ CRACK qui va craquer en premier la team A ou la team B ? 😄",
     "depuis": "2026-12-04T19:19:59Z",
@@ -324,7 +330,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 3,
+    "viewers": 1,
     "jeu": "Minecraft",
     "titre": "🏹MC Be ~ On continue la 🏕survie avec les coupings ! - !réseaux",
     "depuis": "2026-12-04T19:19:46Z",
@@ -491,7 +497,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
+    "viewers": 11,
     "jeu": "Among Us",
     "titre": "FR_VT - Qui sera le meilleur crewmate ?",
     "depuis": "2026-12-04T19:37:12Z",
@@ -971,7 +977,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 3,
+    "viewers": 1,
     "jeu": "CRACK",
     "titre": "Quel team crack l'oeuf en premier ? Le team B évidement   [!bs !fortune !insta !discord ]",
     "depuis": "2026-12-04T19:20:26Z",
@@ -1085,7 +1091,7 @@
    "staff": false,
    "depuis": "2026-10-21",
    "live": {
-    "viewers": 2,
+    "viewers": 4,
     "jeu": "Parisian Bistro Simulator",
     "titre": "Parisian Bistro Simulator on ouvre notre bistro",
     "depuis": "2026-12-04T20:03:16Z",
@@ -1129,7 +1135,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 14,
+    "viewers": 17,
     "jeu": "Special Events",
     "titre": "[ANI'SOLIDAIRE J1/3] Top départ! Code Name à 21h! !asso !don",
     "depuis": "2026-12-04T19:13:02Z",
@@ -1236,5 +1242,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T20:07:36.204Z"
+ "maj": "2026-12-04T21:07:36.735Z"
 }
