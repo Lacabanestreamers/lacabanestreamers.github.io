@@ -7,7 +7,7 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2269,
+  "heuresLive30": 2270,
   "followsGagnes30": 579,
   "periode": {
    "du": "2026-11-04",
@@ -24,13 +24,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": {
-    "viewers": 5,
-    "jeu": "Fortnite",
-    "titre": "Fortnite/PS5",
-    "depuis": "2026-12-03T23:47:56Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -188,11 +182,11 @@
     "Graveyard Keeper II"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/aulit42369/clip/NaiveEnticingSnailEagleEye-2lEIeVNOK49qGHuM",
-    "titre": "On bâtit notre petit havre de paix en solo sur Once Human, ambiance chill et loot au poil",
+    "url": "https://www.twitch.tv/aulit42369/clip/CreativeGeniusIcecreamTBTacoLeft-GM9YdlyMcA_-6IYZ",
+    "titre": "On essaie de remonter en silver après la descente aux enfers",
     "vues": 2,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/52c89513-643c-41f9-af4e-95e93823dd92/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-11-26",
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/96c63469-c4e9-484f-9863-7303ab9ae1ba/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-03",
     "duree": 30
    }
   },
@@ -587,11 +581,11 @@
     "Games + Demos"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/lagonbleu_976/clip/DarkSuccessfulMonkeyPhilosoraptor--01deytcUwF_Am6X",
-    "titre": "🔴 VALORANT | les game sont CASSE-C......, GO SACRIFIER L'ÉLO 💀",
-    "vues": 3,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a2ea7571-6390-440e-8fb2-fe4858385621/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-11-27",
+    "url": "https://www.twitch.tv/lagonbleu_976/clip/InnocentCheerfulDelicataKappa-qG7Mr9_8GkJ2lVM8",
+    "titre": "🏙️GTA 6 On continue l'aventure  !!!! 👀",
+    "vues": 4,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/eb64c689-1d30-4627-a8a5-0f8a217b4bf1/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-11-29",
     "duree": 30
    }
   },
@@ -720,7 +714,7 @@
    "clip": {
     "url": "https://www.twitch.tv/lylu_live/clip/GeniusTransparentNuggetsWow-96GZ2Cimq-yNTZUO",
     "titre": "WzBot CLIP | Allons botter des kuku ! - SONS OF THE FOREST Ft @sahaku__ !lurk !discord (by remi100fa",
-    "vues": 2,
+    "vues": 5,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0d663771-7c6f-4927-a0ab-7b98f707c239/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-02",
     "duree": 60
@@ -795,7 +789,14 @@
     "Poppy Playtime: Chapter 3 - Deep Sleep",
     "Aniimo"
    ],
-   "clip": null
+   "clip": {
+    "url": "https://www.twitch.tv/melpastelplay/clip/CallousDifficultDragonFrankerZ-OOHj8mUWv8uwsW4k",
+    "titre": "WzBot CLIP | Stardew Valley // On va draguer tout le monde, mais c'est OK!  * On est bie (by choc_do",
+    "vues": 6,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3867f4e6-123e-4792-9cb1-7a101112171b/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-03",
+    "duree": 60
+   }
   },
   {
    "login": "miilae",
@@ -864,10 +865,10 @@
     "Powder Park"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/mysti94/clip/DeadConfidentMageNinjaGrumpy-V5JJLOU9bs02axPm",
+    "url": "https://www.twitch.tv/mysti94/clip/CogentThirstyPoxStrawBeary-yqBJ5xrel7fNLupX",
     "titre": "WzBot CLIP | [FR] ~ Lundécouverte - Powder Park - Demo ~ (by misschampignon)",
     "vues": 1,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1df1f24c-fcc9-4829-860c-d39b5d731ad0/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/85e936ef-1add-4e0d-b1ff-0011ad4b3567/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-11-30",
     "duree": 60
    }
@@ -897,7 +898,7 @@
    "clip": {
     "url": "https://www.twitch.tv/nabelle_/clip/PhilanthropicZealousMagpieKAPOW-xmTXICXFZx3W_gJ5",
     "titre": "WzBot CLIP | [FR] Début de semaine ensemble, fin du DLC 🧜‍♀️🐚 | Disney Drea (by gotyeahtv)",
-    "vues": 1,
+    "vues": 2,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9189ebe1-1d44-41ba-803c-c54277095889/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-11-30",
     "duree": 60
@@ -1155,7 +1156,14 @@
    "jeux": [
     "Disney Dreamlight Valley"
    ],
-   "clip": null
+   "clip": {
+    "url": "https://www.twitch.tv/unoceandedouceur/clip/MotionlessLaconicChoughTinyFace-6Lcu20pxBsarTs-7",
+    "titre": "le teaser !!",
+    "vues": 11,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a31d01be-9051-4551-80a8-6baf04beb1f1/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-03",
+    "duree": 31
+   }
   },
   {
    "login": "yukaho_35",
@@ -1178,5 +1186,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T01:07:48.830Z"
+ "maj": "2026-12-04T02:07:44.401Z"
 }
