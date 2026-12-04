@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2238,
+  "heuresLive30": 2243,
   "followsGagnes30": 571,
   "periode": {
    "du": "2026-11-05",
@@ -52,7 +52,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 15,
+    "viewers": 13,
     "jeu": "Just Chatting",
     "titre": "🌈 Moment chill en soirée pyjpyj ✨",
     "depuis": "2026-12-04T20:29:08Z",
@@ -68,9 +68,9 @@
    ],
    "jeux": [
     "Disney Dreamlight Valley",
-    "Silver Service",
     "Just Chatting",
     "7 Days to Die",
+    "Silver Service",
     "Crack"
    ],
    "clip": {
@@ -241,7 +241,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 7,
+    "viewers": 5,
     "jeu": "CRACK",
     "titre": "✨ CRACK qui va craquer en premier la team A ou la team B ? 😄",
     "depuis": "2026-12-04T19:19:59Z",
@@ -490,13 +490,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 6,
-    "jeu": "Among Us",
-    "titre": "FR_VT - Qui sera le meilleur crewmate ?",
-    "depuis": "2026-12-04T19:37:12Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -511,11 +505,11 @@
     }
    ],
    "jeux": [
-    "Moon Sweepers",
     "R.E.P.O.",
-    "Minecraft",
+    "Moon Sweepers",
     "The Legend of Zelda: Ocarina of Time",
-    "Fire Emblem: Fortune's Weave"
+    "Fire Emblem: Fortune's Weave",
+    "Minecraft"
    ],
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/StylishHardDumplingsKeyboardCat-4n8KJW3moAm-5oLY",
@@ -944,7 +938,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "World of Warcraft",
+    "titre": "Coucou tout le monde, petit live avant de dormir  !!!",
+    "depuis": "2026-12-04T23:35:43Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -971,7 +971,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 3,
+    "viewers": 1,
     "jeu": "CRACK",
     "titre": "Quel team crack l'oeuf en premier ? Le team B évidement   [!bs !fortune !insta !discord ]",
     "depuis": "2026-12-04T19:20:26Z",
@@ -989,8 +989,8 @@
     "The Legend of Zelda: Ocarina of Time",
     "Invokyr",
     "Art",
-    "Codenames",
-    "CRACK"
+    "CRACK",
+    "Codenames"
    ],
    "clip": {
     "url": "https://www.twitch.tv/oko_san_/clip/WanderingBoringScorpionAMPEnergyCherry-8SY3mfkRMQhk4p3m",
@@ -1123,7 +1123,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 16,
+    "viewers": 14,
     "jeu": "Special Events",
     "titre": "[ANI'SOLIDAIRE J1/3] Top départ! Code Name à 21h! !asso !don",
     "depuis": "2026-12-04T19:13:02Z",
@@ -1230,5 +1230,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T23:07:32.776Z"
+ "maj": "2026-12-04T23:48:21.926Z"
 }
