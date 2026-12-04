@@ -7,10 +7,10 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2317,
-  "followsGagnes30": 599,
+  "heuresLive30": 2238,
+  "followsGagnes30": 571,
   "periode": {
-   "du": "2026-11-04",
+   "du": "2026-11-05",
    "au": "2026-12-04"
   }
  },
@@ -52,7 +52,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 18,
+    "viewers": 15,
     "jeu": "Just Chatting",
     "titre": "🌈 Moment chill en soirée pyjpyj ✨",
     "depuis": "2026-12-04T20:29:08Z",
@@ -241,7 +241,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 3,
+    "viewers": 7,
     "jeu": "CRACK",
     "titre": "✨ CRACK qui va craquer en premier la team A ou la team B ? 😄",
     "depuis": "2026-12-04T19:19:59Z",
@@ -491,7 +491,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 8,
+    "viewers": 6,
     "jeu": "Among Us",
     "titre": "FR_VT - Qui sera le meilleur crewmate ?",
     "depuis": "2026-12-04T19:37:12Z",
@@ -971,7 +971,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "CRACK",
     "titre": "Quel team crack l'oeuf en premier ? Le team B évidement   [!bs !fortune !insta !discord ]",
     "depuis": "2026-12-04T19:20:26Z",
@@ -990,7 +990,7 @@
     "Invokyr",
     "Art",
     "Codenames",
-    "Party Animals"
+    "CRACK"
    ],
    "clip": {
     "url": "https://www.twitch.tv/oko_san_/clip/WanderingBoringScorpionAMPEnergyCherry-8SY3mfkRMQhk4p3m",
@@ -1084,13 +1084,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-21",
-   "live": {
-    "viewers": 4,
-    "jeu": "Parisian Bistro Simulator",
-    "titre": "Parisian Bistro Simulator on ouvre notre bistro",
-    "depuis": "2026-12-04T20:03:16Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rggk_obelix_14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-08-22",
    "succes": [],
    "jeux": [
@@ -1236,5 +1230,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T22:07:34.900Z"
+ "maj": "2026-12-04T23:07:32.776Z"
 }
