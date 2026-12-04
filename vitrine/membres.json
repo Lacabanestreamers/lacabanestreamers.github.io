@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2297,
+  "heuresLive30": 2300,
   "followsGagnes30": 591,
   "periode": {
    "du": "2026-11-04",
@@ -140,7 +140,7 @@
    "staff": false,
    "depuis": "2026-09-22",
    "live": {
-    "viewers": 3,
+    "viewers": 7,
     "jeu": "Petit Planet",
     "titre": "Petit(e) planète ?",
     "depuis": "2026-12-04T16:04:38Z",
@@ -932,13 +932,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 4,
-    "jeu": "World of Warcraft",
-    "titre": "Coucou tout le monde, je continue l'aventure  !!!",
-    "depuis": "2026-12-04T12:31:26Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -998,7 +992,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 12,
+    "viewers": 14,
     "jeu": "The Sims 4",
     "titre": "THE SIMS 4 [FR] | Episode 21 : Agathe accouche d'une petite fille et se remari avec Duane ?! 🏠| !perfectlife !agathe",
     "depuis": "2026-12-04T12:28:46Z",
@@ -1218,5 +1212,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T16:07:39.375Z"
+ "maj": "2026-12-04T16:53:11.026Z"
 }
