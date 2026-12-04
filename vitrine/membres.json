@@ -291,7 +291,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Petit Planet",
+    "titre": "On teste Petit Planet de chez Hoyoverse !",
+    "depuis": "2026-12-04T07:56:30Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -778,7 +784,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-25",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Stardew Valley",
+    "titre": "Stardew Valley // On va draguer tout le monde, mais c'est OK!  !discord !regles !don",
+    "depuis": "2026-12-04T07:52:57Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melpastelplay-440x248.jpg"
+   },
    "premierStream": "2026-03-26",
    "succes": [
     {
@@ -1191,5 +1203,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T07:46:49.189Z"
+ "maj": "2026-12-04T08:07:34.777Z"
 }
