@@ -7,8 +7,8 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2282,
-  "followsGagnes30": 581,
+  "heuresLive30": 2284,
+  "followsGagnes30": 591,
   "periode": {
    "du": "2026-11-04",
    "au": "2026-12-04"
@@ -459,7 +459,7 @@
    "staff": false,
    "depuis": "2026-10-11",
    "live": {
-    "viewers": 9,
+    "viewers": 8,
     "jeu": "Dressmaker (2026)",
     "titre": "Inauguration de l'avatar tout frais tout chaud (de 3 jours mais chuuut) 👗🪡  !commandes",
     "depuis": "2026-12-04T10:38:55Z",
@@ -629,13 +629,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 12,
-    "jeu": "Invokyr",
-    "titre": "🔞[⛄Badge de noël⛄] petit live pas prévu !!!!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-04T08:33:34Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1197,5 +1191,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T11:07:37.976Z"
+ "maj": "2026-12-04T12:07:33.697Z"
 }
