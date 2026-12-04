@@ -7,7 +7,7 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2289,
+  "heuresLive30": 2293,
   "followsGagnes30": 591,
   "periode": {
    "du": "2026-11-04",
@@ -729,7 +729,7 @@
    "staff": false,
    "depuis": "2026-10-14",
    "live": {
-    "viewers": 2,
+    "viewers": 4,
     "jeu": "Petit Planet",
     "titre": "🪐 NOUVELLE AVENTURE EN VUE ! On découvre Petit Planet, le cozy game de HoYoverse ! 🏡💫",
     "depuis": "2026-12-04T13:02:29Z",
@@ -740,9 +740,9 @@
    "jeux": [
     "Writing & Reading",
     "Co-working & Studying",
+    "Petit Planet",
     "Fortnite",
-    "Genshin Impact",
-    "Petit Planet"
+    "Genshin Impact"
    ],
    "clip": null
   },
@@ -1210,5 +1210,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T14:07:34.451Z"
+ "maj": "2026-12-04T15:07:36.125Z"
 }
