@@ -7,8 +7,8 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2302,
-  "followsGagnes30": 591,
+  "heuresLive30": 2303,
+  "followsGagnes30": 599,
   "periode": {
    "du": "2026-11-04",
    "au": "2026-12-04"
@@ -140,7 +140,7 @@
    "staff": false,
    "depuis": "2026-09-22",
    "live": {
-    "viewers": 8,
+    "viewers": 11,
     "jeu": "Petit Planet",
     "titre": "Petit(e) planète ?",
     "depuis": "2026-12-04T16:04:38Z",
@@ -158,8 +158,8 @@
     "The Red Strings Club",
     "Cat Mail Co.",
     "Slay the Spire II",
-    "The Witch's Bakery",
-    "Petit Planet"
+    "Petit Planet",
+    "The Witch's Bakery"
    ],
    "clip": null
   },
@@ -1206,5 +1206,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T18:07:40.713Z"
+ "maj": "2026-12-04T19:07:35.438Z"
 }
