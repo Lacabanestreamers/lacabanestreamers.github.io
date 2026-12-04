@@ -4,10 +4,10 @@
  "texte": "Une communauté d'entraide et de motivation entre streamers. Viens découvrir nos membres et passe leur dire bonjour en live !",
  "lienDiscord": "",
  "chiffres": {
-  "membres": 48,
-  "affilies": 44,
-  "nouveaux30": 5,
-  "heuresLive30": 2293,
+  "membres": 49,
+  "affilies": 45,
+  "nouveaux30": 6,
+  "heuresLive30": 2297,
   "followsGagnes30": 591,
   "periode": {
    "du": "2026-11-04",
@@ -590,6 +590,20 @@
    }
   },
   {
+   "login": "lapetiteanie",
+   "nom": "LapetiteAnie",
+   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/dbc3f444-f3c3-4441-ac82-6fc646f215d7-profile_image-300x300.png",
+   "bio": "🌿 Cozy gamer | 🧸 Collectionneuse de peluches Palia | 🌾 Pro du farming, noob du combat ⚔️✨🎮 5 streams par semaine minimum🕐 8h–12h ou 16h–20h selon mon planning de travail           📩 Pro : lapetiteanie@hotmail.com",
+   "type": "affiliate",
+   "staff": false,
+   "depuis": "2026-12-04",
+   "live": null,
+   "premierStream": null,
+   "succes": [],
+   "jeux": [],
+   "clip": null
+  },
+  {
    "login": "liiapin",
    "nom": "Liiapin",
    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2997b710-116d-46f1-849b-2ca55cac5b7a-profile_image-300x300.png",
@@ -919,7 +933,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 2,
     "jeu": "World of Warcraft",
     "titre": "Coucou tout le monde, je continue l'aventure  !!!",
     "depuis": "2026-12-04T12:31:26Z",
@@ -1015,13 +1029,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 3,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "On continue l'aventure avec Winnie et ses amis !",
-    "depuis": "2026-12-04T13:02:19Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_paygadream-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-05-02",
    "succes": [],
    "jeux": [
@@ -1210,5 +1218,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T15:07:36.125Z"
+ "maj": "2026-12-04T15:30:23.634Z"
 }
