@@ -7,7 +7,7 @@
   "membres": 48,
   "affilies": 44,
   "nouveaux30": 5,
-  "heuresLive30": 2285,
+  "heuresLive30": 2289,
   "followsGagnes30": 591,
   "periode": {
    "du": "2026-11-04",
@@ -729,7 +729,7 @@
    "staff": false,
    "depuis": "2026-10-14",
    "live": {
-    "viewers": 1,
+    "viewers": 2,
     "jeu": "Petit Planet",
     "titre": "🪐 NOUVELLE AVENTURE EN VUE ! On découvre Petit Planet, le cozy game de HoYoverse ! 🏡💫",
     "depuis": "2026-12-04T13:02:29Z",
@@ -741,7 +741,8 @@
     "Writing & Reading",
     "Co-working & Studying",
     "Fortnite",
-    "Genshin Impact"
+    "Genshin Impact",
+    "Petit Planet"
    ],
    "clip": null
   },
@@ -983,7 +984,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 13,
+    "viewers": 12,
     "jeu": "The Sims 4",
     "titre": "THE SIMS 4 [FR] | Episode 21 : Agathe accouche d'une petite fille et se remari avec Duane ?! 🏠| !perfectlife !agathe",
     "depuis": "2026-12-04T12:28:46Z",
@@ -1015,7 +1016,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "Disney Dreamlight Valley",
     "titre": "On continue l'aventure avec Winnie et ses amis !",
     "depuis": "2026-12-04T13:02:19Z",
@@ -1209,5 +1210,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T13:07:38.704Z"
+ "maj": "2026-12-04T14:07:34.451Z"
 }
