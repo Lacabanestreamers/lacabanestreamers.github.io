@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2310,
+  "heuresLive30": 2317,
   "followsGagnes30": 599,
   "periode": {
    "du": "2026-11-04",
@@ -52,7 +52,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 18,
     "jeu": "Just Chatting",
     "titre": "🌈 Moment chill en soirée pyjpyj ✨",
     "depuis": "2026-12-04T20:29:08Z",
@@ -69,8 +69,8 @@
    "jeux": [
     "Disney Dreamlight Valley",
     "Silver Service",
-    "7 Days to Die",
     "Just Chatting",
+    "7 Days to Die",
     "Crack"
    ],
    "clip": {
@@ -241,7 +241,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 3,
     "jeu": "CRACK",
     "titre": "✨ CRACK qui va craquer en premier la team A ou la team B ? 😄",
     "depuis": "2026-12-04T19:19:59Z",
@@ -329,13 +329,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 1,
-    "jeu": "Minecraft",
-    "titre": "🏹MC Be ~ On continue la 🏕survie avec les coupings ! - !réseaux",
-    "depuis": "2026-12-04T19:19:46Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -497,7 +491,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 11,
+    "viewers": 8,
     "jeu": "Among Us",
     "titre": "FR_VT - Qui sera le meilleur crewmate ?",
     "depuis": "2026-12-04T19:37:12Z",
@@ -977,7 +971,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 1,
+    "viewers": 2,
     "jeu": "CRACK",
     "titre": "Quel team crack l'oeuf en premier ? Le team B évidement   [!bs !fortune !insta !discord ]",
     "depuis": "2026-12-04T19:20:26Z",
@@ -1135,7 +1129,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 17,
+    "viewers": 16,
     "jeu": "Special Events",
     "titre": "[ANI'SOLIDAIRE J1/3] Top départ! Code Name à 21h! !asso !don",
     "depuis": "2026-12-04T19:13:02Z",
@@ -1242,5 +1236,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-04T21:07:36.735Z"
+ "maj": "2026-12-04T22:07:34.900Z"
 }
