@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2252,
+  "heuresLive30": 2254,
   "followsGagnes30": 571,
   "periode": {
    "du": "2026-11-05",
@@ -24,13 +24,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": {
-    "viewers": 7,
-    "jeu": "Rocket League",
-    "titre": "Rocket League/PS5",
-    "depuis": "2026-12-05T02:06:01Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -432,7 +426,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "Tavern Talk",
     "titre": "Insomnie au comptoir, histoires au clair de lune 🌙 - Tavern Talk pour vous endormir paisiblement. [!ttc/!commandes]",
     "depuis": "2026-12-05T02:50:15Z",
@@ -1219,5 +1213,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T03:07:36.581Z"
+ "maj": "2026-12-05T04:07:36.522Z"
 }
