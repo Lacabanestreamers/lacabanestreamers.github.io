@@ -357,9 +357,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 18,
-    "jeu": "Art",
-    "titre": "✨Après-midi chill entre Marmottes💛| Coloriage & DDV 💖",
+    "viewers": 13,
+    "jeu": "Petit Planet",
+    "titre": "✨Découverte de Petit Planete💛| Chill & Cool 💖",
     "depuis": "2026-12-05T14:40:13Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
    },
@@ -491,7 +491,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 18,
+    "viewers": 16,
     "jeu": "Fortnite",
     "titre": "FR_VT -  Go Go dernier jour !!",
     "depuis": "2026-12-05T12:38:48Z",
@@ -864,7 +864,7 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 3,
+    "viewers": 2,
     "jeu": "Dead by Daylight",
     "titre": "Tu veux passer un moment cool autour d'un café et de DBD c'est par ici !",
     "depuis": "2026-12-05T15:23:29Z",
@@ -948,13 +948,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 12,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "[FR] Allez on s'attaque au Dreamsnap ❄️✨ | Disney Dreamlight Valley | !discord !commandes",
-    "depuis": "2026-12-05T13:00:13Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1265,5 +1259,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T17:07:44.394Z"
+ "maj": "2026-12-05T18:07:39.707Z"
 }
