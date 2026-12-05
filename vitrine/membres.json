@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2256,
+  "heuresLive30": 2257,
   "followsGagnes30": 571,
   "periode": {
    "du": "2026-11-05",
@@ -426,7 +426,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 17,
+    "viewers": 13,
     "jeu": "Tavern Talk",
     "titre": "Insomnie au comptoir, histoires au clair de lune 🌙 - Tavern Talk pour vous endormir paisiblement. [!ttc/!commandes]",
     "depuis": "2026-12-05T02:50:15Z",
@@ -1213,5 +1213,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T06:07:36.051Z"
+ "maj": "2026-12-05T07:07:39.166Z"
 }
