@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 7,
-  "heuresLive30": 2285,
+  "heuresLive30": 2290,
   "followsGagnes30": 583,
   "periode": {
    "du": "2026-11-05",
@@ -317,7 +317,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Splatoon 3",
+    "titre": "🦑Splatoon 3 ~ MULTI ensemble ! - !CA !réseaux",
+    "depuis": "2026-12-05T16:09:38Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
+   },
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -351,7 +357,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 15,
+    "viewers": 17,
     "jeu": "Art",
     "titre": "✨Après-midi chill entre Marmottes💛| Coloriage & DDV 💖",
     "depuis": "2026-12-05T14:40:13Z",
@@ -485,7 +491,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 29,
+    "viewers": 19,
     "jeu": "Fortnite",
     "titre": "FR_VT -  Go Go dernier jour !!",
     "depuis": "2026-12-05T12:38:48Z",
@@ -581,7 +587,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Fortnite",
+    "titre": "👀Dernier boost fortnite   event requiem💎👀",
+    "depuis": "2026-12-05T16:20:23Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [],
    "jeux": [
@@ -852,7 +864,7 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 5,
+    "viewers": 3,
     "jeu": "Dead by Daylight",
     "titre": "Tu veux passer un moment cool autour d'un café et de DBD c'est par ici !",
     "depuis": "2026-12-05T15:23:29Z",
@@ -861,7 +873,8 @@
    "premierStream": null,
    "succes": [],
    "jeux": [
-    "Better Mart Simulator"
+    "Better Mart Simulator",
+    "Dead by Daylight"
    ],
    "clip": null
   },
@@ -936,7 +949,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 21,
+    "viewers": 22,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Allez on s'attaque au Dreamsnap ❄️✨ | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-05T13:00:13Z",
@@ -1145,9 +1158,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 20,
+    "viewers": 18,
     "jeu": "Special Events",
-    "titre": "[ANI'SOLIDAIRE J2/3] Session démos! Salt & Soul, pocket chef's adventure.  Bourrez les dons !asso !don",
+    "titre": "[ANI'SOLIDAIRE J2/3] Session démos Oomi's Nook! Bourrez les dons !asso !don",
     "depuis": "2026-12-05T09:51:51Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1169,7 +1182,7 @@
     "Grand Theft Auto VI",
     "Art",
     "Potions Galore",
-    "Milki Delivery"
+    "Special Events"
    ],
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/SpikyPerfectRuffM4xHeh-3ceqRbO91wWoH2KD",
@@ -1252,5 +1265,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T16:07:34.755Z"
+ "maj": "2026-12-05T17:03:31.965Z"
 }
