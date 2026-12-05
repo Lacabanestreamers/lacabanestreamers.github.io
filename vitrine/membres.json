@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2268,
+  "heuresLive30": 2270,
   "followsGagnes30": 583,
   "periode": {
    "du": "2026-11-05",
@@ -235,7 +235,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 14,
+    "viewers": 16,
     "jeu": "Petit Planet",
     "titre": "🌿 Découverte de Petit Planet !  détente, exploration  et petits secrets 😄",
     "depuis": "2026-12-05T09:47:30Z",
@@ -484,7 +484,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "Fortnite",
+    "titre": "FR_VT -  Go Go dernier jour !!",
+    "depuis": "2026-12-05T12:38:48Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
+   },
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -847,7 +853,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-03",
-   "live": null,
+   "live": {
+    "viewers": 7,
+    "jeu": "Lego & Brickbuilding",
+    "titre": "🎃  Ma première fois en lego avec vous 🤯 🫣 Combien de temps avant la crise de nerfs?😅 ☃️",
+    "depuis": "2026-12-05T12:53:04Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mme_bhs-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [],
@@ -906,7 +918,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "[FR] Allez on s'attaque au Dreamsnap ❄️✨ | Disney Dreamlight Valley | !discord !commandes",
+    "depuis": "2026-12-05T13:00:13Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
+   },
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1110,9 +1128,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 12,
+    "viewers": 15,
     "jeu": "Special Events",
-    "titre": "[ANI'SOLIDAIRE J2/3]  Vous voulez entendre des n'animaux qui crient partout? Bourrez les dons !asso !don",
+    "titre": "[ANI'SOLIDAIRE J2/3]  Session discussion sur #whiskersofyesterday  Bourrez les dons !asso !don",
     "depuis": "2026-12-05T09:51:51Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1217,5 +1235,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T12:07:35.344Z"
+ "maj": "2026-12-05T13:07:35.291Z"
 }
