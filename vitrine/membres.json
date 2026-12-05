@@ -4,10 +4,10 @@
  "texte": "Une communauté d'entraide et de motivation entre streamers. Viens découvrir nos membres et passe leur dire bonjour en live !",
  "lienDiscord": "",
  "chiffres": {
-  "membres": 49,
-  "affilies": 45,
-  "nouveaux30": 6,
-  "heuresLive30": 2275,
+  "membres": 50,
+  "affilies": 46,
+  "nouveaux30": 7,
+  "heuresLive30": 2280,
   "followsGagnes30": 583,
   "periode": {
    "du": "2026-11-05",
@@ -234,13 +234,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 13,
-    "jeu": "Petit Planet",
-    "titre": "🌿 Découverte de Petit Planet !  détente, exploration  et petits secrets 😄",
-    "depuis": "2026-12-05T09:47:30Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -485,7 +479,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 13,
+    "viewers": 24,
     "jeu": "Fortnite",
     "titre": "FR_VT -  Go Go dernier jour !!",
     "depuis": "2026-12-05T12:38:48Z",
@@ -620,6 +614,20 @@
     "date": "2026-11-28",
     "duree": 60
    }
+  },
+  {
+   "login": "lapetiteanie",
+   "nom": "LapetiteAnie",
+   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/dbc3f444-f3c3-4441-ac82-6fc646f215d7-profile_image-300x300.png",
+   "bio": "🌿 Cozy gamer | 🧸 Collectionneuse de peluches Palia | 🌾 Pro du farming, noob du combat ⚔️✨🎮 5 streams par semaine minimum🕐 8h–12h ou 16h–20h selon mon planning de travail           📩 Pro : lapetiteanie@hotmail.com",
+   "type": "affiliate",
+   "staff": false,
+   "depuis": "2026-12-05",
+   "live": null,
+   "premierStream": null,
+   "succes": [],
+   "jeux": [],
+   "clip": null
   },
   {
    "login": "liiapin",
@@ -854,7 +862,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 16,
+    "viewers": 14,
     "jeu": "Lego & Brickbuilding",
     "titre": "🎃  Ma première fois en lego avec vous 🤯 🫣 Combien de temps avant la crise de nerfs?😅 ☃️",
     "depuis": "2026-12-05T12:53:04Z",
@@ -921,7 +929,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 14,
+    "viewers": 12,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Allez on s'attaque au Dreamsnap ❄️✨ | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-05T13:00:13Z",
@@ -1130,9 +1138,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 19,
+    "viewers": 20,
     "jeu": "Special Events",
-    "titre": "[ANI'SOLIDAIRE J2/3]  Session discussion sur #whiskersofyesterday  Bourrez les dons !asso !don",
+    "titre": "[ANI'SOLIDAIRE J2/3] Tierlist des canards avec Ashley  Bourrez les dons !asso !don",
     "depuis": "2026-12-05T09:51:51Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1237,5 +1245,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T14:07:34.105Z"
+ "maj": "2026-12-05T14:36:51.399Z"
 }
