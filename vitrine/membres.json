@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2303,
+  "heuresLive30": 2308,
   "followsGagnes30": 598,
   "periode": {
    "du": "2026-11-05",
@@ -51,7 +51,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 15,
+    "jeu": "7 Days to Die",
+    "titre": "✨Cassage de tête avec les cops✨",
+    "depuis": "2026-12-05T19:54:05Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
+   },
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -165,7 +171,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "7 Days to Die",
+    "titre": "Fracassage de zombie , reconstruction de base, c'est partie pour 7D2D",
+    "depuis": "2026-12-05T19:53:28Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aulit42369-440x248.jpg"
+   },
    "premierStream": "2025-10-09",
    "succes": [
     {
@@ -357,7 +369,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 16,
+    "viewers": 9,
     "jeu": "Petit Planet",
     "titre": "✨Découverte de Petit Planete💛| Chill & Cool 💖",
     "depuis": "2026-12-05T14:40:13Z",
@@ -582,13 +594,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 2,
-    "jeu": "Fortnite",
-    "titre": "👀Dernier boost fortnite   event requiem💎👀",
-    "depuis": "2026-12-05T16:20:23Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [],
    "jeux": [
@@ -954,13 +960,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 3,
-    "jeu": "World of Warcraft",
-    "titre": "Coucou tout le monde, aujourd'hui je m'occupe de ma mage  !!!",
-    "depuis": "2026-12-05T18:28:31Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1133,9 +1133,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 20,
+    "viewers": 15,
     "jeu": "Special Events",
-    "titre": "[ANI'SOLIDAIRE J2/3] On range des trucs! Bourrez les dons !asso !don",
+    "titre": "[ANI'SOLIDAIRE J2/3] Content Warning! Bourrez les dons !asso !don",
     "depuis": "2026-12-05T09:51:51Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1240,5 +1240,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T19:07:44.082Z"
+ "maj": "2026-12-05T20:07:35.904Z"
 }
