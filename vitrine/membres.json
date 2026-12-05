@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2252,
+  "heuresLive30": 2256,
   "followsGagnes30": 578,
   "periode": {
    "du": "2026-11-06",
@@ -68,8 +68,8 @@
    ],
    "jeux": [
     "Disney Dreamlight Valley",
-    "Just Chatting",
     "7 Days to Die",
+    "Just Chatting",
     "Silver Service",
     "Crack"
    ],
@@ -172,7 +172,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 9,
     "jeu": "7 Days to Die",
     "titre": "Fracassage de zombie , reconstruction de base, c'est partie pour 7D2D",
     "depuis": "2026-12-05T19:53:28Z",
@@ -1127,7 +1127,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 12,
+    "viewers": 15,
     "jeu": "Special Events",
     "titre": "[ANI'SOLIDAIRE J2/3] R.E.P.O! Bourrez les dons !asso !don",
     "depuis": "2026-12-05T09:51:51Z",
@@ -1234,5 +1234,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T23:06:12.172Z"
+ "maj": "2026-12-05T23:07:39.765Z"
 }
