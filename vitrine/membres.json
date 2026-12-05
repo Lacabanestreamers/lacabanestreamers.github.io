@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2270,
+  "heuresLive30": 2275,
   "followsGagnes30": 583,
   "periode": {
    "du": "2026-11-05",
@@ -235,7 +235,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 16,
+    "viewers": 13,
     "jeu": "Petit Planet",
     "titre": "🌿 Découverte de Petit Planet !  détente, exploration  et petits secrets 😄",
     "depuis": "2026-12-05T09:47:30Z",
@@ -485,7 +485,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
+    "viewers": 13,
     "jeu": "Fortnite",
     "titre": "FR_VT -  Go Go dernier jour !!",
     "depuis": "2026-12-05T12:38:48Z",
@@ -854,7 +854,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 7,
+    "viewers": 16,
     "jeu": "Lego & Brickbuilding",
     "titre": "🎃  Ma première fois en lego avec vous 🤯 🫣 Combien de temps avant la crise de nerfs?😅 ☃️",
     "depuis": "2026-12-05T12:53:04Z",
@@ -862,7 +862,9 @@
    },
    "premierStream": null,
    "succes": [],
-   "jeux": [],
+   "jeux": [
+    "Lego & Brickbuilding"
+   ],
    "clip": null
   },
   {
@@ -919,7 +921,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 5,
+    "viewers": 14,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Allez on s'attaque au Dreamsnap ❄️✨ | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-05T13:00:13Z",
@@ -1128,7 +1130,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 15,
+    "viewers": 19,
     "jeu": "Special Events",
     "titre": "[ANI'SOLIDAIRE J2/3]  Session discussion sur #whiskersofyesterday  Bourrez les dons !asso !don",
     "depuis": "2026-12-05T09:51:51Z",
@@ -1235,5 +1237,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T13:07:35.291Z"
+ "maj": "2026-12-05T14:07:34.105Z"
 }
