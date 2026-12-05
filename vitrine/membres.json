@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2250,
+  "heuresLive30": 2252,
   "followsGagnes30": 571,
   "periode": {
    "du": "2026-11-05",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 13,
+    "viewers": 7,
     "jeu": "Rocket League",
     "titre": "Rocket League/PS5",
     "depuis": "2026-12-05T02:06:01Z",
@@ -431,7 +431,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Tavern Talk",
+    "titre": "Insomnie au comptoir, histoires au clair de lune 🌙 - Tavern Talk pour vous endormir paisiblement. [!ttc/!commandes]",
+    "depuis": "2026-12-05T02:50:15Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
+   },
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -939,13 +945,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 2,
-    "jeu": "World of Warcraft",
-    "titre": "Coucou tout le monde, petit live avant de dormir  !!!",
-    "depuis": "2026-12-04T23:35:43Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1219,5 +1219,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T02:07:45.457Z"
+ "maj": "2026-12-05T03:07:36.581Z"
 }
