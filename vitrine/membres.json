@@ -7,11 +7,11 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2257,
-  "followsGagnes30": 571,
+  "heuresLive30": 2258,
+  "followsGagnes30": 581,
   "periode": {
    "du": "2026-11-05",
-   "au": "2026-12-04"
+   "au": "2026-12-05"
   }
  },
  "agenda": [],
@@ -331,7 +331,7 @@
     "The Survivalists",
     "Splatoon 3",
     "Pokémon Quest",
-    "Tomodachi Life: Living the Dream"
+    "My Hero Ultra Rumble"
    ],
    "clip": {
     "url": "https://www.twitch.tv/elegaming__/clip/KnottyCogentMallardCclamChamp-WgIds_zlHeKSuChO",
@@ -526,8 +526,7 @@
    "premierStream": "2025-08-30",
    "succes": [],
    "jeux": [
-    "Leaf it Alone",
-    "Stardew Valley"
+    "Leaf it Alone"
    ],
    "clip": null
   },
@@ -582,9 +581,9 @@
    "jeux": [
     "VALORANT",
     "Grand Theft Auto VI",
-    "Fortnite",
     "League of Legends",
-    "Games + Demos"
+    "Games + Demos",
+    "Tomb Raider: Definitive Edition"
    ],
    "clip": {
     "url": "https://www.twitch.tv/lagonbleu_976/clip/InnocentCheerfulDelicataKappa-qG7Mr9_8GkJ2lVM8",
@@ -733,9 +732,9 @@
    "succes": [],
    "jeux": [
     "Phasmophobia",
-    "Toilet 8",
     "R.E.P.O.",
     "Sons of the Forest",
+    "Toilet 8",
     "PEAK"
    ],
    "clip": {
@@ -813,7 +812,6 @@
     "Stardew Valley",
     "Poppy Playtime: Chapter 4 - Safe Haven",
     "Among the Sleep",
-    "Poppy Playtime: Chapter 3 - Deep Sleep",
     "Aniimo"
    ],
    "clip": {
@@ -1078,9 +1076,9 @@
    "succes": [],
    "jeux": [
     "The Cozy Board Game Shop: Tidy Up",
-    "Sort A Lot",
     "Anime Shop Simulator ✨",
     "Cat Chaos Tidy Up",
+    "Sort A Lot",
     "TV Archive: Tidy Up Together"
    ],
    "clip": null
@@ -1213,5 +1211,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T07:07:39.166Z"
+ "maj": "2026-12-05T07:28:09.960Z"
 }
