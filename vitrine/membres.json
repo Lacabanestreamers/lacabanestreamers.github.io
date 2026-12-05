@@ -7,10 +7,10 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2317,
-  "followsGagnes30": 598,
+  "heuresLive30": 2252,
+  "followsGagnes30": 578,
   "periode": {
-   "du": "2026-11-05",
+   "du": "2026-11-06",
    "au": "2026-12-05"
   }
  },
@@ -52,7 +52,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 6,
     "jeu": "7 Days to Die",
     "titre": "✨Cassage de tête avec les cops✨",
     "depuis": "2026-12-05T19:54:05Z",
@@ -1127,7 +1127,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 13,
+    "viewers": 12,
     "jeu": "Special Events",
     "titre": "[ANI'SOLIDAIRE J2/3] R.E.P.O! Bourrez les dons !asso !don",
     "depuis": "2026-12-05T09:51:51Z",
@@ -1234,5 +1234,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T22:07:33.996Z"
+ "maj": "2026-12-05T23:06:12.172Z"
 }
