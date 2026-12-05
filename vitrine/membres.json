@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2258,
+  "heuresLive30": 2259,
   "followsGagnes30": 581,
   "periode": {
    "du": "2026-11-05",
@@ -426,7 +426,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 14,
+    "viewers": 15,
     "jeu": "Tavern Talk",
     "titre": "Insomnie au comptoir, histoires au clair de lune 🌙 - Tavern Talk pour vous endormir paisiblement. [!ttc/!commandes]",
     "depuis": "2026-12-05T02:50:15Z",
@@ -442,10 +442,10 @@
    ],
    "jeux": [
     "Writing & Reading",
+    "Tavern Talk",
     "7 Days to Die",
     "Just Chatting",
-    "PEAK",
-    "Photomaly"
+    "PEAK"
    ],
    "clip": {
     "url": "https://www.twitch.tv/galyssiane/clip/ScaryThankfulDelicataTwitchRaid-QBP5Gnp2QweGTPqk",
@@ -1175,7 +1175,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-07",
-   "live": null,
+   "live": {
+    "viewers": 10,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "⭐ DDV | J8 - On continue Keepsake Sea | !discord !lurk",
+    "depuis": "2026-12-05T08:07:33Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_unoceandedouceur-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1211,5 +1217,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T08:07:33.949Z"
+ "maj": "2026-12-05T09:07:35.428Z"
 }
