@@ -426,7 +426,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
+    "viewers": 14,
     "jeu": "Tavern Talk",
     "titre": "Insomnie au comptoir, histoires au clair de lune 🌙 - Tavern Talk pour vous endormir paisiblement. [!ttc/!commandes]",
     "depuis": "2026-12-05T02:50:15Z",
@@ -1211,5 +1211,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T07:28:09.960Z"
+ "maj": "2026-12-05T08:07:33.949Z"
 }
