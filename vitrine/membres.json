@@ -4,11 +4,11 @@
  "texte": "Une communauté d'entraide et de motivation entre streamers. Viens découvrir nos membres et passe leur dire bonjour en live !",
  "lienDiscord": "",
  "chiffres": {
-  "membres": 50,
-  "affilies": 46,
-  "nouveaux30": 7,
-  "heuresLive30": 2297,
-  "followsGagnes30": 583,
+  "membres": 49,
+  "affilies": 45,
+  "nouveaux30": 6,
+  "heuresLive30": 2303,
+  "followsGagnes30": 598,
   "periode": {
    "du": "2026-11-05",
    "au": "2026-12-05"
@@ -318,10 +318,10 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 5,
-    "jeu": "Splatoon 3",
-    "titre": "🦑Splatoon 3 ~ MULTI ensemble ! - !CA !réseaux",
-    "depuis": "2026-12-05T16:09:38Z",
+    "viewers": 1,
+    "jeu": "Minecraft",
+    "titre": "🏹MC Be ~ On continue la 🏕survie avec les coupings ! - !réseaux",
+    "depuis": "2026-12-05T18:14:03Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
    },
    "premierStream": "2024-08-12",
@@ -357,7 +357,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
+    "viewers": 16,
     "jeu": "Petit Planet",
     "titre": "✨Découverte de Petit Planete💛| Chill & Cool 💖",
     "depuis": "2026-12-05T14:40:13Z",
@@ -375,7 +375,8 @@
     "Disney Dreamlight Valley",
     "Art",
     "Silver Service",
-    "Farming"
+    "Farming",
+    "Petit Planet"
    ],
    "clip": null
   },
@@ -490,13 +491,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 16,
-    "jeu": "Fortnite",
-    "titre": "FR_VT -  Go Go dernier jour !!",
-    "depuis": "2026-12-05T12:38:48Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -599,8 +594,8 @@
    "jeux": [
     "VALORANT",
     "Grand Theft Auto VI",
-    "League of Legends",
     "Fortnite",
+    "League of Legends",
     "Games + Demos"
    ],
    "clip": {
@@ -632,20 +627,6 @@
     "date": "2026-11-28",
     "duree": 60
    }
-  },
-  {
-   "login": "lapetiteanie",
-   "nom": "LapetiteAnie",
-   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/dbc3f444-f3c3-4441-ac82-6fc646f215d7-profile_image-300x300.png",
-   "bio": "🌿 Cozy gamer | 🧸 Collectionneuse de peluches Palia | 🌾 Pro du farming, noob du combat ⚔️✨🎮 5 streams par semaine minimum🕐 8h–12h ou 16h–20h selon mon planning de travail           📩 Pro : lapetiteanie@hotmail.com",
-   "type": "affiliate",
-   "staff": false,
-   "depuis": "2026-12-05",
-   "live": null,
-   "premierStream": null,
-   "succes": [],
-   "jeux": [],
-   "clip": null
   },
   {
    "login": "liiapin",
@@ -863,18 +844,12 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": {
-    "viewers": 2,
-    "jeu": "Dead by Daylight",
-    "titre": "Tu veux passer un moment cool autour d'un café et de DBD c'est par ici !",
-    "depuis": "2026-12-05T15:23:29Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
-    "Better Mart Simulator",
-    "Dead by Daylight"
+    "Dead by Daylight",
+    "Better Mart Simulator"
    ],
    "clip": null
   },
@@ -979,7 +954,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "World of Warcraft",
+    "titre": "Coucou tout le monde, aujourd'hui je m'occupe de ma mage  !!!",
+    "depuis": "2026-12-05T18:28:31Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1152,9 +1133,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 19,
+    "viewers": 20,
     "jeu": "Special Events",
-    "titre": "[ANI'SOLIDAIRE J2/3] Session démos Oomi's Nook! Bourrez les dons !asso !don",
+    "titre": "[ANI'SOLIDAIRE J2/3] On range des trucs! Bourrez les dons !asso !don",
     "depuis": "2026-12-05T09:51:51Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1175,8 +1156,8 @@
     "Loftia",
     "Grand Theft Auto VI",
     "Art",
-    "Potions Galore",
-    "Special Events"
+    "Special Events",
+    "Potions Galore"
    ],
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/SpikyPerfectRuffM4xHeh-3ceqRbO91wWoH2KD",
@@ -1259,5 +1240,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T18:07:39.707Z"
+ "maj": "2026-12-05T19:07:44.082Z"
 }
