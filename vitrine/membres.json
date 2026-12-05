@@ -350,7 +350,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 10,
+    "jeu": "Art",
+    "titre": "✨Après-midi chill entre Marmottes💛| Coloriage & DDV 💖",
+    "depuis": "2026-12-05T14:40:13Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
+   },
    "premierStream": "2025-05-25",
    "succes": [
     {
@@ -479,7 +485,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 24,
+    "viewers": 26,
     "jeu": "Fortnite",
     "titre": "FR_VT -  Go Go dernier jour !!",
     "depuis": "2026-12-05T12:38:48Z",
@@ -863,8 +869,8 @@
    "depuis": "2026-12-03",
    "live": {
     "viewers": 14,
-    "jeu": "Lego & Brickbuilding",
-    "titre": "🎃  Ma première fois en lego avec vous 🤯 🫣 Combien de temps avant la crise de nerfs?😅 ☃️",
+    "jeu": "Cosy Housing",
+    "titre": "🎃  Le grand nettoyage du père noël ! Cosy | Rangement |☃️",
     "depuis": "2026-12-05T12:53:04Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mme_bhs-440x248.jpg"
    },
@@ -929,7 +935,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 12,
+    "viewers": 14,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Allez on s'attaque au Dreamsnap ❄️✨ | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-05T13:00:13Z",
@@ -1245,5 +1251,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T14:36:51.399Z"
+ "maj": "2026-12-05T15:07:36.929Z"
 }
