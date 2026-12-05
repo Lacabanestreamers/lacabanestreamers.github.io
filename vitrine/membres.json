@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2313,
+  "heuresLive30": 2317,
   "followsGagnes30": 598,
   "periode": {
    "du": "2026-11-05",
@@ -52,7 +52,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 8,
     "jeu": "7 Days to Die",
     "titre": "✨Cassage de tête avec les cops✨",
     "depuis": "2026-12-05T19:54:05Z",
@@ -172,7 +172,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 10,
     "jeu": "7 Days to Die",
     "titre": "Fracassage de zombie , reconstruction de base, c'est partie pour 7D2D",
     "depuis": "2026-12-05T19:53:28Z",
@@ -1127,9 +1127,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 12,
+    "viewers": 13,
     "jeu": "Special Events",
-    "titre": "[ANI'SOLIDAIRE J2/3] Content Warning! Bourrez les dons !asso !don",
+    "titre": "[ANI'SOLIDAIRE J2/3] R.E.P.O! Bourrez les dons !asso !don",
     "depuis": "2026-12-05T09:51:51Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1234,5 +1234,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T21:07:37.649Z"
+ "maj": "2026-12-05T22:07:33.996Z"
 }
