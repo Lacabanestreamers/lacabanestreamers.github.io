@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2261,
+  "heuresLive30": 2265,
   "followsGagnes30": 581,
   "periode": {
    "du": "2026-11-05",
@@ -235,7 +235,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 7,
+    "viewers": 8,
     "jeu": "Petit Planet",
     "titre": "🌿 Découverte de Petit Planet !  détente, exploration  et petits secrets 😄",
     "depuis": "2026-12-05T09:47:30Z",
@@ -1110,7 +1110,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 4,
+    "viewers": 8,
     "jeu": "Special Events",
     "titre": "[ANI'SOLIDAIRE J2/3]  Vous voulez entendre des n'animaux qui crient partout? Bourrez les dons !asso !don",
     "depuis": "2026-12-05T09:51:51Z",
@@ -1154,7 +1154,7 @@
    "staff": false,
    "depuis": "2026-09-28",
    "live": {
-    "viewers": 3,
+    "viewers": 8,
     "jeu": "Cyberpunk 2077",
     "titre": "🧠[EP:44] DLC - PHANTOM LIBERTY🧠 !rs !discord",
     "depuis": "2026-12-05T10:00:14Z",
@@ -1187,13 +1187,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-07",
-   "live": {
-    "viewers": 22,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "⭐ DDV | J8 - On continue Keepsake Sea | !discord !lurk",
-    "depuis": "2026-12-05T08:07:33Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_unoceandedouceur-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1229,5 +1223,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T10:07:33.292Z"
+ "maj": "2026-12-05T11:07:41.874Z"
 }
