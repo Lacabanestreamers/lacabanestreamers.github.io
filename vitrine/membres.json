@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2308,
+  "heuresLive30": 2313,
   "followsGagnes30": 598,
   "periode": {
    "du": "2026-11-05",
@@ -52,7 +52,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 15,
+    "viewers": 11,
     "jeu": "7 Days to Die",
     "titre": "✨Cassage de tête avec les cops✨",
     "depuis": "2026-12-05T19:54:05Z",
@@ -368,13 +368,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 9,
-    "jeu": "Petit Planet",
-    "titre": "✨Découverte de Petit Planete💛| Chill & Cool 💖",
-    "depuis": "2026-12-05T14:40:13Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-05-25",
    "succes": [
     {
@@ -386,9 +380,9 @@
    "jeux": [
     "Disney Dreamlight Valley",
     "Art",
+    "Petit Planet",
     "Silver Service",
-    "Farming",
-    "Petit Planet"
+    "Farming"
    ],
    "clip": null
   },
@@ -1133,7 +1127,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 15,
+    "viewers": 12,
     "jeu": "Special Events",
     "titre": "[ANI'SOLIDAIRE J2/3] Content Warning! Bourrez les dons !asso !don",
     "depuis": "2026-12-05T09:51:51Z",
@@ -1155,8 +1149,8 @@
    "jeux": [
     "Loftia",
     "Grand Theft Auto VI",
-    "Art",
     "Special Events",
+    "Art",
     "Potions Galore"
    ],
    "clip": {
@@ -1240,5 +1234,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T20:07:35.904Z"
+ "maj": "2026-12-05T21:07:37.649Z"
 }
