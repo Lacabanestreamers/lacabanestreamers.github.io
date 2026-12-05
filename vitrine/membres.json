@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2244,
+  "heuresLive30": 2248,
   "followsGagnes30": 571,
   "periode": {
    "du": "2026-11-05",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 4,
+    "viewers": 6,
     "jeu": "Games + Demos",
     "titre": "Uncharted collection/PS4",
     "depuis": "2026-12-04T23:51:37Z",
@@ -57,13 +57,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 11,
-    "jeu": "Just Chatting",
-    "titre": "🌈 Moment chill en soirée pyjpyj ✨",
-    "depuis": "2026-12-04T20:29:08Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -939,7 +933,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 1,
+    "viewers": 2,
     "jeu": "World of Warcraft",
     "titre": "Coucou tout le monde, petit live avant de dormir  !!!",
     "depuis": "2026-12-04T23:35:43Z",
@@ -1116,13 +1110,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 13,
-    "jeu": "Special Events",
-    "titre": "[ANI'SOLIDAIRE J1/3] Top départ! Code Name à 21h! !asso !don",
-    "depuis": "2026-12-04T19:13:02Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1224,5 +1212,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T00:07:37.205Z"
+ "maj": "2026-12-05T01:07:35.859Z"
 }
