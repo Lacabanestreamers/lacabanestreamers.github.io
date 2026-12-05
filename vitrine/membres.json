@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2259,
+  "heuresLive30": 2261,
   "followsGagnes30": 581,
   "periode": {
    "du": "2026-11-05",
@@ -234,7 +234,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 7,
+    "jeu": "Petit Planet",
+    "titre": "🌿 Découverte de Petit Planet !  détente, exploration  et petits secrets 😄",
+    "depuis": "2026-12-05T09:47:30Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
+   },
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -425,13 +431,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 15,
-    "jeu": "Tavern Talk",
-    "titre": "Insomnie au comptoir, histoires au clair de lune 🌙 - Tavern Talk pour vous endormir paisiblement. [!ttc/!commandes]",
-    "depuis": "2026-12-05T02:50:15Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -1109,7 +1109,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Special Events",
+    "titre": "[ANI'SOLIDAIRE J2/3]  Vous voulez entendre des n'animaux qui crient partout? Bourrez les dons !asso !don",
+    "depuis": "2026-12-05T09:51:51Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1147,7 +1153,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-28",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Cyberpunk 2077",
+    "titre": "🧠[EP:44] DLC - PHANTOM LIBERTY🧠 !rs !discord",
+    "depuis": "2026-12-05T10:00:14Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tata_gazouille-440x248.jpg"
+   },
    "premierStream": "2025-01-19",
    "succes": [
     {
@@ -1176,7 +1188,7 @@
    "staff": false,
    "depuis": "2026-11-07",
    "live": {
-    "viewers": 10,
+    "viewers": 22,
     "jeu": "Disney Dreamlight Valley",
     "titre": "⭐ DDV | J8 - On continue Keepsake Sea | !discord !lurk",
     "depuis": "2026-12-05T08:07:33Z",
@@ -1217,5 +1229,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-05T09:07:35.428Z"
+ "maj": "2026-12-05T10:07:33.292Z"
 }
