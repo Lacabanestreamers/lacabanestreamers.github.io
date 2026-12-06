@@ -7,10 +7,10 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2317,
-  "followsGagnes30": 587,
+  "heuresLive30": 2238,
+  "followsGagnes30": 572,
   "periode": {
-   "du": "2026-11-06",
+   "du": "2026-11-07",
    "au": "2026-12-06"
   }
  },
@@ -24,7 +24,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Games + Demos",
+    "titre": "Uncharted collection/PS4",
+    "depuis": "2026-12-06T22:56:05Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -576,13 +582,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 6,
-    "jeu": "God of War Ragnarök",
-    "titre": "😤🪓 On ce refait la pèpite kratos va t'il provoquer le ragnarok !!!!🪓😡",
-    "depuis": "2026-12-06T20:02:17Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [],
    "jeux": [
@@ -1214,5 +1214,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-06T22:07:37.768Z"
+ "maj": "2026-12-06T23:07:40.530Z"
 }
