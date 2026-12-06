@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2256,
+  "heuresLive30": 2257,
   "followsGagnes30": 578,
   "periode": {
    "du": "2026-11-06",
@@ -576,7 +576,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Fortnite",
+    "titre": "👀Decouverte de la nouvelle saison de Fortnite👀",
+    "depuis": "2026-12-06T01:03:50Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [],
    "jeux": [
@@ -1216,5 +1222,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-06T00:07:33.803Z"
+ "maj": "2026-12-06T01:07:37.658Z"
 }
