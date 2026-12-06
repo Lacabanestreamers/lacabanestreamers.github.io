@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2262,
+  "heuresLive30": 2264,
   "followsGagnes30": 584,
   "periode": {
    "du": "2026-11-06",
@@ -826,8 +826,8 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 3,
-    "jeu": "Better Mart Simulator",
+    "viewers": 5,
+    "jeu": "Dead by Daylight",
     "titre": "Un dimanche de multi-jeux !",
     "depuis": "2026-12-06T08:38:12Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
@@ -835,8 +835,8 @@
    "premierStream": null,
    "succes": [],
    "jeux": [
-    "Dead by Daylight",
-    "Better Mart Simulator"
+    "Better Mart Simulator",
+    "Dead by Daylight"
    ],
    "clip": null
   },
@@ -910,7 +910,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "Art",
     "titre": "[FR] Suite du colo de l'hiver ❄️ | Coloriages Mystères | !discord !commandes",
     "depuis": "2026-12-06T08:00:14Z",
@@ -1118,7 +1118,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Special Events",
+    "titre": "[ANI'SOLIDAIRE DERNIER JOUR] Bourrez les dons !asso !don",
+    "depuis": "2026-12-06T10:00:40Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1156,7 +1162,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-28",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Grand Theft Auto V",
+    "titre": "🌴[#9] JE DÉCOUVRE GTA V🌴 !rs !discord",
+    "depuis": "2026-12-06T10:01:21Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tata_gazouille-440x248.jpg"
+   },
    "premierStream": "2025-01-19",
    "succes": [
     {
@@ -1220,5 +1232,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-06T09:07:37.346Z"
+ "maj": "2026-12-06T10:07:33.884Z"
 }
