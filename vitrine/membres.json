@@ -7,8 +7,8 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2307,
-  "followsGagnes30": 585,
+  "heuresLive30": 2311,
+  "followsGagnes30": 587,
   "periode": {
    "du": "2026-11-06",
    "au": "2026-12-06"
@@ -485,13 +485,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 14,
-    "jeu": "Petit Planet",
-    "titre": "FR_VT -  Nouveau monde Mignon",
-    "depuis": "2026-12-06T13:31:13Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -650,7 +644,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 12,
+    "viewers": 19,
     "jeu": "FINAL FANTASY XIV ONLINE",
     "titre": "🔞[⛄Badge de noël⛄] petit live pas prévu !!!!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-06T16:47:08Z",
@@ -1080,13 +1074,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-21",
-   "live": {
-    "viewers": 4,
-    "jeu": "Aquatic Store Simulator",
-    "titre": "Aquatic Store Simulator on ouvre notre shop d'aquariophilie",
-    "depuis": "2026-12-06T14:26:41Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rggk_obelix_14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-08-22",
    "succes": [],
    "jeux": [
@@ -1125,7 +1113,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 18,
+    "viewers": 21,
     "jeu": "Special Events",
     "titre": "[ANI'SOLIDAIRE DERNIER JOUR] Drawquarium <3 Bourrez les dons !asso !don",
     "depuis": "2026-12-06T10:00:40Z",
@@ -1232,5 +1220,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-06T18:07:39.922Z"
+ "maj": "2026-12-06T19:07:37.356Z"
 }
