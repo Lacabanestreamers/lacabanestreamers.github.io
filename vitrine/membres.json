@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2279,
+  "heuresLive30": 2280,
   "followsGagnes30": 585,
   "periode": {
    "du": "2026-11-06",
@@ -140,7 +140,7 @@
    "staff": false,
    "depuis": "2026-09-22",
    "live": {
-    "viewers": 8,
+    "viewers": 5,
     "jeu": "Outbound",
     "titre": "Après-midi chill avec Hanao et Rayth || Nouvelles émotes sur Twitch",
     "depuis": "2026-12-06T13:01:00Z",
@@ -439,7 +439,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 9,
+    "viewers": 10,
     "jeu": "Granny: Escape Together",
     "titre": "Un dimanche en famille qui tourne mal. La maison de mamie : séjour tout compris, sortie non garantie. ft @yuyusan @damepioupiou [!ttc]",
     "depuis": "2026-12-06T12:50:19Z",
@@ -498,10 +498,10 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 15,
     "jeu": "Petit Planet",
     "titre": "FR_VT -  Nouveau monde Mignon",
-    "depuis": "2026-12-06T13:09:09Z",
+    "depuis": "2026-12-06T13:31:13Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
    },
    "premierStream": "2026-02-01",
@@ -844,7 +844,7 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 3,
+    "viewers": 2,
     "jeu": "Dead by Daylight",
     "titre": "Un dimanche de multi-jeux !",
     "depuis": "2026-12-06T08:38:12Z",
@@ -1137,7 +1137,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 13,
+    "viewers": 16,
     "jeu": "Special Events",
     "titre": "[ANI'SOLIDAIRE DERNIER JOUR] On dessine, je suis kidnappable! Bourrez les dons !asso !don",
     "depuis": "2026-12-06T10:00:40Z",
@@ -1244,5 +1244,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-06T13:14:42.250Z"
+ "maj": "2026-12-06T14:07:37.055Z"
 }
