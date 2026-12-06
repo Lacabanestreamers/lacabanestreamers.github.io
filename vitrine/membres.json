@@ -8,10 +8,10 @@
   "affilies": 45,
   "nouveaux30": 6,
   "heuresLive30": 2261,
-  "followsGagnes30": 578,
+  "followsGagnes30": 584,
   "periode": {
    "du": "2026-11-06",
-   "au": "2026-12-05"
+   "au": "2026-12-06"
   }
  },
  "agenda": [],
@@ -205,8 +205,7 @@
     "Disney Dreamlight Valley",
     "Pokémon Mystery Dungeon: Explorers of Sky",
     "Mazebound: Hunt, Gather, Run!",
-    "Dressmaker (2026)",
-    "Stardew Valley"
+    "Dressmaker (2026)"
    ],
    "clip": null
   },
@@ -662,7 +661,7 @@
     "R.E.P.O.",
     "FINAL FANTASY XIV ONLINE",
     "Overwatch",
-    "Baldur's Gate 3",
+    "FINAL FANTASY XVI",
     "Just Chatting"
    ],
    "clip": {
@@ -865,8 +864,7 @@
    "succes": [],
    "jeux": [
     "Minecraft",
-    "Just Chatting",
-    "Solarpunk"
+    "Just Chatting"
    ],
    "clip": null
   },
@@ -905,7 +903,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Art",
+    "titre": "[FR] Suite du colo de l'hiver ❄️ | Coloriages Mystères | !discord !commandes",
+    "depuis": "2026-12-06T08:00:14Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
+   },
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1210,5 +1214,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-06T03:07:40.445Z"
+ "maj": "2026-12-06T08:07:35.687Z"
 }
