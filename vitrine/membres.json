@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2311,
+  "heuresLive30": 2313,
   "followsGagnes30": 587,
   "periode": {
    "du": "2026-11-06",
@@ -576,7 +576,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "God of War Ragnarök",
+    "titre": "😤🪓 On ce refait la pèpite kratos va t'il provoquer le ragnarok !!!!🪓😡",
+    "depuis": "2026-12-06T20:02:17Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [],
    "jeux": [
@@ -643,13 +649,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 19,
-    "jeu": "FINAL FANTASY XIV ONLINE",
-    "titre": "🔞[⛄Badge de noël⛄] petit live pas prévu !!!!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-06T16:47:08Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1113,9 +1113,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 21,
+    "viewers": 19,
     "jeu": "Special Events",
-    "titre": "[ANI'SOLIDAIRE DERNIER JOUR] Drawquarium <3 Bourrez les dons !asso !don",
+    "titre": "[ANI'SOLIDAIRE DERNIER JOUR] Le PEAK pour bien finir! Bourrez les dons !asso !don",
     "depuis": "2026-12-06T10:00:40Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1220,5 +1220,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-06T19:07:37.356Z"
+ "maj": "2026-12-06T20:07:35.989Z"
 }
