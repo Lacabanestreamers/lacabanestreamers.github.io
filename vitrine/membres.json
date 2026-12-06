@@ -7,8 +7,8 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2268,
-  "followsGagnes30": 584,
+  "heuresLive30": 2272,
+  "followsGagnes30": 585,
   "periode": {
    "du": "2026-11-06",
    "au": "2026-12-06"
@@ -826,7 +826,7 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 3,
+    "viewers": 5,
     "jeu": "Dead by Daylight",
     "titre": "Un dimanche de multi-jeux !",
     "depuis": "2026-12-06T08:38:12Z",
@@ -909,13 +909,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 5,
-    "jeu": "Art",
-    "titre": "[FR] Suite du colo de l'hiver ❄️ | Coloriages Mystères | !discord !commandes",
-    "depuis": "2026-12-06T08:00:14Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1121,7 +1115,7 @@
    "live": {
     "viewers": 9,
     "jeu": "Special Events",
-    "titre": "[ANI'SOLIDAIRE DERNIER JOUR] Blind test des cris d'animauuux! Bourrez les dons !asso !don",
+    "titre": "[ANI'SOLIDAIRE DERNIER JOUR] On dessine, je suis kidnappable! Bourrez les dons !asso !don",
     "depuis": "2026-12-06T10:00:40Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1162,13 +1156,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-28",
-   "live": {
-    "viewers": 9,
-    "jeu": "Grand Theft Auto V",
-    "titre": "🌴[#9] JE DÉCOUVRE GTA V🌴 !rs !discord",
-    "depuis": "2026-12-06T10:01:21Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tata_gazouille-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-19",
    "succes": [
     {
@@ -1232,5 +1220,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-06T11:07:40.395Z"
+ "maj": "2026-12-06T12:07:40.090Z"
 }
