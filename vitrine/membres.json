@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2264,
+  "heuresLive30": 2270,
   "followsGagnes30": 579,
   "periode": {
    "du": "2026-11-07",
@@ -166,7 +166,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 6,
     "jeu": "Mithril",
     "titre": "Collecte de ressources à gogo",
     "depuis": "2026-12-07T13:29:55Z",
@@ -240,7 +240,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 2,
+    "viewers": 7,
     "jeu": "The Sims 4",
     "titre": "😂 PAUVRE ➜ RICHE #5 | On fini la location ?.. 🏡 (challenge by @aly0806)",
     "depuis": "2026-12-07T14:56:39Z",
@@ -269,7 +269,7 @@
     "Disney Dreamlight Valley",
     "Dispatch",
     "Invokyr",
-    "Petit Planet"
+    "The Sims 4"
    ],
    "clip": {
     "url": "https://www.twitch.tv/chezelodie/clip/HungryAttractiveAardvarkCharlieBitMe-7mXwXFj9QsmXC_0k",
@@ -607,7 +607,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 1,
+    "viewers": 13,
     "jeu": "Heart of Altai",
     "titre": "✨On part à l'aventure sur Heart of Altai ! | Première découverte 🏔️ | !rs !discord",
     "depuis": "2026-12-07T14:58:04Z",
@@ -615,7 +615,9 @@
    },
    "premierStream": null,
    "succes": [],
-   "jeux": [],
+   "jeux": [
+    "Heart of Altai"
+   ],
    "clip": {
     "url": "https://www.twitch.tv/lapetiteanie/clip/AmazingRichShallotFreakinStinkin-npwh7bBH8F3wJQNH",
     "titre": "elle a fait sa blague de m***e elle est contente mdr",
@@ -660,7 +662,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
+    "viewers": 14,
     "jeu": "R.E.P.O.",
     "titre": "🔞[⛄Badge de noël⛄] REPO pas du tout reposant suivi de petite planet !! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-07T13:24:39Z",
@@ -956,7 +958,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "Euro Truck Simulator 2",
     "titre": "Coucou tout le monde, je roule un peux !!!",
     "depuis": "2026-12-07T12:21:56Z",
@@ -1132,7 +1134,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 18,
+    "viewers": 19,
     "jeu": "Special Events",
     "titre": "REACT  Wholesome Snack: The Game Awards Edition 2026 #WholesomeSnack2026",
     "depuis": "2026-12-07T13:08:47Z",
@@ -1239,5 +1241,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-07T15:02:30.447Z"
+ "maj": "2026-12-07T15:07:35.194Z"
 }
