@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2270,
+  "heuresLive30": 2276,
   "followsGagnes30": 579,
   "periode": {
    "du": "2026-11-07",
@@ -166,7 +166,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 7,
+    "viewers": 10,
     "jeu": "Mithril",
     "titre": "Collecte de ressources à gogo",
     "depuis": "2026-12-07T13:29:55Z",
@@ -240,7 +240,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 5,
     "jeu": "The Sims 4",
     "titre": "😂 PAUVRE ➜ RICHE #5 | On fini la location ?.. 🏡 (challenge by @aly0806)",
     "depuis": "2026-12-07T14:56:39Z",
@@ -587,7 +587,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 1,
+    "viewers": 2,
     "jeu": "VALORANT",
     "titre": "🔴 LIVE VALORANT 🎯 LES GAMES VONT DONNER QUOI AUJOURD'HUI ?! 😭 | OBJECTIF : NE PAS RAGER 😂",
     "depuis": "2026-12-07T15:09:15Z",
@@ -613,9 +613,9 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 17,
-    "jeu": "Heart of Altai",
-    "titre": "✨On part à l'aventure sur Heart of Altai ! | Première découverte 🏔️ | !rs !discord",
+    "viewers": 19,
+    "jeu": "Petit Planet",
+    "titre": "🌙 On retrouve ENFIN Petit Planet ! ✨ | Après la bêta, place à l'aventure officielle ! 🪐 | !rs !discord",
     "depuis": "2026-12-07T14:58:04Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
    },
@@ -668,8 +668,8 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 19,
-    "jeu": "R.E.P.O.",
+    "viewers": 17,
+    "jeu": "Petit Planet",
     "titre": "🔞[⛄Badge de noël⛄] REPO pas du tout reposant suivi de petite planet !! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-07T13:24:39Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
@@ -1134,10 +1134,10 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 24,
-    "jeu": "Special Events",
-    "titre": "REACT  Wholesome Snack: The Game Awards Edition 2026 #WholesomeSnack2026",
-    "depuis": "2026-12-07T13:08:47Z",
+    "viewers": 13,
+    "jeu": "SCP: Project Pneuma",
+    "titre": "Session test! #SCPProjectPneuma #keymailer",
+    "depuis": "2026-12-07T16:37:52Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
    "premierStream": null,
@@ -1241,5 +1241,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-07T16:07:36.708Z"
+ "maj": "2026-12-07T17:07:35.849Z"
 }
