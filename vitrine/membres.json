@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2276,
+  "heuresLive30": 2282,
   "followsGagnes30": 579,
   "periode": {
    "du": "2026-11-07",
@@ -166,7 +166,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 11,
     "jeu": "Mithril",
     "titre": "Collecte de ressources à gogo",
     "depuis": "2026-12-07T13:29:55Z",
@@ -239,13 +239,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 5,
-    "jeu": "The Sims 4",
-    "titre": "😂 PAUVRE ➜ RICHE #5 | On fini la location ?.. 🏡 (challenge by @aly0806)",
-    "depuis": "2026-12-07T14:56:39Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -587,10 +581,10 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 2,
-    "jeu": "VALORANT",
-    "titre": "🔴 LIVE VALORANT 🎯 LES GAMES VONT DONNER QUOI AUJOURD'HUI ?! 😭 | OBJECTIF : NE PAS RAGER 😂",
-    "depuis": "2026-12-07T15:09:15Z",
+    "viewers": 3,
+    "jeu": "Dead by Daylight",
+    "titre": "😤Un peu de dbd !!!!🪓😡",
+    "depuis": "2026-12-07T17:37:26Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
    },
    "premierStream": "2027-08-31",
@@ -622,7 +616,8 @@
    "premierStream": null,
    "succes": [],
    "jeux": [
-    "Heart of Altai"
+    "Heart of Altai",
+    "Petit Planet"
    ],
    "clip": {
     "url": "https://www.twitch.tv/lapetiteanie/clip/AmazingRichShallotFreakinStinkin-npwh7bBH8F3wJQNH",
@@ -668,7 +663,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 17,
+    "viewers": 13,
     "jeu": "Petit Planet",
     "titre": "🔞[⛄Badge de noël⛄] REPO pas du tout reposant suivi de petite planet !! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-07T13:24:39Z",
@@ -1134,7 +1129,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 13,
+    "viewers": 23,
     "jeu": "SCP: Project Pneuma",
     "titre": "Session test! #SCPProjectPneuma #keymailer",
     "depuis": "2026-12-07T16:37:52Z",
@@ -1241,5 +1236,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-07T17:07:35.849Z"
+ "maj": "2026-12-07T18:07:38.388Z"
 }
