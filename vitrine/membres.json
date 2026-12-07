@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2295,
+  "heuresLive30": 2299,
   "followsGagnes30": 589,
   "periode": {
    "du": "2026-11-07",
@@ -890,7 +890,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "Kholat",
     "titre": "[FR] ~ Lundécouverte - Kholat ~",
     "depuis": "2026-12-07T19:57:46Z",
@@ -1230,5 +1230,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-07T21:07:22.333Z"
+ "maj": "2026-12-07T21:08:00.755Z"
 }
