@@ -166,7 +166,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 7,
     "jeu": "Mithril",
     "titre": "Collecte de ressources à gogo",
     "depuis": "2026-12-07T13:29:55Z",
@@ -240,7 +240,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 7,
+    "viewers": 6,
     "jeu": "The Sims 4",
     "titre": "😂 PAUVRE ➜ RICHE #5 | On fini la location ?.. 🏡 (challenge by @aly0806)",
     "depuis": "2026-12-07T14:56:39Z",
@@ -586,7 +586,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "VALORANT",
+    "titre": "🔴 LIVE VALORANT 🎯 LES GAMES VONT DONNER QUOI AUJOURD'HUI ?! 😭 | OBJECTIF : NE PAS RAGER 😂",
+    "depuis": "2026-12-07T15:09:15Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [],
    "jeux": [
@@ -607,7 +613,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 13,
+    "viewers": 17,
     "jeu": "Heart of Altai",
     "titre": "✨On part à l'aventure sur Heart of Altai ! | Première découverte 🏔️ | !rs !discord",
     "depuis": "2026-12-07T14:58:04Z",
@@ -662,7 +668,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 14,
+    "viewers": 19,
     "jeu": "R.E.P.O.",
     "titre": "🔞[⛄Badge de noël⛄] REPO pas du tout reposant suivi de petite planet !! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-07T13:24:39Z",
@@ -957,13 +963,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 4,
-    "jeu": "Euro Truck Simulator 2",
-    "titre": "Coucou tout le monde, je roule un peux !!!",
-    "depuis": "2026-12-07T12:21:56Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1134,7 +1134,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 19,
+    "viewers": 24,
     "jeu": "Special Events",
     "titre": "REACT  Wholesome Snack: The Game Awards Edition 2026 #WholesomeSnack2026",
     "depuis": "2026-12-07T13:08:47Z",
@@ -1241,5 +1241,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-07T15:07:35.194Z"
+ "maj": "2026-12-07T16:07:36.708Z"
 }
