@@ -7,8 +7,8 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2282,
-  "followsGagnes30": 579,
+  "heuresLive30": 2287,
+  "followsGagnes30": 589,
   "periode": {
    "du": "2026-11-07",
    "au": "2026-12-07"
@@ -581,10 +581,10 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 3,
-    "jeu": "Dead by Daylight",
-    "titre": "😤Un peu de dbd !!!!🪓😡",
-    "depuis": "2026-12-07T17:37:26Z",
+    "viewers": 4,
+    "jeu": "God of War Ragnarök",
+    "titre": "😤On continue l'apogèe de kratos et de son abrutie de fils !!!!🪓😡",
+    "depuis": "2026-12-07T19:02:32Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
    },
    "premierStream": "2027-08-31",
@@ -606,13 +606,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": {
-    "viewers": 19,
-    "jeu": "Petit Planet",
-    "titre": "🌙 On retrouve ENFIN Petit Planet ! ✨ | Après la bêta, place à l'aventure officielle ! 🪐 | !rs !discord",
-    "depuis": "2026-12-07T14:58:04Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -662,13 +656,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 13,
-    "jeu": "Petit Planet",
-    "titre": "🔞[⛄Badge de noël⛄] REPO pas du tout reposant suivi de petite planet !! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-07T13:24:39Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1129,9 +1117,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 23,
-    "jeu": "SCP: Project Pneuma",
-    "titre": "Session test! #SCPProjectPneuma #keymailer",
+    "viewers": 27,
+    "jeu": "Adorable Adventures",
+    "titre": "Session test!  #adorableadventures #keymailer",
     "depuis": "2026-12-07T16:37:52Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1236,5 +1224,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-07T18:07:38.388Z"
+ "maj": "2026-12-07T19:07:36.895Z"
 }
