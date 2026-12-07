@@ -166,7 +166,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 8,
     "jeu": "Mithril",
     "titre": "Collecte de ressources à gogo",
     "depuis": "2026-12-07T13:29:55Z",
@@ -581,7 +581,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 2,
+    "viewers": 4,
     "jeu": "God of War Ragnarök",
     "titre": "😤On continue l'apogèe de kratos et de son abrutie de fils !!!!🪓😡",
     "depuis": "2026-12-07T19:02:32Z",
@@ -890,7 +890,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "Kholat",
     "titre": "[FR] ~ Lundécouverte - Kholat ~",
     "depuis": "2026-12-07T19:57:46Z",
@@ -1230,5 +1230,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-07T21:08:00.755Z"
+ "maj": "2026-12-07T22:07:41.728Z"
 }
