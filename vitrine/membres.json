@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2290,
+  "heuresLive30": 2295,
   "followsGagnes30": 589,
   "periode": {
    "du": "2026-11-07",
@@ -166,7 +166,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 11,
     "jeu": "Mithril",
     "titre": "Collecte de ressources à gogo",
     "depuis": "2026-12-07T13:29:55Z",
@@ -296,13 +296,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 2,
-    "jeu": "Warframe",
-    "titre": "[Warframe](MR27)Night chill, J-2 Tau !!",
-    "depuis": "2026-12-07T19:25:34Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -587,7 +581,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 4,
+    "viewers": 2,
     "jeu": "God of War Ragnarök",
     "titre": "😤On continue l'apogèe de kratos et de son abrutie de fils !!!!🪓😡",
     "depuis": "2026-12-07T19:02:32Z",
@@ -896,7 +890,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 1,
+    "viewers": 4,
     "jeu": "Kholat",
     "titre": "[FR] ~ Lundécouverte - Kholat ~",
     "depuis": "2026-12-07T19:57:46Z",
@@ -1129,7 +1123,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 25,
+    "viewers": 22,
     "jeu": "Adorable Adventures",
     "titre": "Session test!  #adorableadventures #keymailer",
     "depuis": "2026-12-07T16:37:52Z",
@@ -1236,5 +1230,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-07T20:07:34.805Z"
+ "maj": "2026-12-07T21:07:22.333Z"
 }
