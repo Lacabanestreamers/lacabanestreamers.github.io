@@ -8,10 +8,10 @@
   "affilies": 45,
   "nouveaux30": 6,
   "heuresLive30": 2242,
-  "followsGagnes30": 572,
+  "followsGagnes30": 575,
   "periode": {
    "du": "2026-11-07",
-   "au": "2026-12-06"
+   "au": "2026-12-07"
   }
  },
  "agenda": [],
@@ -64,8 +64,8 @@
     "Disney Dreamlight Valley",
     "7 Days to Die",
     "Just Chatting",
-    "Silver Service",
-    "Crack"
+    "Crack",
+    "It Takes Two"
    ],
    "clip": {
     "url": "https://www.twitch.tv/aly0806/clip/SmoggyMiniatureWallabyBrainSlug-WjhwnhrcMKTXdxPG",
@@ -257,7 +257,7 @@
     "Disney Dreamlight Valley",
     "Dispatch",
     "Invokyr",
-    "The Sims 4"
+    "Petit Planet"
    ],
    "clip": {
     "url": "https://www.twitch.tv/chezelodie/clip/HungryAttractiveAardvarkCharlieBitMe-7mXwXFj9QsmXC_0k",
@@ -290,7 +290,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27) J-2 Tau !!",
+    "depuis": "2026-12-07T07:53:04Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -500,8 +506,8 @@
     }
    ],
    "jeux": [
-    "R.E.P.O.",
     "Moon Sweepers",
+    "R.E.P.O.",
     "The Legend of Zelda: Ocarina of Time",
     "Fire Emblem: Fortune's Weave",
     "Minecraft"
@@ -526,9 +532,7 @@
    "live": null,
    "premierStream": "2025-08-30",
    "succes": [],
-   "jeux": [
-    "Leaf it Alone"
-   ],
+   "jeux": [],
    "clip": null
   },
   {
@@ -793,7 +797,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-25",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Stardew Valley",
+    "titre": "Stardew Valley // On va draguer tout le monde, mais c'est OK! Qui sera le 170ème Follow?????  !discord !regles !don",
+    "depuis": "2026-12-07T08:04:31Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melpastelplay-440x248.jpg"
+   },
    "premierStream": "2026-03-26",
    "succes": [
     {
@@ -805,8 +815,7 @@
    "jeux": [
     "Stardew Valley",
     "Poppy Playtime: Chapter 4 - Safe Haven",
-    "Among the Sleep",
-    "Aniimo"
+    "Among the Sleep"
    ],
    "clip": {
     "url": "https://www.twitch.tv/melpastelplay/clip/CallousDifficultDragonFrankerZ-OOHj8mUWv8uwsW4k",
@@ -914,8 +923,7 @@
    ],
    "jeux": [
     "Disney Dreamlight Valley",
-    "Art",
-    "Moonlight Peaks"
+    "Art"
    ],
    "clip": {
     "url": "https://www.twitch.tv/nabelle_/clip/PhilanthropicZealousMagpieKAPOW-xmTXICXFZx3W_gJ5",
@@ -1053,10 +1061,10 @@
    "premierStream": "2023-03-23",
    "succes": [],
    "jeux": [
-    "The Dark Pictures Anthology: House of Ashes",
     "The Witcher 3: Wild Hunt Remastered",
     "World of Warcraft",
-    "Split Fiction"
+    "Split Fiction",
+    "The Dark Pictures Anthology: House of Ashes"
    ],
    "clip": null
   },
@@ -1092,9 +1100,7 @@
    "premierStream": "2025-06-23",
    "succes": [],
    "jeux": [
-    "GRAIN ROT",
-    "R.E.P.O.",
-    "PEAK"
+    "GRAIN ROT"
    ],
    "clip": null
   },
@@ -1208,5 +1214,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-07T03:07:35.400Z"
+ "maj": "2026-12-07T08:07:40.561Z"
 }
