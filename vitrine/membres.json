@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2248,
+  "heuresLive30": 2252,
   "followsGagnes30": 575,
   "periode": {
    "du": "2026-11-07",
@@ -642,8 +642,8 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
-    "jeu": "VALORANT",
+    "viewers": 12,
+    "jeu": "Overwatch",
     "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-07T08:57:28Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
@@ -753,7 +753,7 @@
    "staff": false,
    "depuis": "2026-10-14",
    "live": {
-    "viewers": 6,
+    "viewers": 8,
     "jeu": "Fortnite",
     "titre": "🔥 [FORTNITE INFINITE] | Nouvelle saison, nouveau départ mais le même objectif > TOP 1 !🔥",
     "depuis": "2026-12-07T09:00:52Z",
@@ -764,8 +764,8 @@
    "jeux": [
     "Writing & Reading",
     "Co-working & Studying",
-    "Petit Planet",
     "Fortnite",
+    "Petit Planet",
     "Genshin Impact"
    ],
    "clip": null
@@ -779,7 +779,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "Dungeon of the Endless",
     "titre": "Aujourd'hui c'est arca qui bosse",
     "depuis": "2026-12-07T09:19:19Z",
@@ -797,7 +797,8 @@
     "Slime Rancher 2",
     "Slime Rancher",
     "Kingdom Hearts Birth by Sleep",
-    "Planet Crafter"
+    "Planet Crafter",
+    "Dungeon of the Endless"
    ],
    "clip": null
   },
@@ -809,13 +810,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-25",
-   "live": {
-    "viewers": 6,
-    "jeu": "Stardew Valley",
-    "titre": "Stardew Valley // On va draguer tout le monde, mais c'est OK! Qui sera le 170ème Follow?????  !discord !regles !don",
-    "depuis": "2026-12-07T08:04:31Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melpastelplay-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-26",
    "succes": [
     {
@@ -1226,5 +1221,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-07T10:07:38.061Z"
+ "maj": "2026-12-07T11:07:37.381Z"
 }
