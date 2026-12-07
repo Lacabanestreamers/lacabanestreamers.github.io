@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2242,
+  "heuresLive30": 2244,
   "followsGagnes30": 575,
   "periode": {
    "du": "2026-11-07",
@@ -291,7 +291,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 3,
+    "viewers": 9,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27) J-2 Tau !!",
     "depuis": "2026-12-07T07:53:04Z",
@@ -647,7 +647,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "VALORANT",
+    "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-12-07T08:57:28Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -752,7 +758,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-14",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Fortnite",
+    "titre": "🔥 [FORTNITE INFINITE] | Nouvelle saison, nouveau départ mais le même objectif > TOP 1 !🔥",
+    "depuis": "2026-12-07T09:00:52Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mandouee-440x248.jpg"
+   },
    "premierStream": "2024-10-23",
    "succes": [],
    "jeux": [
@@ -798,7 +810,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 2,
+    "viewers": 9,
     "jeu": "Stardew Valley",
     "titre": "Stardew Valley // On va draguer tout le monde, mais c'est OK! Qui sera le 170ème Follow?????  !discord !regles !don",
     "depuis": "2026-12-07T08:04:31Z",
@@ -1214,5 +1226,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-07T08:07:40.561Z"
+ "maj": "2026-12-07T09:07:34.457Z"
 }
