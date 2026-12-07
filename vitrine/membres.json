@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2258,
+  "heuresLive30": 2264,
   "followsGagnes30": 579,
   "periode": {
    "du": "2026-11-07",
@@ -84,13 +84,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": {
-    "viewers": 1,
-    "jeu": "R.E.P.O.",
-    "titre": "Repos: Un cota a respecter ou un robot à la casse ? Avec @lilyth_minerva",
-    "depuis": "2026-12-07T13:30:08Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -172,7 +166,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
+    "viewers": 8,
     "jeu": "Mithril",
     "titre": "Collecte de ressources à gogo",
     "depuis": "2026-12-07T13:29:55Z",
@@ -245,7 +239,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "The Sims 4",
+    "titre": "😂 PAUVRE ➜ RICHE #5 | On fini la location ?.. 🏡 (challenge by @aly0806)",
+    "depuis": "2026-12-07T14:56:39Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
+   },
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -606,7 +606,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Heart of Altai",
+    "titre": "✨On part à l'aventure sur Heart of Altai ! | Première découverte 🏔️ | !rs !discord",
+    "depuis": "2026-12-07T14:58:04Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [],
@@ -654,7 +660,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 12,
+    "viewers": 13,
     "jeu": "R.E.P.O.",
     "titre": "🔞[⛄Badge de noël⛄] REPO pas du tout reposant suivi de petite planet !! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-07T13:24:39Z",
@@ -784,13 +790,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 3,
-    "jeu": "Dungeon of the Endless",
-    "titre": "Aujourd'hui c'est arca qui bosse",
-    "depuis": "2026-12-07T09:19:19Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-08",
    "succes": [
     {
@@ -956,7 +956,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "Euro Truck Simulator 2",
     "titre": "Coucou tout le monde, je roule un peux !!!",
     "depuis": "2026-12-07T12:21:56Z",
@@ -1132,7 +1132,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 15,
+    "viewers": 18,
     "jeu": "Special Events",
     "titre": "REACT  Wholesome Snack: The Game Awards Edition 2026 #WholesomeSnack2026",
     "depuis": "2026-12-07T13:08:47Z",
@@ -1239,5 +1239,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-07T14:07:38.586Z"
+ "maj": "2026-12-07T15:02:30.447Z"
 }
