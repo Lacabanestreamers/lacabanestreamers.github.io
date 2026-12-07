@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 6,
-  "heuresLive30": 2244,
+  "heuresLive30": 2248,
   "followsGagnes30": 575,
   "periode": {
    "du": "2026-11-07",
@@ -290,13 +290,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 9,
-    "jeu": "Warframe",
-    "titre": "[Warframe](MR27) J-2 Tau !!",
-    "depuis": "2026-12-07T07:53:04Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -648,7 +642,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
+    "viewers": 11,
     "jeu": "VALORANT",
     "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-07T08:57:28Z",
@@ -759,7 +753,7 @@
    "staff": false,
    "depuis": "2026-10-14",
    "live": {
-    "viewers": 2,
+    "viewers": 6,
     "jeu": "Fortnite",
     "titre": "🔥 [FORTNITE INFINITE] | Nouvelle saison, nouveau départ mais le même objectif > TOP 1 !🔥",
     "depuis": "2026-12-07T09:00:52Z",
@@ -784,7 +778,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Dungeon of the Endless",
+    "titre": "Aujourd'hui c'est arca qui bosse",
+    "depuis": "2026-12-07T09:19:19Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
+   },
    "premierStream": "2025-01-08",
    "succes": [
     {
@@ -810,7 +810,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 9,
+    "viewers": 6,
     "jeu": "Stardew Valley",
     "titre": "Stardew Valley // On va draguer tout le monde, mais c'est OK! Qui sera le 170ème Follow?????  !discord !regles !don",
     "depuis": "2026-12-07T08:04:31Z",
@@ -1226,5 +1226,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-07T09:07:34.457Z"
+ "maj": "2026-12-07T10:07:38.061Z"
 }
