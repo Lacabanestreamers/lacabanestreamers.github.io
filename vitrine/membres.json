@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2237,
+  "heuresLive30": 2241,
   "followsGagnes30": 572,
   "periode": {
    "du": "2026-11-08",
@@ -44,7 +44,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "Just Chatting",
+    "titre": "✨aprem chill✨",
+    "depuis": "2026-12-08T15:01:34Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
+   },
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -494,8 +500,8 @@
     "Moon Sweepers",
     "The Legend of Zelda: Ocarina of Time",
     "R.E.P.O.",
-    "Fire Emblem: Fortune's Weave",
-    "Minecraft"
+    "Valheim",
+    "Fire Emblem: Fortune's Weave"
    ],
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/SparklingCaringDurianTwitchRPG-xH3QIYg2kb43gM_6",
@@ -636,7 +642,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 16,
     "jeu": "Dead by Daylight",
     "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-08T13:26:48Z",
@@ -918,7 +924,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 1,
     "jeu": "World of Warcraft",
     "titre": "Coucou tout le monde, je continue les quêtes avec ma hunt !!!",
     "depuis": "2026-12-08T12:44:46Z",
@@ -950,7 +956,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 9,
+    "viewers": 14,
     "jeu": "The Veil Express",
     "titre": "[OP LightQuest] SNCF Service National des Créatures Fantastiques - Ici nos voyageurs circule en toute discrétion ! ✨",
     "depuis": "2026-12-08T13:52:18Z",
@@ -1092,7 +1098,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "Adorable Adventures",
+    "titre": "La suite et fin? #adorableadventures #keymailer",
+    "depuis": "2026-12-08T14:34:57Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1194,5 +1206,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-08T14:07:36.869Z"
+ "maj": "2026-12-08T15:07:36.402Z"
 }
