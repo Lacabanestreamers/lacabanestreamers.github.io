@@ -8,10 +8,10 @@
   "affilies": 45,
   "nouveaux30": 5,
   "heuresLive30": 2226,
-  "followsGagnes30": 564,
+  "followsGagnes30": 570,
   "periode": {
    "du": "2026-11-08",
-   "au": "2026-12-07"
+   "au": "2026-12-08"
   }
  },
  "agenda": [],
@@ -197,7 +197,6 @@
    "jeux": [
     "Disney Dreamlight Valley",
     "Pokémon Mystery Dungeon: Explorers of Sky",
-    "Mazebound: Hunt, Gather, Run!",
     "Dressmaker (2026)"
    ],
    "clip": null
@@ -276,7 +275,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Overwatch",
+    "titre": "[Overwatch] Ptite cession chill !",
+    "depuis": "2026-12-08T07:53:17Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -431,8 +436,8 @@
     "Writing & Reading",
     "Granny: Escape Together",
     "Tavern Talk",
-    "7 Days to Die",
-    "Just Chatting"
+    "Just Chatting",
+    "PEAK"
    ],
    "clip": {
     "url": "https://www.twitch.tv/galyssiane/clip/AthleticAmusedRamenStoneLightning-_6OFp-f36rDBmqga",
@@ -487,8 +492,8 @@
    ],
    "jeux": [
     "Moon Sweepers",
-    "R.E.P.O.",
     "The Legend of Zelda: Ocarina of Time",
+    "R.E.P.O.",
     "Fire Emblem: Fortune's Weave",
     "Minecraft"
    ],
@@ -614,11 +619,11 @@
     }
    ],
    "jeux": [
-    "Dead Space 2",
     "We Were Here Tomorrow",
     "Little Nightmares II",
     "Little Nightmares III",
-    "Dead Space 3"
+    "Dead Space 3",
+    "Dead Space 2"
    ],
    "clip": null
   },
@@ -630,7 +635,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 10,
+    "jeu": "Overwatch",
+    "titre": "🔞[⛄Badge de noël⛄] On chill ou pas ce matin?  nooooon!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-12-08T07:59:28Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -739,8 +750,8 @@
    "premierStream": "2024-10-23",
    "succes": [],
    "jeux": [
-    "Writing & Reading",
     "Co-working & Studying",
+    "Writing & Reading",
     "Fortnite",
     "Petit Planet",
     "Genshin Impact"
@@ -1037,11 +1048,11 @@
    "premierStream": "2026-08-22",
    "succes": [],
    "jeux": [
-    "The Cozy Board Game Shop: Tidy Up",
     "Anime Shop Simulator ✨",
     "Cat Chaos Tidy Up",
-    "Sort A Lot",
-    "TV Archive: Tidy Up Together"
+    "The Cozy Board Game Shop: Tidy Up",
+    "TV Archive: Tidy Up Together",
+    "Dying Light"
    ],
    "clip": null
   },
@@ -1171,5 +1182,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-08T03:07:36.492Z"
+ "maj": "2026-12-08T08:07:45.767Z"
 }
