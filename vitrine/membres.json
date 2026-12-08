@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2276,
+  "heuresLive30": 2280,
   "followsGagnes30": 591,
   "periode": {
    "du": "2026-11-08",
@@ -334,13 +334,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 12,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "✨Le choix est fait ! C'est DDV ! 💛| Chill & Cool 💖",
-    "depuis": "2026-12-08T18:28:09Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-05-25",
    "succes": [
     {
@@ -477,7 +471,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 8,
+    "viewers": 5,
     "jeu": "Fantasy Blacksmith Simulator",
     "titre": "FR_VT -  Go devenir Forgeronne",
     "depuis": "2026-12-08T19:25:25Z",
@@ -880,7 +874,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "The Sims 4",
     "titre": "[FR] ~ Sims 4 - Challenge des Festivités- Christmas #1 ~",
     "depuis": "2026-12-08T20:05:56Z",
@@ -1092,7 +1086,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 7,
+    "viewers": 8,
     "jeu": "Escape Academy 2: Back 2 School",
     "titre": "Découverte d'Escape Academy 2 en duo!",
     "depuis": "2026-12-08T14:34:57Z",
@@ -1200,5 +1194,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-08T21:07:39.498Z"
+ "maj": "2026-12-08T22:07:37.401Z"
 }
