@@ -7,8 +7,8 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2234,
-  "followsGagnes30": 570,
+  "heuresLive30": 2236,
+  "followsGagnes30": 572,
   "periode": {
    "du": "2026-11-08",
    "au": "2026-12-08"
@@ -629,13 +629,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 12,
-    "jeu": "Overwatch",
-    "titre": "🔞[⛄Badge de noël⛄] On chill ou pas ce matin?  nooooon!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-08T07:59:28Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -786,13 +780,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-25",
-   "live": {
-    "viewers": 17,
-    "jeu": "Stardew Valley",
-    "titre": "Stardew Valley // Ca drague dur à la ferme, tout le village y passe !  !discord !regles !don",
-    "depuis": "2026-12-08T09:02:24Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melpastelplay-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-26",
    "succes": [
     {
@@ -1182,5 +1170,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-08T11:07:41.845Z"
+ "maj": "2026-12-08T12:07:35.229Z"
 }
