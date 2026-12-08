@@ -7,10 +7,10 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2280,
-  "followsGagnes30": 591,
+  "heuresLive30": 2211,
+  "followsGagnes30": 574,
   "periode": {
-   "du": "2026-11-08",
+   "du": "2026-11-09",
    "au": "2026-12-08"
   }
  },
@@ -470,13 +470,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 5,
-    "jeu": "Fantasy Blacksmith Simulator",
-    "titre": "FR_VT -  Go devenir Forgeronne",
-    "depuis": "2026-12-08T19:25:25Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -873,13 +867,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 3,
-    "jeu": "The Sims 4",
-    "titre": "[FR] ~ Sims 4 - Challenge des Festivités- Christmas #1 ~",
-    "depuis": "2026-12-08T20:05:56Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mysti94-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-11",
    "succes": [],
    "jeux": [
@@ -1087,8 +1075,8 @@
    "depuis": "2026-10-27",
    "live": {
     "viewers": 8,
-    "jeu": "Escape Academy 2: Back 2 School",
-    "titre": "Découverte d'Escape Academy 2 en duo!",
+    "jeu": "The First Pixel",
+    "titre": "Découverte de The First Pixel #TheFirstPixelfull #keymailer",
     "depuis": "2026-12-08T14:34:57Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1194,5 +1182,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-08T22:07:37.401Z"
+ "maj": "2026-12-08T23:07:35.406Z"
 }
