@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2222,
+  "heuresLive30": 2224,
   "followsGagnes30": 564,
   "periode": {
    "du": "2026-11-08",
@@ -37,17 +37,10 @@
     "Rocket League",
     "God of War III: Remastered",
     "Fortnite",
-    "A Plague Tale: Innocence",
-    "Games + Demos"
+    "Games + Demos",
+    "A Plague Tale: Innocence"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/alf_de_melmac/clip/ConcernedGracefulAlfalfaMrDestructoid-S3-RJu7c-j4lvFqQ",
-    "titre": "tu as glissé chef !!",
-    "vues": 7,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2ac4783c-7c18-47af-9420-77540995c5d9/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-11-30",
-    "duree": 16
-   }
+   "clip": null
   },
   {
    "login": "aly0806",
@@ -131,7 +124,7 @@
    "clip": {
     "url": "https://www.twitch.tv/asakha/clip/BigHungryDonkeyGivePLZ-Y4ZR2VLPKkI3N5Ze",
     "titre": "🎲 Mardi c'est Survie ! | On avait demandé une soirée jeux de société tranquille... 💜 @Galyssiane |",
-    "vues": 5,
+    "vues": 6,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e5aa9402-5cdc-4208-9591-62e0c75b7a32/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-01",
     "duree": 30
@@ -172,7 +165,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 7,
     "jeu": "Mithril",
     "titre": "Collecte de ressources à gogo",
     "depuis": "2026-12-07T13:29:55Z",
@@ -189,8 +182,8 @@
    "jeux": [
     "VALORANT",
     "Once Human",
-    "Dice Hoarder",
     "Mithril",
+    "Dice Hoarder",
     "7 Days to Die"
    ],
    "clip": {
@@ -271,14 +264,7 @@
     "Invokyr",
     "The Sims 4"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/chezelodie/clip/HungryAttractiveAardvarkCharlieBitMe-7mXwXFj9QsmXC_0k",
-    "titre": "On est classe ! héhé",
-    "vues": 13,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/08cb3e0a-db9d-49df-a7c0-4d065fa40046/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-11-30",
-    "duree": 20
-   }
+   "clip": null
   },
   {
    "login": "cosy_loutte",
@@ -380,7 +366,7 @@
    "clip": {
     "url": "https://www.twitch.tv/emmamarmotte/clip/AlertBumblingChinchillaHeyGirl-YBRHWuJfcqdH0nXo",
     "titre": "✨Découverte de Petit Planete💛| Chill & Cool 💖",
-    "vues": 3,
+    "vues": 4,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4ada682b-e09c-4336-81b7-fae0c466ba83/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-05",
     "duree": 30
@@ -461,11 +447,11 @@
     "Just Chatting"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/galyssiane/clip/ScaryThankfulDelicataTwitchRaid-QBP5Gnp2QweGTPqk",
-    "titre": "WzBot CLIP | OP Lightquest : Du cabinet de curiosités au poulailler parfumé ! avec @ch (by galyssian",
-    "vues": 11,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/52c22548-eaf4-4311-81fe-bd20eb2a52ec/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-11-30",
+    "url": "https://www.twitch.tv/galyssiane/clip/AthleticAmusedRamenStoneLightning-_6OFp-f36rDBmqga",
+    "titre": "WzBot CLIP | Un dimanche en famille qui tourne mal. La maison de mamie : séjour tout co (by galyssia",
+    "vues": 4,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3488fe31-4bb7-4016-b848-78d1252bd611/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-06",
     "duree": 60
    }
   },
@@ -899,14 +885,7 @@
     "What Remains of Edith Finch",
     "Powder Park"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/mysti94/clip/CogentThirstyPoxStrawBeary-yqBJ5xrel7fNLupX",
-    "titre": "WzBot CLIP | [FR] ~ Lundécouverte - Powder Park - Demo ~ (by misschampignon)",
-    "vues": 1,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/85e936ef-1add-4e0d-b1ff-0011ad4b3567/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-11-30",
-    "duree": 60
-   }
+   "clip": null
   },
   {
    "login": "nabelle_",
@@ -929,14 +908,7 @@
     "Disney Dreamlight Valley",
     "Art"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/nabelle_/clip/PhilanthropicZealousMagpieKAPOW-xmTXICXFZx3W_gJ5",
-    "titre": "WzBot CLIP | [FR] Début de semaine ensemble, fin du DLC 🧜‍♀️🐚 | Disney Drea (by gotyeahtv)",
-    "vues": 2,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9189ebe1-1d44-41ba-803c-c54277095889/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-11-30",
-    "duree": 60
-   }
+   "clip": null
   },
   {
    "login": "nyxenfox",
@@ -988,14 +960,7 @@
     "CRACK",
     "Codenames"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/oko_san_/clip/WanderingBoringScorpionAMPEnergyCherry-8SY3mfkRMQhk4p3m",
-    "titre": "WzBot CLIP | On chill mais on oublie pas de taper taper Ganon ✨  [!bs !fortune !insta  (by chezelodi",
-    "vues": 1,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/056a7273-138d-45a3-9f61-046765e7af21/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-11-30",
-    "duree": 60
-   }
+   "clip": null
   },
   {
    "login": "p_xline_",
@@ -1218,5 +1183,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-08T01:07:36.641Z"
+ "maj": "2026-12-08T02:07:55.371Z"
 }
