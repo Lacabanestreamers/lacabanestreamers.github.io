@@ -905,7 +905,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "World of Warcraft",
+    "titre": "Coucou tout le monde, je continue les quêtes avec ma hunt !!!",
+    "depuis": "2026-12-08T12:44:46Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1170,5 +1176,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-08T12:07:35.229Z"
+ "maj": "2026-12-08T13:07:38.498Z"
 }
