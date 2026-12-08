@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2254,
+  "heuresLive30": 2261,
   "followsGagnes30": 572,
   "periode": {
    "du": "2026-11-08",
@@ -45,8 +45,8 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
-    "jeu": "Petit Planet",
+    "viewers": 15,
+    "jeu": "Dressmaker (2026)",
     "titre": "✨aprem chill✨",
     "depuis": "2026-12-08T15:01:34Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
@@ -476,13 +476,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 14,
-    "jeu": "Valheim",
-    "titre": "FR_VT -  Retour en mode Viking !!!",
-    "depuis": "2026-12-08T13:07:10Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -499,8 +493,8 @@
    "jeux": [
     "Moon Sweepers",
     "The Legend of Zelda: Ocarina of Time",
-    "R.E.P.O.",
     "Valheim",
+    "R.E.P.O.",
     "Fire Emblem: Fortune's Weave"
    ],
    "clip": {
@@ -642,7 +636,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 22,
+    "viewers": 14,
     "jeu": "R.E.P.O.",
     "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-08T13:26:48Z",
@@ -726,7 +720,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 14,
+    "viewers": 17,
     "jeu": "Phasmophobia",
     "titre": "MAJ PHASMO ! Les 4 maudits - DROP !lurk !discord",
     "depuis": "2026-12-08T16:28:50Z",
@@ -907,7 +901,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 6,
+    "viewers": 5,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Table Ronde : Nouvelle MAJ demain - Lilo 🌴 feat @melanisounours | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-08T17:00:29Z",
@@ -1099,9 +1093,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 13,
-    "jeu": "Adorable Adventures",
-    "titre": "La suite et fin? #adorableadventures #keymailer",
+    "viewers": 9,
+    "jeu": "Escape Academy 2: Back 2 School",
+    "titre": "Découverte d'Escape Academy 2 en duo!",
     "depuis": "2026-12-08T14:34:57Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1171,7 +1165,7 @@
    "staff": false,
    "depuis": "2026-11-07",
    "live": {
-    "viewers": 19,
+    "viewers": 17,
     "jeu": "Petit Planet",
     "titre": "⭐ Petit Planet | J1 - Découverte du jeu | !discord !lurk",
     "depuis": "2026-12-08T15:11:41Z",
@@ -1213,5 +1207,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-08T17:07:38.475Z"
+ "maj": "2026-12-08T18:07:42.090Z"
 }
