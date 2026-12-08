@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2219,
+  "heuresLive30": 2222,
   "followsGagnes30": 564,
   "periode": {
    "du": "2026-11-08",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 5,
+    "viewers": 2,
     "jeu": "Games + Demos",
     "titre": "Uncharted collection/PS4",
     "depuis": "2026-12-07T23:26:03Z",
@@ -172,7 +172,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 3,
+    "viewers": 6,
     "jeu": "Mithril",
     "titre": "Collecte de ressources à gogo",
     "depuis": "2026-12-07T13:29:55Z",
@@ -1116,13 +1116,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 20,
-    "jeu": "Adorable Adventures",
-    "titre": "Session test!  #adorableadventures #keymailer",
-    "depuis": "2026-12-07T16:37:52Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1224,5 +1218,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-08T00:07:35.655Z"
+ "maj": "2026-12-08T01:07:36.641Z"
 }
