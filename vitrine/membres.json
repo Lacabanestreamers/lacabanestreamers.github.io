@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2216,
+  "heuresLive30": 2219,
   "followsGagnes30": 564,
   "periode": {
    "du": "2026-11-08",
@@ -24,7 +24,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Games + Demos",
+    "titre": "Uncharted collection/PS4",
+    "depuis": "2026-12-07T23:26:03Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -166,7 +172,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
+    "viewers": 3,
     "jeu": "Mithril",
     "titre": "Collecte de ressources à gogo",
     "depuis": "2026-12-07T13:29:55Z",
@@ -184,8 +190,8 @@
     "VALORANT",
     "Once Human",
     "Dice Hoarder",
-    "7 Days to Die",
-    "Mithril"
+    "Mithril",
+    "7 Days to Die"
    ],
    "clip": {
     "url": "https://www.twitch.tv/aulit42369/clip/KitschyAmazingAniseAMPEnergyCherry-xycNSjN0OXiFAQJj",
@@ -580,20 +586,14 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 6,
-    "jeu": "God of War Ragnarök",
-    "titre": "😤On continue l'apogèe de kratos et de son abrutie de fils !!!!🪓😡",
-    "depuis": "2026-12-07T19:02:32Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [],
    "jeux": [
     "VALORANT",
     "Grand Theft Auto VI",
-    "Fortnite",
     "God of War Ragnarök",
+    "Fortnite",
     "League of Legends"
    ],
    "clip": null
@@ -1117,7 +1117,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 15,
+    "viewers": 20,
     "jeu": "Adorable Adventures",
     "titre": "Session test!  #adorableadventures #keymailer",
     "depuis": "2026-12-07T16:37:52Z",
@@ -1224,5 +1224,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-07T23:07:36.603Z"
+ "maj": "2026-12-08T00:07:35.655Z"
 }
