@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2228,
+  "heuresLive30": 2231,
   "followsGagnes30": 570,
   "periode": {
    "du": "2026-11-08",
@@ -276,7 +276,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 6,
+    "viewers": 3,
     "jeu": "Overwatch",
     "titre": "[Overwatch] Ptite cession chill !",
     "depuis": "2026-12-08T07:53:17Z",
@@ -294,8 +294,8 @@
     "Warframe",
     "FINAL FANTASY XIV ONLINE",
     "Lies of P",
-    "ARKNIGHTS: ENDFIELD",
-    "Overwatch"
+    "Overwatch",
+    "ARKNIGHTS: ENDFIELD"
    ],
    "clip": null
   },
@@ -636,7 +636,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
+    "viewers": 17,
     "jeu": "Overwatch",
     "titre": "🔞[⛄Badge de noël⛄] On chill ou pas ce matin?  nooooon!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-08T07:59:28Z",
@@ -793,7 +793,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 5,
+    "viewers": 9,
     "jeu": "Stardew Valley",
     "titre": "Stardew Valley // Ca drague dur à la ferme, tout le village y passe !  !discord !regles !don",
     "depuis": "2026-12-08T09:02:24Z",
@@ -1188,5 +1188,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-08T09:07:39.476Z"
+ "maj": "2026-12-08T10:07:47.318Z"
 }
