@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2247,
+  "heuresLive30": 2253,
   "followsGagnes30": 572,
   "periode": {
    "du": "2026-11-08",
@@ -642,7 +642,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 16,
+    "viewers": 23,
     "jeu": "Dead by Daylight",
     "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-08T13:26:48Z",
@@ -725,7 +725,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Phasmophobia",
+    "titre": "MAJ PHASMO ! Les 4 maudits - DROP !lurk !discord",
+    "depuis": "2026-12-08T16:28:50Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lylu_live-440x248.jpg"
+   },
    "premierStream": "2025-10-29",
    "succes": [],
    "jeux": [
@@ -950,7 +956,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 13,
     "jeu": "Petit Planet",
     "titre": "OP fini, on se détend sur Petit Planet ✨",
     "depuis": "2026-12-08T13:52:18Z",
@@ -1165,7 +1171,7 @@
    "staff": false,
    "depuis": "2026-11-07",
    "live": {
-    "viewers": 22,
+    "viewers": 19,
     "jeu": "Petit Planet",
     "titre": "⭐ Petit Planet | J1 - Découverte du jeu | !discord !lurk",
     "depuis": "2026-12-08T15:11:41Z",
@@ -1174,7 +1180,8 @@
    "premierStream": null,
    "succes": [],
    "jeux": [
-    "Disney Dreamlight Valley"
+    "Disney Dreamlight Valley",
+    "Petit Planet"
    ],
    "clip": {
     "url": "https://www.twitch.tv/unoceandedouceur/clip/MotionlessLaconicChoughTinyFace-6Lcu20pxBsarTs-7",
@@ -1206,5 +1213,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-08T16:07:39.370Z"
+ "maj": "2026-12-08T16:33:15.716Z"
 }
