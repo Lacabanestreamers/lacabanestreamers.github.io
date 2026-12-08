@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2253,
+  "heuresLive30": 2254,
   "followsGagnes30": 572,
   "periode": {
    "du": "2026-11-08",
@@ -477,7 +477,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 11,
+    "viewers": 14,
     "jeu": "Valheim",
     "titre": "FR_VT -  Retour en mode Viking !!!",
     "depuis": "2026-12-08T13:07:10Z",
@@ -642,8 +642,8 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 23,
-    "jeu": "Dead by Daylight",
+    "viewers": 22,
+    "jeu": "R.E.P.O.",
     "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-08T13:26:48Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
@@ -726,7 +726,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 3,
+    "viewers": 14,
     "jeu": "Phasmophobia",
     "titre": "MAJ PHASMO ! Les 4 maudits - DROP !lurk !discord",
     "depuis": "2026-12-08T16:28:50Z",
@@ -906,7 +906,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "[FR] Table Ronde : Nouvelle MAJ demain - Lilo 🌴 feat @melanisounours | Disney Dreamlight Valley | !discord !commandes",
+    "depuis": "2026-12-08T17:00:29Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
+   },
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -955,13 +961,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 13,
-    "jeu": "Petit Planet",
-    "titre": "OP fini, on se détend sur Petit Planet ✨",
-    "depuis": "2026-12-08T13:52:18Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_oko_san_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-24",
    "succes": [
     {
@@ -1099,7 +1099,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 14,
+    "viewers": 13,
     "jeu": "Adorable Adventures",
     "titre": "La suite et fin? #adorableadventures #keymailer",
     "depuis": "2026-12-08T14:34:57Z",
@@ -1213,5 +1213,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-08T16:33:15.716Z"
+ "maj": "2026-12-08T17:07:38.475Z"
 }
