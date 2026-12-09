@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2218,
+  "heuresLive30": 2223,
   "followsGagnes30": 579,
   "periode": {
    "du": "2026-11-09",
@@ -269,7 +269,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 15,
+    "viewers": 17,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)The last farm !",
     "depuis": "2026-12-09T07:59:08Z",
@@ -450,7 +450,7 @@
    "staff": false,
    "depuis": "2026-10-11",
    "live": {
-    "viewers": 1,
+    "viewers": 12,
     "jeu": "Cyberpunk 2077",
     "titre": "🔞 C'est repartiiii Johnnyyy 🦾🌃  !commandes",
     "depuis": "2026-12-09T10:02:21Z",
@@ -569,7 +569,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "Fortnite",
+    "titre": "😤On traque les esprits d'infinis !!!!😡",
+    "depuis": "2026-12-09T10:21:59Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -646,7 +652,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 19,
+    "viewers": 13,
     "jeu": "FINAL FANTASY XIV ONLINE",
     "titre": "🔞[⛄Badge de noël⛄] On chill ce matin. Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-09T08:28:43Z",
@@ -761,18 +767,12 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-14",
-   "live": {
-    "viewers": 4,
-    "jeu": "Writing & Reading",
-    "titre": "🔥On se motive ensemble pour réduire notre PAL🔥",
-    "depuis": "2026-12-09T08:16:43Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mandouee-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-10-23",
    "succes": [],
    "jeux": [
-    "Co-working & Studying",
     "Writing & Reading",
+    "Co-working & Studying",
     "Fortnite",
     "Petit Planet",
     "Genshin Impact"
@@ -844,7 +844,7 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 8,
+    "viewers": 4,
     "jeu": "Better Mart Simulator",
     "titre": "La patronne est de retour pour vous jouer un mauvais tour !",
     "depuis": "2026-12-09T08:20:13Z",
@@ -1209,5 +1209,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T10:07:36.562Z"
+ "maj": "2026-12-09T11:07:39.489Z"
 }
