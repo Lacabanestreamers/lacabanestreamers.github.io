@@ -7,8 +7,8 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2223,
-  "followsGagnes30": 579,
+  "heuresLive30": 2228,
+  "followsGagnes30": 585,
   "periode": {
    "du": "2026-11-09",
    "au": "2026-12-09"
@@ -268,13 +268,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 17,
-    "jeu": "Warframe",
-    "titre": "[Warframe](MR27)The last farm !",
-    "depuis": "2026-12-09T07:59:08Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -450,7 +444,7 @@
    "staff": false,
    "depuis": "2026-10-11",
    "live": {
-    "viewers": 12,
+    "viewers": 18,
     "jeu": "Cyberpunk 2077",
     "titre": "🔞 C'est repartiiii Johnnyyy 🦾🌃  !commandes",
     "depuis": "2026-12-09T10:02:21Z",
@@ -569,13 +563,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 8,
-    "jeu": "Fortnite",
-    "titre": "😤On traque les esprits d'infinis !!!!😡",
-    "depuis": "2026-12-09T10:21:59Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -587,8 +575,8 @@
    "jeux": [
     "VALORANT",
     "Grand Theft Auto VI",
-    "God of War Ragnarök",
     "Fortnite",
+    "God of War Ragnarök",
     "League of Legends"
    ],
    "clip": null
@@ -651,13 +639,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 13,
-    "jeu": "FINAL FANTASY XIV ONLINE",
-    "titre": "🔞[⛄Badge de noël⛄] On chill ce matin. Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-09T08:28:43Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1209,5 +1191,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T11:07:39.489Z"
+ "maj": "2026-12-09T12:07:36.106Z"
 }
