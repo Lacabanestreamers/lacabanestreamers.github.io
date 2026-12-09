@@ -7,8 +7,8 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2260,
-  "followsGagnes30": 585,
+  "heuresLive30": 2265,
+  "followsGagnes30": 596,
   "periode": {
    "du": "2026-11-09",
    "au": "2026-12-09"
@@ -44,13 +44,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 17,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "✨aprem chill✨",
-    "depuis": "2026-12-09T14:59:44Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -398,7 +392,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "Overwatch",
     "titre": "je decouvre le nouveau hero et les evenement de Noel, venez me rejoindre ou discutez",
     "depuis": "2026-12-09T16:38:50Z",
@@ -1121,8 +1115,8 @@
    "depuis": "2026-10-27",
    "live": {
     "viewers": 12,
-    "jeu": "Special Events",
-    "titre": "React Day of the devs: The Game Awards digital showcase",
+    "jeu": "The Park Keeper",
+    "titre": "Session test! Garde forestier d'un jour! #theparkkeeperfirstdays #keymailer",
     "depuis": "2026-12-09T13:28:39Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1228,5 +1222,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T18:07:40.116Z"
+ "maj": "2026-12-09T19:07:38.026Z"
 }
