@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2211,
+  "heuresLive30": 2212,
   "followsGagnes30": 574,
   "periode": {
    "du": "2026-11-09",
@@ -1075,8 +1075,8 @@
    "depuis": "2026-10-27",
    "live": {
     "viewers": 8,
-    "jeu": "The First Pixel",
-    "titre": "Découverte de The First Pixel #TheFirstPixelfull #keymailer",
+    "jeu": "Anomaly Center",
+    "titre": "On cherche des anomalies! #AnomalyCenter #keymailer",
     "depuis": "2026-12-08T14:34:57Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1094,8 +1094,8 @@
     }
    ],
    "jeux": [
-    "Loftia",
     "Special Events",
+    "Loftia",
     "Grand Theft Auto VI",
     "Art",
     "Potions Galore"
@@ -1182,5 +1182,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-08T23:07:35.406Z"
+ "maj": "2026-12-09T00:07:38.502Z"
 }
