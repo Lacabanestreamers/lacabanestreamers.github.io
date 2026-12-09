@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2265,
+  "heuresLive30": 2269,
   "followsGagnes30": 596,
   "periode": {
    "du": "2026-11-09",
@@ -268,13 +268,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 5,
-    "jeu": "Warframe",
-    "titre": "[Warframe](MR27)On y est ! Decouverte de Tau !",
-    "depuis": "2026-12-09T16:02:45Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -391,13 +385,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": {
-    "viewers": 4,
-    "jeu": "Overwatch",
-    "titre": "je decouvre le nouveau hero et les evenement de Noel, venez me rejoindre ou discutez",
-    "depuis": "2026-12-09T16:38:50Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -817,7 +805,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-25",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "MECCHA CHAMELEON",
+    "titre": "Meccha Chameleon //On joue avec les Copaings !  !discord !regles !don",
+    "depuis": "2026-12-09T19:08:35Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melpastelplay-440x248.jpg"
+   },
    "premierStream": "2026-03-26",
    "succes": [
     {
@@ -922,7 +916,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 13,
+    "viewers": 10,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] On accueille Lilo dans la vallée 🏝️ | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-09T17:00:21Z",
@@ -950,7 +944,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "World of Warcraft",
+    "titre": "Coucou tout le monde,je teste la prêtresse bon chance a moi mdr !!!",
+    "depuis": "2026-12-09T19:10:40Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1002,7 +1002,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "Phasmophobia",
+    "titre": "PHASMOPHOBIA [FR] | On découvre ensemble la nouvelle MAJ de Noël et on chasse Krampus 👻| !discord",
+    "depuis": "2026-12-09T19:40:26Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
+   },
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1114,7 +1120,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 12,
+    "viewers": 15,
     "jeu": "The Park Keeper",
     "titre": "Session test! Garde forestier d'un jour! #theparkkeeperfirstdays #keymailer",
     "depuis": "2026-12-09T13:28:39Z",
@@ -1157,7 +1163,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-28",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Cyberpunk 2077",
+    "titre": "😈 PROJECT R - Session BETA TEST Cyberpunk RP 😈 !rs !discord",
+    "depuis": "2026-12-09T20:04:06Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tata_gazouille-440x248.jpg"
+   },
    "premierStream": "2025-01-19",
    "succes": [
     {
@@ -1222,5 +1234,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T19:07:38.026Z"
+ "maj": "2026-12-09T20:07:38.289Z"
 }
