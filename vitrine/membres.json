@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2275,
+  "heuresLive30": 2281,
   "followsGagnes30": 596,
   "periode": {
    "du": "2026-11-09",
@@ -574,10 +574,10 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 8,
-    "jeu": "VALORANT",
-    "titre": "😤On retente de monter en ranked mais c'est mortt !!!!😡",
-    "depuis": "2026-12-09T20:33:37Z",
+    "viewers": 4,
+    "jeu": "Grand Theft Auto VI",
+    "titre": "😤On reprend GTA  après 5 jours !!!!😡",
+    "depuis": "2026-12-09T21:59:27Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
    },
    "premierStream": "2027-08-31",
@@ -812,7 +812,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "MECCHA CHAMELEON",
     "titre": "Meccha Chameleon //On joue avec les Copaings !  !discord !regles !don",
     "depuis": "2026-12-09T19:08:35Z",
@@ -922,13 +922,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 22,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "[FR] On accueille Lilo dans la vallée 🏝️ | Disney Dreamlight Valley | !discord !commandes",
-    "depuis": "2026-12-09T17:00:21Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1003,13 +997,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 10,
-    "jeu": "Phasmophobia",
-    "titre": "PHASMOPHOBIA [FR] | On découvre ensemble la nouvelle MAJ de Noël et on chasse Krampus 👻| !discord",
-    "depuis": "2026-12-09T19:40:26Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1121,9 +1109,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 12,
-    "jeu": "The Park Keeper",
-    "titre": "Session test! Garde forestier d'un jour! #theparkkeeperfirstdays #keymailer",
+    "viewers": 16,
+    "jeu": "CLAWSTROPHOBIA",
+    "titre": "Session test! Pincer ou se faire pincer! #clawstrophobia #keymailer",
     "depuis": "2026-12-09T13:28:39Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1165,7 +1153,7 @@
    "staff": false,
    "depuis": "2026-09-28",
    "live": {
-    "viewers": 4,
+    "viewers": 7,
     "jeu": "Cyberpunk 2077",
     "titre": "😈 PROJECT R - MAELSTROM - Session BETA TEST RP 😈 !projectr !rs !discord",
     "depuis": "2026-12-09T20:04:06Z",
@@ -1235,5 +1223,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T21:07:42.381Z"
+ "maj": "2026-12-09T22:07:42.656Z"
 }
