@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2213,
+  "heuresLive30": 2214,
   "followsGagnes30": 579,
   "periode": {
    "du": "2026-11-09",
@@ -269,7 +269,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 2,
+    "viewers": 12,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)The last farm !",
     "depuis": "2026-12-09T07:59:08Z",
@@ -639,7 +639,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 13,
+    "jeu": "FINAL FANTASY XIV ONLINE",
+    "titre": "🔞[⛄Badge de noël⛄] On chill ce matin. Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-12-09T08:28:43Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -749,7 +755,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-14",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Writing & Reading",
+    "titre": "🔥On se motive ensemble pour réduire notre PAL🔥",
+    "depuis": "2026-12-09T08:16:43Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mandouee-440x248.jpg"
+   },
    "premierStream": "2024-10-23",
    "succes": [],
    "jeux": [
@@ -825,7 +837,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Better Mart Simulator",
+    "titre": "La patronne est de retour pour vous jouer un mauvais tour !",
+    "depuis": "2026-12-09T08:20:13Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1185,5 +1203,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T08:07:38.448Z"
+ "maj": "2026-12-09T09:07:34.143Z"
 }
