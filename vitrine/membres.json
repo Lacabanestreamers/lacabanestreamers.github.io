@@ -115,14 +115,7 @@
     "Demonologist",
     "Invokyr"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/asakha/clip/BigHungryDonkeyGivePLZ-Y4ZR2VLPKkI3N5Ze",
-    "titre": "🎲 Mardi c'est Survie ! | On avait demandé une soirée jeux de société tranquille... 💜 @Galyssiane |",
-    "vues": 6,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e5aa9402-5cdc-4208-9591-62e0c75b7a32/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-01",
-    "duree": 30
-   }
+   "clip": null
   },
   {
    "login": "asalie",
@@ -353,7 +346,7 @@
    "clip": {
     "url": "https://www.twitch.tv/emmamarmotte/clip/AlertBumblingChinchillaHeyGirl-YBRHWuJfcqdH0nXo",
     "titre": "✨Découverte de Petit Planete💛| Chill & Cool 💖",
-    "vues": 4,
+    "vues": 5,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4ada682b-e09c-4336-81b7-fae0c466ba83/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-05",
     "duree": 30
@@ -403,7 +396,7 @@
    "clip": {
     "url": "https://www.twitch.tv/galaadours/clip/ObeseKnottyLegDAESuppy-Rirlq72G_x6-gmD5",
     "titre": "THE GALAADOURS 'S TAKE",
-    "vues": 2,
+    "vues": 3,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/aa61e33d-2980-411f-a62a-f7b43241394e/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-02",
     "duree": 60
@@ -434,11 +427,11 @@
     "PEAK"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/galyssiane/clip/AthleticAmusedRamenStoneLightning-_6OFp-f36rDBmqga",
-    "titre": "WzBot CLIP | Un dimanche en famille qui tourne mal. La maison de mamie : séjour tout co (by galyssia",
-    "vues": 4,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3488fe31-4bb7-4016-b848-78d1252bd611/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-06",
+    "url": "https://www.twitch.tv/galyssiane/clip/LazyNaiveWombatBIRB-3FetxVzH0NjozMhz",
+    "titre": "WzBot CLIP | Insomnie au comptoir, histoires au clair de lune 🌙 - Tavern Talk pour vo (by galyssian",
+    "vues": 5,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fa64b05f-1b12-4ebf-879a-8c74be2ff0b7/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-05",
     "duree": 60
    }
   },
@@ -492,12 +485,12 @@
     "Fire Emblem: Fortune's Weave"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/hyroshimaeu/clip/SparklingCaringDurianTwitchRPG-xH3QIYg2kb43gM_6",
-    "titre": "chacun son Noël x)",
-    "vues": 7,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d388d301-ca70-4794-b358-c3384fdb0077/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-01",
-    "duree": 60
+    "url": "https://www.twitch.tv/hyroshimaeu/clip/HedonisticPlacidPheasantDAESuppy-jx9QGYCDXBarEnRl",
+    "titre": "FR_VT -  Nouveau monde Mignon",
+    "vues": 1,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/35152f1b-8b5c-46e2-a3bf-a130b32125ad/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-06",
+    "duree": 30
    }
   },
   {
@@ -919,14 +912,7 @@
     "American Truck Simulator",
     "Disney Dreamlight Valley"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/nyxenfox/clip/BoldResourcefulBatteryHeyGuys-BFSePiMMrS9eexfN",
-    "titre": "j'ai glisser chef pardon madame les pompier arrive!!!!!!!",
-    "vues": 5,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a17a0fbc-5b88-440f-9b2c-70d20555355e/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-01",
-    "duree": 60
-   }
+   "clip": null
   },
   {
    "login": "oko_san_",
@@ -952,7 +938,14 @@
     "CRACK",
     "Codenames"
    ],
-   "clip": null
+   "clip": {
+    "url": "https://www.twitch.tv/oko_san_/clip/LazyInexpensiveDumplingsNinjaGrumpy-QTYghMIpY8u0d6Vc",
+    "titre": "WzBot CLIP | [OP LightQuest] SNCF Service National des Créatures Fantastiques - Ici nos (by chezelod",
+    "vues": 4,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ad45a8de-4e32-4fe0-86f6-55bd6550bccb/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-08",
+    "duree": 60
+   }
   },
   {
    "login": "p_xline_",
@@ -1176,5 +1169,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T01:07:35.344Z"
+ "maj": "2026-12-09T02:07:46.951Z"
 }
