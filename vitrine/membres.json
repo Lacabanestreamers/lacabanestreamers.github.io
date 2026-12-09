@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2214,
+  "heuresLive30": 2218,
   "followsGagnes30": 579,
   "periode": {
    "du": "2026-11-09",
@@ -269,7 +269,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 12,
+    "viewers": 15,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)The last farm !",
     "depuis": "2026-12-09T07:59:08Z",
@@ -449,7 +449,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-11",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Cyberpunk 2077",
+    "titre": "🔞 C'est repartiiii Johnnyyy 🦾🌃  !commandes",
+    "depuis": "2026-12-09T10:02:21Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hagosan-440x248.jpg"
+   },
    "premierStream": "2023-07-10",
    "succes": [],
    "jeux": [
@@ -640,7 +646,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
+    "viewers": 19,
     "jeu": "FINAL FANTASY XIV ONLINE",
     "titre": "🔞[⛄Badge de noël⛄] On chill ce matin. Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-09T08:28:43Z",
@@ -756,7 +762,7 @@
    "staff": false,
    "depuis": "2026-10-14",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "Writing & Reading",
     "titre": "🔥On se motive ensemble pour réduire notre PAL🔥",
     "depuis": "2026-12-09T08:16:43Z",
@@ -838,7 +844,7 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 2,
+    "viewers": 8,
     "jeu": "Better Mart Simulator",
     "titre": "La patronne est de retour pour vous jouer un mauvais tour !",
     "depuis": "2026-12-09T08:20:13Z",
@@ -1203,5 +1209,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T09:07:34.143Z"
+ "maj": "2026-12-09T10:07:36.562Z"
 }
