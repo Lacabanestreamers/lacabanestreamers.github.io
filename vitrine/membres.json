@@ -8,10 +8,10 @@
   "affilies": 45,
   "nouveaux30": 5,
   "heuresLive30": 2213,
-  "followsGagnes30": 574,
+  "followsGagnes30": 579,
   "periode": {
    "du": "2026-11-09",
-   "au": "2026-12-08"
+   "au": "2026-12-09"
   }
  },
  "agenda": [],
@@ -55,8 +55,8 @@
    ],
    "jeux": [
     "Disney Dreamlight Valley",
-    "7 Days to Die",
     "Just Chatting",
+    "7 Days to Die",
     "Crack",
     "Dressmaker (2026)"
    ],
@@ -240,9 +240,9 @@
    "jeux": [
     "Planet Zoo 2",
     "Disney Dreamlight Valley",
-    "Dispatch",
     "Invokyr",
-    "The Sims 4"
+    "The Sims 4",
+    "Dispatch"
    ],
    "clip": null
   },
@@ -268,7 +268,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27)The last farm !",
+    "depuis": "2026-12-09T07:59:08Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -355,7 +361,7 @@
   {
    "login": "evodp",
    "nom": "evodp",
-   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/b5293b7d-b1d6-48ea-9ee8-d2e92fa0f92e-profile_image-300x300.jpeg",
+   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/108994ac-10a7-4b58-a1ba-f933d6e41d8c-profile_image-300x300.jpeg",
    "bio": "Bienvenue dans l’univers d’Evodp, passionné de jeux vidéo et de diamond painting.Entre l’univers magique de Hogwarts Legacy, les aventures de Disney Dreamlight Valley et l’action intense de Call of Duty, Evodp partage sa passion à travers des contenus variés, authentiques et divertissants.😊",
    "type": "",
    "staff": false,
@@ -468,6 +474,11 @@
    "succes": [
     {
      "type": "palier",
+     "palier": 550,
+     "date": "2026-12-09"
+    },
+    {
+     "type": "palier",
      "palier": 500,
      "date": "2026-11-08"
     },
@@ -554,7 +565,13 @@
    "depuis": "2026-10-26",
    "live": null,
    "premierStream": "2027-08-31",
-   "succes": [],
+   "succes": [
+    {
+     "type": "palier",
+     "palier": 650,
+     "date": "2026-12-09"
+    }
+   ],
    "jeux": [
     "VALORANT",
     "Grand Theft Auto VI",
@@ -765,7 +782,6 @@
     "Slime Rancher 2",
     "Slime Rancher",
     "Dungeon of the Endless",
-    "Kingdom Hearts Birth by Sleep",
     "Planet Crafter"
    ],
    "clip": null
@@ -966,10 +982,10 @@
    ],
    "jeux": [
     "The Sims 4",
-    "Terrible Lizards",
     "Jurassic Architect",
     "Waterpark Simulator",
-    "Phasmophobia"
+    "Phasmophobia",
+    "Terrible Lizards"
    ],
    "clip": null
   },
@@ -1036,9 +1052,9 @@
    "jeux": [
     "Anime Shop Simulator ✨",
     "Cat Chaos Tidy Up",
-    "The Cozy Board Game Shop: Tidy Up",
     "TV Archive: Tidy Up Together",
-    "Dying Light"
+    "Dying Light",
+    "Silver Service"
    ],
    "clip": null
   },
@@ -1169,5 +1185,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T02:07:46.951Z"
+ "maj": "2026-12-09T08:07:38.448Z"
 }
