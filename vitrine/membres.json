@@ -4,9 +4,9 @@
  "texte": "Une communauté d'entraide et de motivation entre streamers. Viens découvrir nos membres et passe leur dire bonjour en live !",
  "lienDiscord": "",
  "chiffres": {
-  "membres": 49,
-  "affilies": 45,
-  "nouveaux30": 5,
+  "membres": 50,
+  "affilies": 46,
+  "nouveaux30": 6,
   "heuresLive30": 2251,
   "followsGagnes30": 585,
   "periode": {
@@ -275,7 +275,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 6,
+    "viewers": 7,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)On y est ! Decouverte de Tau !",
     "depuis": "2026-12-09T16:02:45Z",
@@ -390,6 +390,26 @@
    "clip": null
   },
   {
+   "login": "foxylike14",
+   "nom": "foxylike14",
+   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/052e3e9d-a088-431a-b320-35859f7d7864-profile_image-300x300.png",
+   "bio": "streamer FR, venez m'accompagné quand je joue pour le fun et la bonne humeur",
+   "type": "affiliate",
+   "staff": false,
+   "depuis": "2026-12-09",
+   "live": {
+    "viewers": 4,
+    "jeu": "Overwatch",
+    "titre": "je decouvre le nouveau hero et les evenement de Noel, venez me rejoindre ou discutez",
+    "depuis": "2026-12-09T16:38:50Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
+   },
+   "premierStream": null,
+   "succes": [],
+   "jeux": [],
+   "clip": null
+  },
+  {
    "login": "galaadours",
    "nom": "GalaadOurs",
    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/11ba0745-6b15-480c-bfa2-814d06a70c54-profile_image-300x300.png",
@@ -476,7 +496,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 10,
+    "viewers": 13,
     "jeu": "Petit Planet",
     "titre": "FR_VT -  J2 Petit Planet l'aventure continu",
     "depuis": "2026-12-09T13:03:44Z",
@@ -602,7 +622,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 10,
+    "viewers": 13,
     "jeu": "Palia",
     "titre": "🌙 DROP 🌟 | De retour sur Palia ! On découvre ENFIN la nouvelle MAJ ! 🌱 | !rs !discord",
     "depuis": "2026-12-09T15:12:44Z",
@@ -862,7 +882,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 8,
+    "viewers": 9,
     "jeu": "Fearwoods",
     "titre": "🎃Il y a quelque chose dans les bois… Un peu de courage… mauvaise idée!☃️ @damepioupiou @pimoyah @le_mr_pit [keymailer]",
     "depuis": "2026-12-09T14:03:05Z",
@@ -965,13 +985,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 6,
-    "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
-    "titre": "-OP Light Quest- Ca va sentir le propre !! 3240 flacons a ranger avec @Zeylta",
-    "depuis": "2026-12-09T12:54:22Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_oko_san_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-24",
    "succes": [
     {
@@ -1116,7 +1130,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 15,
+    "viewers": 17,
     "jeu": "Special Events",
     "titre": "React Day of the devs: The Game Awards digital showcase",
     "depuis": "2026-12-09T13:28:39Z",
@@ -1224,5 +1238,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T16:23:41.468Z"
+ "maj": "2026-12-09T16:48:11.585Z"
 }
