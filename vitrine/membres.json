@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2228,
+  "heuresLive30": 2230,
   "followsGagnes30": 585,
   "periode": {
    "du": "2026-11-09",
@@ -444,7 +444,7 @@
    "staff": false,
    "depuis": "2026-10-11",
    "live": {
-    "viewers": 18,
+    "viewers": 12,
     "jeu": "Cyberpunk 2077",
     "titre": "🔞 C'est repartiiii Johnnyyy 🦾🌃  !commandes",
     "depuis": "2026-12-09T10:02:21Z",
@@ -469,7 +469,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Petit Planet",
+    "titre": "FR_VT -  J2 Petit Planet l'aventure continu",
+    "depuis": "2026-12-09T13:03:44Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
+   },
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -825,13 +831,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": {
-    "viewers": 4,
-    "jeu": "Better Mart Simulator",
-    "titre": "La patronne est de retour pour vous jouer un mauvais tour !",
-    "depuis": "2026-12-09T08:20:13Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -944,7 +944,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
+    "titre": "-OP Light Quest- Ca va sentir le propre !! 3240 flacons a ranger avec @Zeylta",
+    "depuis": "2026-12-09T12:54:22Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_oko_san_-440x248.jpg"
+   },
    "premierStream": "2025-09-24",
    "succes": [
     {
@@ -1088,7 +1094,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "The Spectrum Retreat: Redux",
+    "titre": "Session tests! #thespectrumretreatredux #keymailer",
+    "depuis": "2026-12-09T13:03:43Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1191,5 +1203,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T12:07:36.106Z"
+ "maj": "2026-12-09T13:07:37.219Z"
 }
