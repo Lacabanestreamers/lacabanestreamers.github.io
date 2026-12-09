@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2238,
+  "heuresLive30": 2244,
   "followsGagnes30": 585,
   "periode": {
    "du": "2026-11-09",
@@ -45,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
+    "viewers": 9,
     "jeu": "Disney Dreamlight Valley",
     "titre": "✨aprem chill✨",
     "depuis": "2026-12-09T14:59:44Z",
@@ -274,7 +274,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27)On y est ! Decouverte de Tau !",
+    "depuis": "2026-12-09T16:02:45Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -470,7 +476,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 7,
+    "viewers": 10,
     "jeu": "Petit Planet",
     "titre": "FR_VT -  J2 Petit Planet l'aventure continu",
     "depuis": "2026-12-09T13:03:44Z",
@@ -595,7 +601,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": null,
+   "live": {
+    "viewers": 13,
+    "jeu": "Palia",
+    "titre": "🌙 DROP 🌟 | De retour sur Palia ! On découvre ENFIN la nouvelle MAJ ! 🌱 | !rs !discord",
+    "depuis": "2026-12-09T15:12:44Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -645,13 +657,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 12,
-    "jeu": "Dead by Daylight",
-    "titre": "🔞[⛄Badge de noël⛄] Besoin de se changer les idées. Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-09T14:08:35Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -855,9 +861,9 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 10,
-    "jeu": "We’re In Trouble",
-    "titre": "🎃Je vous jure, c'était un accident! - Pas vu, pas pris?☃️ @damepioupiou @pimoyah [keymailer]",
+    "viewers": 9,
+    "jeu": "Fearwoods",
+    "titre": "🎃Il y a quelque chose dans les bois… Un peu de courage… mauvaise idée!☃️ @damepioupiou @pimoyah @le_mr_pit [keymailer]",
     "depuis": "2026-12-09T14:03:05Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mme_bhs-440x248.jpg"
    },
@@ -865,8 +871,8 @@
    "succes": [],
    "jeux": [
     "Lego & Brickbuilding",
-    "Cosy Housing",
-    "We’re In Trouble"
+    "We’re In Trouble",
+    "Cosy Housing"
    ],
    "clip": null
   },
@@ -958,7 +964,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 6,
     "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
     "titre": "-OP Light Quest- Ca va sentir le propre !! 3240 flacons a ranger avec @Zeylta",
     "depuis": "2026-12-09T12:54:22Z",
@@ -1108,7 +1114,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 12,
+    "viewers": 14,
     "jeu": "The Spectrum Retreat: Redux",
     "titre": "Session tests! #thespectrumretreatredux #keymailer",
     "depuis": "2026-12-09T13:28:39Z",
@@ -1216,5 +1222,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T15:07:38.420Z"
+ "maj": "2026-12-09T16:07:40.683Z"
 }
