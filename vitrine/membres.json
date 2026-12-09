@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2251,
+  "heuresLive30": 2252,
   "followsGagnes30": 585,
   "periode": {
    "du": "2026-11-09",
@@ -45,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 9,
     "jeu": "Disney Dreamlight Valley",
     "titre": "✨aprem chill✨",
     "depuis": "2026-12-09T14:59:44Z",
@@ -275,7 +275,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 7,
+    "viewers": 5,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)On y est ! Decouverte de Tau !",
     "depuis": "2026-12-09T16:02:45Z",
@@ -406,7 +406,9 @@
    },
    "premierStream": null,
    "succes": [],
-   "jeux": [],
+   "jeux": [
+    "Overwatch"
+   ],
    "clip": null
   },
   {
@@ -496,7 +498,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 13,
+    "viewers": 12,
     "jeu": "Petit Planet",
     "titre": "FR_VT -  J2 Petit Planet l'aventure continu",
     "depuis": "2026-12-09T13:03:44Z",
@@ -622,7 +624,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 13,
+    "viewers": 21,
     "jeu": "Palia",
     "titre": "🌙 DROP 🌟 | De retour sur Palia ! On découvre ENFIN la nouvelle MAJ ! 🌱 | !rs !discord",
     "depuis": "2026-12-09T15:12:44Z",
@@ -882,7 +884,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 9,
+    "viewers": 10,
     "jeu": "Fearwoods",
     "titre": "🎃Il y a quelque chose dans les bois… Un peu de courage… mauvaise idée!☃️ @damepioupiou @pimoyah @le_mr_pit [keymailer]",
     "depuis": "2026-12-09T14:03:05Z",
@@ -943,7 +945,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "[FR] On accueille Lilo dans la vallée 🏝️ | Disney Dreamlight Valley | !discord !commandes",
+    "depuis": "2026-12-09T17:00:21Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
+   },
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1130,7 +1138,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 17,
+    "viewers": 13,
     "jeu": "Special Events",
     "titre": "React Day of the devs: The Game Awards digital showcase",
     "depuis": "2026-12-09T13:28:39Z",
@@ -1238,5 +1246,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T16:48:11.585Z"
+ "maj": "2026-12-09T17:07:39.432Z"
 }
