@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2230,
+  "heuresLive30": 2234,
   "followsGagnes30": 585,
   "periode": {
    "du": "2026-11-09",
@@ -443,13 +443,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-11",
-   "live": {
-    "viewers": 12,
-    "jeu": "Cyberpunk 2077",
-    "titre": "🔞 C'est repartiiii Johnnyyy 🦾🌃  !commandes",
-    "depuis": "2026-12-09T10:02:21Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hagosan-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-07-10",
    "succes": [],
    "jeux": [
@@ -470,7 +464,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 9,
     "jeu": "Petit Planet",
     "titre": "FR_VT -  J2 Petit Planet l'aventure continu",
     "depuis": "2026-12-09T13:03:44Z",
@@ -848,7 +842,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-03",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "We’re In Trouble",
+    "titre": "🎃Je vous jure, c'était un accident! Pas vu, pas pris!☃️",
+    "depuis": "2026-12-09T14:03:05Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mme_bhs-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1095,10 +1095,10 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 1,
+    "viewers": 9,
     "jeu": "The Spectrum Retreat: Redux",
     "titre": "Session tests! #thespectrumretreatredux #keymailer",
-    "depuis": "2026-12-09T13:03:43Z",
+    "depuis": "2026-12-09T13:28:39Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
    "premierStream": null,
@@ -1203,5 +1203,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T13:07:37.219Z"
+ "maj": "2026-12-09T14:07:35.561Z"
 }
