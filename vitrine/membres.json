@@ -7,7 +7,7 @@
   "membres": 49,
   "affilies": 45,
   "nouveaux30": 5,
-  "heuresLive30": 2244,
+  "heuresLive30": 2251,
   "followsGagnes30": 585,
   "periode": {
    "du": "2026-11-09",
@@ -45,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 9,
+    "viewers": 10,
     "jeu": "Disney Dreamlight Valley",
     "titre": "✨aprem chill✨",
     "depuis": "2026-12-09T14:59:44Z",
@@ -275,7 +275,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 3,
+    "viewers": 6,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)On y est ! Decouverte de Tau !",
     "depuis": "2026-12-09T16:02:45Z",
@@ -505,7 +505,7 @@
     "The Legend of Zelda: Ocarina of Time",
     "Valheim",
     "R.E.P.O.",
-    "Fire Emblem: Fortune's Weave"
+    "Petit Planet"
    ],
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/HedonisticPlacidPheasantDAESuppy-jx9QGYCDXBarEnRl",
@@ -602,7 +602,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 13,
+    "viewers": 10,
     "jeu": "Palia",
     "titre": "🌙 DROP 🌟 | De retour sur Palia ! On découvre ENFIN la nouvelle MAJ ! 🌱 | !rs !discord",
     "depuis": "2026-12-09T15:12:44Z",
@@ -612,7 +612,8 @@
    "succes": [],
    "jeux": [
     "Heart of Altai",
-    "Petit Planet"
+    "Petit Planet",
+    "Palia"
    ],
    "clip": {
     "url": "https://www.twitch.tv/lapetiteanie/clip/AmazingRichShallotFreakinStinkin-npwh7bBH8F3wJQNH",
@@ -861,7 +862,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 9,
+    "viewers": 8,
     "jeu": "Fearwoods",
     "titre": "🎃Il y a quelque chose dans les bois… Un peu de courage… mauvaise idée!☃️ @damepioupiou @pimoyah @le_mr_pit [keymailer]",
     "depuis": "2026-12-09T14:03:05Z",
@@ -872,7 +873,8 @@
    "jeux": [
     "Lego & Brickbuilding",
     "We’re In Trouble",
-    "Cosy Housing"
+    "Cosy Housing",
+    "Fearwoods"
    ],
    "clip": null
   },
@@ -983,7 +985,7 @@
     "Invokyr",
     "Art",
     "CRACK",
-    "Codenames"
+    "Scentkeeper: Tidy Up the Perfume Archive!"
    ],
    "clip": {
     "url": "https://www.twitch.tv/oko_san_/clip/LazyInexpensiveDumplingsNinjaGrumpy-QTYghMIpY8u0d6Vc",
@@ -1114,9 +1116,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 14,
-    "jeu": "The Spectrum Retreat: Redux",
-    "titre": "Session tests! #thespectrumretreatredux #keymailer",
+    "viewers": 15,
+    "jeu": "Special Events",
+    "titre": "React Day of the devs: The Game Awards digital showcase",
     "depuis": "2026-12-09T13:28:39Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1222,5 +1224,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T16:07:40.683Z"
+ "maj": "2026-12-09T16:23:41.468Z"
 }
