@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2269,
+  "heuresLive30": 2275,
   "followsGagnes30": 596,
   "periode": {
    "du": "2026-11-09",
@@ -573,7 +573,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "VALORANT",
+    "titre": "😤On retente de monter en ranked mais c'est mortt !!!!😡",
+    "depuis": "2026-12-09T20:33:37Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -823,7 +829,8 @@
    "jeux": [
     "Stardew Valley",
     "Poppy Playtime: Chapter 4 - Safe Haven",
-    "Among the Sleep"
+    "Among the Sleep",
+    "MECCHA CHAMELEON"
    ],
    "clip": {
     "url": "https://www.twitch.tv/melpastelplay/clip/CallousDifficultDragonFrankerZ-OOHj8mUWv8uwsW4k",
@@ -916,7 +923,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 10,
+    "viewers": 22,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] On accueille Lilo dans la vallée 🏝️ | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-09T17:00:21Z",
@@ -944,13 +951,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 1,
-    "jeu": "World of Warcraft",
-    "titre": "Coucou tout le monde,je teste la prêtresse bon chance a moi mdr !!!",
-    "depuis": "2026-12-09T19:10:40Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1003,7 +1004,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 8,
+    "viewers": 10,
     "jeu": "Phasmophobia",
     "titre": "PHASMOPHOBIA [FR] | On découvre ensemble la nouvelle MAJ de Noël et on chasse Krampus 👻| !discord",
     "depuis": "2026-12-09T19:40:26Z",
@@ -1019,9 +1020,9 @@
    ],
    "jeux": [
     "The Sims 4",
+    "Phasmophobia",
     "Jurassic Architect",
     "Waterpark Simulator",
-    "Phasmophobia",
     "Terrible Lizards"
    ],
    "clip": null
@@ -1120,7 +1121,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 15,
+    "viewers": 12,
     "jeu": "The Park Keeper",
     "titre": "Session test! Garde forestier d'un jour! #theparkkeeperfirstdays #keymailer",
     "depuis": "2026-12-09T13:28:39Z",
@@ -1164,9 +1165,9 @@
    "staff": false,
    "depuis": "2026-09-28",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "Cyberpunk 2077",
-    "titre": "😈 PROJECT R - Session BETA TEST Cyberpunk RP 😈 !rs !discord",
+    "titre": "😈 PROJECT R - MAELSTROM - Session BETA TEST RP 😈 !projectr !rs !discord",
     "depuis": "2026-12-09T20:04:06Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tata_gazouille-440x248.jpg"
    },
@@ -1234,5 +1235,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T20:07:38.289Z"
+ "maj": "2026-12-09T21:07:42.381Z"
 }
