@@ -8,10 +8,10 @@
   "affilies": 46,
   "nouveaux30": 6,
   "heuresLive30": 2205,
-  "followsGagnes30": 571,
+  "followsGagnes30": 578,
   "periode": {
    "du": "2026-11-10",
-   "au": "2026-12-09"
+   "au": "2026-12-10"
   }
  },
  "agenda": [],
@@ -268,7 +268,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27)On commence le farm de Tau !",
+    "depuis": "2026-12-10T07:55:42Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -280,8 +286,8 @@
    "jeux": [
     "Warframe",
     "FINAL FANTASY XIV ONLINE",
-    "Lies of P",
     "Overwatch",
+    "Lies of P",
     "ARKNIGHTS: ENDFIELD"
    ],
    "clip": null
@@ -399,8 +405,7 @@
    "succes": [],
    "jeux": [
     "World of Warcraft",
-    "Just Chatting",
-    "Dub Together"
+    "Just Chatting"
    ],
    "clip": null
   },
@@ -636,7 +641,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Overwatch",
+    "titre": "🔞[⛄Badge de noël⛄] Mission Ovw accepter on part avec la team!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-12-10T07:58:33Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1031,7 +1042,6 @@
    "premierStream": "2023-03-23",
    "succes": [],
    "jeux": [
-    "The Witcher 3: Wild Hunt Remastered",
     "World of Warcraft",
     "Split Fiction",
     "The Dark Pictures Anthology: House of Ashes"
@@ -1050,11 +1060,11 @@
    "premierStream": "2026-08-22",
    "succes": [],
    "jeux": [
-    "Anime Shop Simulator ✨",
     "Cat Chaos Tidy Up",
     "TV Archive: Tidy Up Together",
     "Dying Light",
-    "Silver Service"
+    "Silver Service",
+    "Tidy Bakery"
    ],
    "clip": null
   },
@@ -1148,7 +1158,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-07",
-   "live": null,
+   "live": {
+    "viewers": 0,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "⭐ NOUVELLE MAJ DDV (VDE et quêtes) | !discord !lurk",
+    "depuis": "2026-12-10T08:05:55Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_unoceandedouceur-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1185,5 +1201,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T02:07:53.926Z"
+ "maj": "2026-12-10T08:07:37.721Z"
 }
