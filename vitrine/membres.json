@@ -7,8 +7,8 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2239,
-  "followsGagnes30": 583,
+  "heuresLive30": 2242,
+  "followsGagnes30": 589,
   "periode": {
    "du": "2026-11-10",
    "au": "2026-12-10"
@@ -521,13 +521,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 27,
-    "jeu": "Art",
-    "titre": "✦ FOOD ART ✦ AIDEZ MOI A CRÉER LA SOUPE CAPYBARA ! 🍲 | #rushto500follows | !liens !boutique",
-    "depuis": "2026-12-10T13:58:43Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kristal_et_ses_ac-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-19",
    "succes": [],
    "jeux": [
@@ -564,7 +558,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Games + Demos",
+    "titre": "🔴Live Uncharted 👀 On finis la légende de nathan drake! 😱💎 On débute  l'aventure 😅",
+    "depuis": "2026-12-10T18:40:54Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -925,7 +925,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Euro Truck Simulator 2",
+    "titre": "Coucou tout le monde, se soir je vais livrer  sous la neige !!!",
+    "depuis": "2026-12-10T18:57:34Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -978,7 +984,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 14,
+    "viewers": 10,
     "jeu": "The Sims 4",
     "titre": "THE SIMS 4 [FR] | Episode 22 : Agathe ce marie et cette fois ci c'est le bon ! Et un petit 6ème ? 🏠| !perfectlife !agathe",
     "depuis": "2026-12-10T16:25:23Z",
@@ -1094,9 +1100,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 20,
-    "jeu": "Ayasa: Shadows of Silence",
-    "titre": "Découverte d'Ayasa: Shadow of silence! #ayasa #keymailer",
+    "viewers": 16,
+    "jeu": "Sandcastle",
+    "titre": "Découverte de démo! Sandcastle <3 #wholesomegames #sandcastle",
     "depuis": "2026-12-10T14:18:24Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1202,5 +1208,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T18:07:38.715Z"
+ "maj": "2026-12-10T19:07:37.265Z"
 }
