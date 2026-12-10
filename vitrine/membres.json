@@ -7,14 +7,43 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2255,
+  "heuresLive30": 2263,
   "followsGagnes30": 589,
   "periode": {
    "du": "2026-11-10",
    "au": "2026-12-10"
   }
  },
- "agenda": [],
+ "agenda": [
+  {
+   "id": "ev_7bd254b9",
+   "titre": "Soirée de La cabane",
+   "date": "2026-12-11",
+   "heure": "21:00",
+   "type": "Soirée jeux",
+   "description": "Coucou tout le monde !  je vous propose de lancer les parties à 21h!! Je serais en vocal dans la cabane vers les 20h40/50",
+   "lien": "",
+   "duree": 240,
+   "discord": "https://discord.com/channels/1550885636322492476/1551942576230240287/1580698388410798151",
+   "participants": [
+    {
+     "login": "aly0806",
+     "nom": "aly0806",
+     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a82dd431-b906-4991-802b-e16ded62c062-profile_image-300x300.png"
+    },
+    {
+     "login": "aulit42369",
+     "nom": "Aulit42369",
+     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f33ce494-5527-426f-bc67-7a59bbf51609-profile_image-300x300.png"
+    },
+    {
+     "login": "emmamarmotte",
+     "nom": "EmmaMarmotte",
+     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/73ce8fad-d150-4b8f-85ba-2605e9d60fb4-profile_image-300x300.png"
+    }
+   ]
+  }
+ ],
  "membres": [
   {
    "login": "alf_de_melmac",
@@ -158,7 +187,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 7,
+    "viewers": 5,
     "jeu": "VALORANT",
     "titre": "On essaie de monter de rang ou au moins de garder l'actuel",
     "depuis": "2026-12-10T19:26:41Z",
@@ -231,7 +260,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 7,
+    "viewers": 8,
     "jeu": "S.O.N.A.R.: Submarine Operators Not Actually Ready",
     "titre": "🚨 5 joueurs, aucune expérience, beaucoup trop de confiance | SONAR | OP LIGHTQUEST",
     "depuis": "2026-12-10T19:28:07Z",
@@ -312,13 +341,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 1,
-    "jeu": "The Survivalists",
-    "titre": "🏝The survivalists ~ On continue la survie ! - !réseaux",
-    "depuis": "2026-12-10T19:11:21Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -451,10 +474,10 @@
     }
    ],
    "jeux": [
+    "PEAK",
     "Writing & Reading",
     "Granny: Escape Together",
     "Tavern Talk",
-    "PEAK",
     "Just Chatting"
    ],
    "clip": {
@@ -756,7 +779,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 5,
+    "viewers": 6,
     "jeu": "Sons of the Forest",
     "titre": "La promenade de santé avec les qq ! Ft @sahaku__ !lurk !discord",
     "depuis": "2026-12-10T19:29:59Z",
@@ -1232,5 +1255,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T21:07:35.458Z"
+ "maj": "2026-12-10T21:31:30.319Z"
 }
