@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2205,
+  "heuresLive30": 2208,
   "followsGagnes30": 578,
   "periode": {
    "du": "2026-11-10",
@@ -269,7 +269,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 1,
+    "viewers": 7,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)On commence le farm de Tau !",
     "depuis": "2026-12-10T07:55:42Z",
@@ -642,7 +642,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 17,
     "jeu": "Overwatch",
     "titre": "🔞[⛄Badge de noël⛄] Mission Ovw accepter on part avec la team!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-10T07:58:33Z",
@@ -802,7 +802,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-25",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "Stardew Valley",
+    "titre": "Stardew Valley // La ferme de l'amour & la trahison!!!!!  !  !discord !regles !don",
+    "depuis": "2026-12-10T08:08:11Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melpastelplay-440x248.jpg"
+   },
    "premierStream": "2026-03-26",
    "succes": [
     {
@@ -1159,7 +1165,7 @@
    "staff": false,
    "depuis": "2026-11-07",
    "live": {
-    "viewers": 0,
+    "viewers": 4,
     "jeu": "Disney Dreamlight Valley",
     "titre": "⭐ NOUVELLE MAJ DDV (VDE et quêtes) | !discord !lurk",
     "depuis": "2026-12-10T08:05:55Z",
@@ -1201,5 +1207,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T08:07:37.721Z"
+ "maj": "2026-12-10T09:07:36.460Z"
 }
