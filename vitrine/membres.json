@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2201,
+  "heuresLive30": 2204,
   "followsGagnes30": 573,
   "periode": {
    "du": "2026-11-11",
@@ -104,7 +104,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Games + Demos",
+    "titre": "Uncharted collection/PS4",
+    "depuis": "2026-12-10T23:11:51Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -231,13 +237,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 6,
-    "jeu": "VALORANT",
-    "titre": "On essaie de monter de rang ou au moins de garder l'actuel",
-    "depuis": "2026-12-10T19:26:41Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aulit42369-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-10-09",
    "succes": [
     {
@@ -805,13 +805,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 5,
-    "jeu": "Sons of the Forest",
-    "titre": "La promenade de santé avec les qq ! Ft @sahaku__ !lurk !discord",
-    "depuis": "2026-12-10T19:29:59Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lylu_live-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-10-29",
    "succes": [],
    "jeux": [
@@ -1174,7 +1168,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 17,
+    "viewers": 10,
     "jeu": "Kitchen Tidy",
     "titre": "On range la couisine! #kitchentidy #keymailer",
     "depuis": "2026-12-10T14:18:24Z",
@@ -1196,9 +1190,9 @@
    "jeux": [
     "Special Events",
     "Grand Theft Auto VI",
-    "Loftia",
     "Art",
-    "Potions Galore"
+    "Potions Galore",
+    "Milki Delivery"
    ],
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/LuckyBreakablePanKippa-FoxaDMIftFfdH80H",
@@ -1282,5 +1276,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T23:07:42.810Z"
+ "maj": "2026-12-10T23:58:16.120Z"
 }
