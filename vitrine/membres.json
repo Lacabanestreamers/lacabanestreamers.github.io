@@ -7,10 +7,10 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2263,
-  "followsGagnes30": 589,
+  "heuresLive30": 2201,
+  "followsGagnes30": 573,
   "periode": {
-   "du": "2026-11-10",
+   "du": "2026-11-11",
    "au": "2026-12-10"
   }
  },
@@ -40,6 +40,11 @@
      "login": "emmamarmotte",
      "nom": "EmmaMarmotte",
      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/73ce8fad-d150-4b8f-85ba-2605e9d60fb4-profile_image-300x300.png"
+    },
+    {
+     "login": "rggk_obelix_14",
+     "nom": "RGGK_Obelix_14",
+     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/addaa251-ad07-4f1d-b628-8611fd8c1bce-profile_image-300x300.png"
     }
    ]
   },
@@ -58,6 +63,11 @@
      "login": "aly0806",
      "nom": "aly0806",
      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a82dd431-b906-4991-802b-e16ded62c062-profile_image-300x300.png"
+    },
+    {
+     "login": "rggk_obelix_14",
+     "nom": "RGGK_Obelix_14",
+     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/addaa251-ad07-4f1d-b628-8611fd8c1bce-profile_image-300x300.png"
     }
    ]
   },
@@ -76,6 +86,11 @@
      "login": "aly0806",
      "nom": "aly0806",
      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a82dd431-b906-4991-802b-e16ded62c062-profile_image-300x300.png"
+    },
+    {
+     "login": "rggk_obelix_14",
+     "nom": "RGGK_Obelix_14",
+     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/addaa251-ad07-4f1d-b628-8611fd8c1bce-profile_image-300x300.png"
     }
    ]
   }
@@ -289,13 +304,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 6,
-    "jeu": "S.O.N.A.R.: Submarine Operators Not Actually Ready",
-    "titre": "🚨 5 joueurs, aucune expérience, beaucoup trop de confiance | SONAR | OP LIGHTQUEST",
-    "depuis": "2026-12-10T19:28:07Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -797,7 +806,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "Sons of the Forest",
     "titre": "La promenade de santé avec les qq ! Ft @sahaku__ !lurk !discord",
     "depuis": "2026-12-10T19:29:59Z",
@@ -1165,7 +1174,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 8,
+    "viewers": 17,
     "jeu": "Kitchen Tidy",
     "titre": "On range la couisine! #kitchentidy #keymailer",
     "depuis": "2026-12-10T14:18:24Z",
@@ -1273,5 +1282,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T22:07:35.609Z"
+ "maj": "2026-12-10T23:07:42.810Z"
 }
