@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2223,
+  "heuresLive30": 2225,
   "followsGagnes30": 583,
   "periode": {
    "du": "2026-11-10",
@@ -444,13 +444,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-11",
-   "live": {
-    "viewers": 14,
-    "jeu": "Cyberpunk 2077",
-    "titre": "🔞 Je me noie sous les quêtes secondaires !! 🦾🌃  !commandes",
-    "depuis": "2026-12-10T09:50:43Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hagosan-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-07-10",
    "succes": [],
    "jeux": [
@@ -527,7 +521,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Art",
+    "titre": "✦ FOOD ART ✦ AIDEZ MOI A CRÉER LA SOUPE CAPYBARA ! 🍲 | #rushto500follows | !liens !boutique",
+    "depuis": "2026-12-10T13:58:43Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kristal_et_ses_ac-440x248.jpg"
+   },
    "premierStream": "2025-09-19",
    "succes": [],
    "jeux": [
@@ -565,7 +565,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 1,
+    "viewers": 3,
     "jeu": "Games + Demos",
     "titre": "🔴Live Uncharted 👀 Je découvre la légende de nathan drake! 😱💎 On débute  l'aventure 😅",
     "depuis": "2026-12-10T11:17:34Z",
@@ -647,7 +647,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 15,
+    "jeu": "Overwatch",
+    "titre": "🔞[⛄Badge de noël⛄] Un peu d'ovw avant l'arriver de la reine panda. Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-12-10T13:37:38Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1195,5 +1201,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T13:07:38.172Z"
+ "maj": "2026-12-10T14:07:41.253Z"
 }
