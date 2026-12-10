@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2233,
+  "heuresLive30": 2239,
   "followsGagnes30": 583,
   "periode": {
    "du": "2026-11-10",
@@ -44,13 +44,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 9,
-    "jeu": "S.O.N.A.R.: Submarine Operators Not Actually Ready",
-    "titre": "✨OP LQ ✨ Aprem chill avec la Reine des Kitsunes✨",
-    "depuis": "2026-12-10T15:26:14Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -528,7 +522,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 21,
+    "viewers": 27,
     "jeu": "Art",
     "titre": "✦ FOOD ART ✦ AIDEZ MOI A CRÉER LA SOUPE CAPYBARA ! 🍲 | #rushto500follows | !liens !boutique",
     "depuis": "2026-12-10T13:58:43Z",
@@ -570,13 +564,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 6,
-    "jeu": "Games + Demos",
-    "titre": "🔴Live Uncharted 👀 Je découvre la légende de nathan drake! 😱💎 On débute  l'aventure 😅",
-    "depuis": "2026-12-10T11:17:34Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -589,8 +577,8 @@
     "VALORANT",
     "Grand Theft Auto VI",
     "Fortnite",
-    "God of War Ragnarök",
-    "Games + Demos"
+    "Games + Demos",
+    "God of War Ragnarök"
    ],
    "clip": null
   },
@@ -602,13 +590,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": {
-    "viewers": 19,
-    "jeu": "Aniimo",
-    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
-    "depuis": "2026-12-10T14:35:22Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -660,13 +642,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 17,
-    "jeu": "S.O.N.A.R.: Submarine Operators Not Actually Ready",
-    "titre": "🔞[⛄Badge de noël⛄] Avec la Belle reine panda @aly0806 Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-10T13:37:38Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1001,7 +977,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": null,
+   "live": {
+    "viewers": 14,
+    "jeu": "The Sims 4",
+    "titre": "THE SIMS 4 [FR] | Episode 22 : Agathe ce marie et cette fois ci c'est le bon ! Et un petit 6ème ? 🏠| !perfectlife !agathe",
+    "depuis": "2026-12-10T16:25:23Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
+   },
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1112,7 +1094,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 16,
+    "viewers": 20,
     "jeu": "Ayasa: Shadows of Silence",
     "titre": "Découverte d'Ayasa: Shadow of silence! #ayasa #keymailer",
     "depuis": "2026-12-10T14:18:24Z",
@@ -1220,5 +1202,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T16:07:39.333Z"
+ "maj": "2026-12-10T18:07:38.715Z"
 }
