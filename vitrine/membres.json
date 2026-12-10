@@ -48,8 +48,8 @@
    "titre": "Aprem de La cabane",
    "date": "2026-12-12",
    "heure": "14:00",
-   "type": "Raid train",
-   "description": "Je serais dans le vocal au plus tôt vers 13h45",
+   "type": "Soirée jeux",
+   "description": "Coucou tout le monde ! je vous propose de lancer les parties à 14h!! Je serais en vocal dans la cabane au plus tôt vers 13h45",
    "lien": "",
    "duree": 240,
    "discord": "https://discord.com/channels/1550885636322492476/1551942576230240287/1580698711158300745",
@@ -815,7 +815,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "Sons of the Forest",
     "titre": "La promenade de santé avec les qq ! Ft @sahaku__ !lurk !discord",
     "depuis": "2026-12-10T19:29:59Z",
@@ -1291,5 +1291,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T21:32:48.967Z"
+ "maj": "2026-12-10T21:33:35.872Z"
 }
