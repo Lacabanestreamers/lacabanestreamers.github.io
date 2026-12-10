@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2221,
+  "heuresLive30": 2223,
   "followsGagnes30": 583,
   "periode": {
    "du": "2026-11-10",
@@ -565,7 +565,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 3,
+    "viewers": 1,
     "jeu": "Games + Demos",
     "titre": "🔴Live Uncharted 👀 Je découvre la légende de nathan drake! 😱💎 On débute  l'aventure 😅",
     "depuis": "2026-12-10T11:17:34Z",
@@ -584,7 +584,7 @@
     "Grand Theft Auto VI",
     "Fortnite",
     "God of War Ragnarök",
-    "League of Legends"
+    "Games + Demos"
    ],
    "clip": null
   },
@@ -1195,5 +1195,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T12:07:34.478Z"
+ "maj": "2026-12-10T13:07:38.172Z"
 }
