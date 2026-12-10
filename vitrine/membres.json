@@ -42,6 +42,42 @@
      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/73ce8fad-d150-4b8f-85ba-2605e9d60fb4-profile_image-300x300.png"
     }
    ]
+  },
+  {
+   "id": "ev_604dfcf2",
+   "titre": "Aprem de La cabane",
+   "date": "2026-12-12",
+   "heure": "14:00",
+   "type": "Raid train",
+   "description": "Je serais dans le vocal au plus tôt vers 13h45",
+   "lien": "",
+   "duree": 240,
+   "discord": "https://discord.com/channels/1550885636322492476/1551942576230240287/1580698711158300745",
+   "participants": [
+    {
+     "login": "aly0806",
+     "nom": "aly0806",
+     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a82dd431-b906-4991-802b-e16ded62c062-profile_image-300x300.png"
+    }
+   ]
+  },
+  {
+   "id": "ev_488a85e5",
+   "titre": "Soirée de La cabane",
+   "date": "2026-12-12",
+   "heure": "21:00",
+   "type": "Soirée jeux",
+   "description": "Coucou tout le monde ! je vous propose de lancer les parties à 21h!! Je serais en vocal dans la cabane vers les 20h40/50",
+   "lien": "",
+   "duree": 240,
+   "discord": "https://discord.com/channels/1550885636322492476/1551942576230240287/1580698715998396598",
+   "participants": [
+    {
+     "login": "aly0806",
+     "nom": "aly0806",
+     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a82dd431-b906-4991-802b-e16ded62c062-profile_image-300x300.png"
+    }
+   ]
   }
  ],
  "membres": [
@@ -459,7 +495,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 7,
     "jeu": "PEAK",
     "titre": "PEAK, quatre cerveaux, zéro coordination et beaucoup trop de confiance: L'ascension des championnes… enfin, presque. [!ttc !commandes]",
     "depuis": "2026-12-10T19:37:59Z",
@@ -779,7 +815,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 6,
+    "viewers": 5,
     "jeu": "Sons of the Forest",
     "titre": "La promenade de santé avec les qq ! Ft @sahaku__ !lurk !discord",
     "depuis": "2026-12-10T19:29:59Z",
@@ -1147,7 +1183,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 9,
+    "viewers": 8,
     "jeu": "PEAK",
     "titre": "Le PEAAAAK avec les coupaings! <3",
     "depuis": "2026-12-10T14:18:24Z",
@@ -1255,5 +1291,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T21:31:30.319Z"
+ "maj": "2026-12-10T21:32:48.967Z"
 }
