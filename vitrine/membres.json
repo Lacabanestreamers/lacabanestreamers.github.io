@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2202,
+  "heuresLive30": 2204,
   "followsGagnes30": 571,
   "periode": {
    "du": "2026-11-10",
@@ -1102,13 +1102,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 12,
-    "jeu": "Octbuster: Video Rental Store Cleanup",
-    "titre": "Je range et vous foutez le bordel! #Octbuster #keymailer",
-    "depuis": "2026-12-09T13:28:39Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1211,5 +1205,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T00:07:36.929Z"
+ "maj": "2026-12-10T01:07:38.661Z"
 }
