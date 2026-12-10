@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2199,
+  "heuresLive30": 2202,
   "followsGagnes30": 571,
   "periode": {
    "du": "2026-11-10",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 6,
+    "viewers": 5,
     "jeu": "Games + Demos",
     "titre": "Uncharted collection/PS4",
     "depuis": "2026-12-09T23:01:42Z",
@@ -36,8 +36,8 @@
    "jeux": [
     "Rocket League",
     "God of War III: Remastered",
-    "Fortnite",
     "Games + Demos",
+    "Fortnite",
     "A Plague Tale: Innocence"
    ],
    "clip": null
@@ -579,13 +579,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 3,
-    "jeu": "Grand Theft Auto VI",
-    "titre": "😤On reprend GTA  après 5 jours !!!!😡",
-    "depuis": "2026-12-09T21:59:27Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -1109,7 +1103,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 14,
+    "viewers": 12,
     "jeu": "Octbuster: Video Rental Store Cleanup",
     "titre": "Je range et vous foutez le bordel! #Octbuster #keymailer",
     "depuis": "2026-12-09T13:28:39Z",
@@ -1130,8 +1124,8 @@
    ],
    "jeux": [
     "Special Events",
-    "Loftia",
     "Grand Theft Auto VI",
+    "Loftia",
     "Art",
     "Potions Galore"
    ],
@@ -1217,5 +1211,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-09T23:07:37.221Z"
+ "maj": "2026-12-10T00:07:36.929Z"
 }
