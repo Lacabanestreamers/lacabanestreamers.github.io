@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2242,
+  "heuresLive30": 2246,
   "followsGagnes30": 589,
   "periode": {
    "du": "2026-11-10",
@@ -125,7 +125,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-22",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Cat Mail Co.",
+    "titre": "Cosy stream sur Cat Mail Co. avec les copines",
+    "depuis": "2026-12-10T19:08:01Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asalie-440x248.jpg"
+   },
    "premierStream": "2025-07-27",
    "succes": [
     {
@@ -151,7 +157,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Expand TD",
+    "titre": "On teste Un petit jeu, puis ensuite valo",
+    "depuis": "2026-12-10T19:26:41Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aulit42369-440x248.jpg"
+   },
    "premierStream": "2025-10-09",
    "succes": [
     {
@@ -218,7 +230,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "S.O.N.A.R.: Submarine Operators Not Actually Ready",
+    "titre": "🚨 5 joueurs, aucune expérience, beaucoup trop de confiance | SONAR | OP LIGHTQUEST",
+    "depuis": "2026-12-10T19:28:07Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
+   },
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -294,7 +312,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "The Survivalists",
+    "titre": "🏝The survivalists ~ On continue la survie ! - !réseaux",
+    "depuis": "2026-12-10T19:11:21Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
+   },
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -411,7 +435,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "PEAK",
+    "titre": "PEAK, quatre cerveaux, zéro coordination et beaucoup trop de confiance: L'ascension des championnes… enfin, presque. [!ttc !commandes]",
+    "depuis": "2026-12-10T19:37:59Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
+   },
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -559,7 +589,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 3,
+    "viewers": 5,
     "jeu": "Games + Demos",
     "titre": "🔴Live Uncharted 👀 On finis la légende de nathan drake! 😱💎 On débute  l'aventure 😅",
     "depuis": "2026-12-10T18:40:54Z",
@@ -576,8 +606,8 @@
    "jeux": [
     "VALORANT",
     "Grand Theft Auto VI",
-    "Fortnite",
     "Games + Demos",
+    "Fortnite",
     "God of War Ragnarök"
    ],
    "clip": null
@@ -725,7 +755,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Sons of the Forest",
+    "titre": "La promenade de santé avec les qq ! Ft @sahaku__ !lurk !discord",
+    "depuis": "2026-12-10T19:29:59Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lylu_live-440x248.jpg"
+   },
    "premierStream": "2025-10-29",
    "succes": [],
    "jeux": [
@@ -983,13 +1019,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 10,
-    "jeu": "The Sims 4",
-    "titre": "THE SIMS 4 [FR] | Episode 22 : Agathe ce marie et cette fois ci c'est le bon ! Et un petit 6ème ? 🏠| !perfectlife !agathe",
-    "depuis": "2026-12-10T16:25:23Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1100,9 +1130,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 16,
-    "jeu": "Sandcastle",
-    "titre": "Découverte de démo! Sandcastle <3 #wholesomegames #sandcastle",
+    "viewers": 10,
+    "jeu": "PEAK",
+    "titre": "Le PEAAAAK avec les coupaings! <3",
     "depuis": "2026-12-10T14:18:24Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1208,5 +1238,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T19:07:37.265Z"
+ "maj": "2026-12-10T20:07:38.221Z"
 }
