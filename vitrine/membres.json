@@ -7,8 +7,8 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2217,
-  "followsGagnes30": 578,
+  "heuresLive30": 2221,
+  "followsGagnes30": 583,
   "periode": {
    "du": "2026-11-10",
    "au": "2026-12-10"
@@ -268,13 +268,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 18,
-    "jeu": "Warframe",
-    "titre": "[Warframe](MR27)On commence le farm de Tau !",
-    "depuis": "2026-12-10T07:55:42Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -451,7 +445,7 @@
    "staff": false,
    "depuis": "2026-10-11",
    "live": {
-    "viewers": 9,
+    "viewers": 14,
     "jeu": "Cyberpunk 2077",
     "titre": "🔞 Je me noie sous les quêtes secondaires !! 🦾🌃  !commandes",
     "depuis": "2026-12-10T09:50:43Z",
@@ -570,7 +564,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Games + Demos",
+    "titre": "🔴Live Uncharted 👀 Je découvre la légende de nathan drake! 😱💎 On débute  l'aventure 😅",
+    "depuis": "2026-12-10T11:17:34Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -647,13 +647,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 19,
-    "jeu": "Overwatch",
-    "titre": "🔞[⛄Badge de noël⛄] Mission Ovw accepter on part avec la team!! Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-10T07:58:33Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1164,13 +1158,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-07",
-   "live": {
-    "viewers": 12,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "⭐ NOUVELLE MAJ DDV (VDE et quêtes) | !discord !lurk",
-    "depuis": "2026-12-10T08:05:55Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_unoceandedouceur-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1207,5 +1195,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T11:07:46.152Z"
+ "maj": "2026-12-10T12:07:34.478Z"
 }
