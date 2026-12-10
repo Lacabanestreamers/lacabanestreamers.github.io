@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2246,
+  "heuresLive30": 2255,
   "followsGagnes30": 589,
   "periode": {
    "du": "2026-11-10",
@@ -126,7 +126,7 @@
    "staff": false,
    "depuis": "2026-09-22",
    "live": {
-    "viewers": 5,
+    "viewers": 2,
     "jeu": "Cat Mail Co.",
     "titre": "Cosy stream sur Cat Mail Co. avec les copines",
     "depuis": "2026-12-10T19:08:01Z",
@@ -142,8 +142,8 @@
    ],
    "jeux": [
     "The Red Strings Club",
-    "Outbound",
     "Cat Mail Co.",
+    "Outbound",
     "Petit Planet",
     "Slay the Spire II"
    ],
@@ -158,9 +158,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
-    "jeu": "Expand TD",
-    "titre": "On teste Un petit jeu, puis ensuite valo",
+    "viewers": 7,
+    "jeu": "VALORANT",
+    "titre": "On essaie de monter de rang ou au moins de garder l'actuel",
     "depuis": "2026-12-10T19:26:41Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aulit42369-440x248.jpg"
    },
@@ -231,7 +231,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 3,
+    "viewers": 7,
     "jeu": "S.O.N.A.R.: Submarine Operators Not Actually Ready",
     "titre": "🚨 5 joueurs, aucune expérience, beaucoup trop de confiance | SONAR | OP LIGHTQUEST",
     "depuis": "2026-12-10T19:28:07Z",
@@ -436,7 +436,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 2,
+    "viewers": 6,
     "jeu": "PEAK",
     "titre": "PEAK, quatre cerveaux, zéro coordination et beaucoup trop de confiance: L'ascension des championnes… enfin, presque. [!ttc !commandes]",
     "depuis": "2026-12-10T19:37:59Z",
@@ -454,8 +454,8 @@
     "Writing & Reading",
     "Granny: Escape Together",
     "Tavern Talk",
-    "Just Chatting",
-    "PEAK"
+    "PEAK",
+    "Just Chatting"
    ],
    "clip": {
     "url": "https://www.twitch.tv/galyssiane/clip/LazyNaiveWombatBIRB-3FetxVzH0NjozMhz",
@@ -589,7 +589,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "Games + Demos",
     "titre": "🔴Live Uncharted 👀 On finis la légende de nathan drake! 😱💎 On débute  l'aventure 😅",
     "depuis": "2026-12-10T18:40:54Z",
@@ -756,7 +756,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 2,
+    "viewers": 5,
     "jeu": "Sons of the Forest",
     "titre": "La promenade de santé avec les qq ! Ft @sahaku__ !lurk !discord",
     "depuis": "2026-12-10T19:29:59Z",
@@ -766,8 +766,8 @@
    "succes": [],
    "jeux": [
     "Phasmophobia",
-    "R.E.P.O.",
     "Sons of the Forest",
+    "R.E.P.O.",
     "Toilet 8",
     "PEAK"
    ],
@@ -961,13 +961,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 1,
-    "jeu": "Euro Truck Simulator 2",
-    "titre": "Coucou tout le monde, se soir je vais livrer  sous la neige !!!",
-    "depuis": "2026-12-10T18:57:34Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1130,7 +1124,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 10,
+    "viewers": 9,
     "jeu": "PEAK",
     "titre": "Le PEAAAAK avec les coupaings! <3",
     "depuis": "2026-12-10T14:18:24Z",
@@ -1238,5 +1232,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T20:07:38.221Z"
+ "maj": "2026-12-10T21:07:35.458Z"
 }
