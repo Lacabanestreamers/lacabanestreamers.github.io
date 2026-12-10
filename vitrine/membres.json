@@ -190,13 +190,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-22",
-   "live": {
-    "viewers": 2,
-    "jeu": "Cat Mail Co.",
-    "titre": "Cosy stream sur Cat Mail Co. avec les copines",
-    "depuis": "2026-12-10T19:08:01Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asalie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-07-27",
    "succes": [
     {
@@ -223,7 +217,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
+    "viewers": 6,
     "jeu": "VALORANT",
     "titre": "On essaie de monter de rang ou au moins de garder l'actuel",
     "depuis": "2026-12-10T19:26:41Z",
@@ -296,7 +290,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 6,
     "jeu": "S.O.N.A.R.: Submarine Operators Not Actually Ready",
     "titre": "🚨 5 joueurs, aucune expérience, beaucoup trop de confiance | SONAR | OP LIGHTQUEST",
     "depuis": "2026-12-10T19:28:07Z",
@@ -494,13 +488,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 7,
-    "jeu": "PEAK",
-    "titre": "PEAK, quatre cerveaux, zéro coordination et beaucoup trop de confiance: L'ascension des championnes… enfin, presque. [!ttc !commandes]",
-    "depuis": "2026-12-10T19:37:59Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -647,13 +635,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 4,
-    "jeu": "Games + Demos",
-    "titre": "🔴Live Uncharted 👀 On finis la légende de nathan drake! 😱💎 On débute  l'aventure 😅",
-    "depuis": "2026-12-10T18:40:54Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -1184,8 +1166,8 @@
    "depuis": "2026-10-27",
    "live": {
     "viewers": 8,
-    "jeu": "PEAK",
-    "titre": "Le PEAAAAK avec les coupaings! <3",
+    "jeu": "Kitchen Tidy",
+    "titre": "On range la couisine! #kitchentidy #keymailer",
     "depuis": "2026-12-10T14:18:24Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1291,5 +1273,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T21:33:35.872Z"
+ "maj": "2026-12-10T22:07:35.609Z"
 }
