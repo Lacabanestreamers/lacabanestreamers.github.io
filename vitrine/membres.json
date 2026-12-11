@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2251,
+  "heuresLive30": 2261,
   "followsGagnes30": 586,
   "periode": {
    "du": "2026-11-11",
@@ -50,6 +50,11 @@
      "login": "lilyth_minerva",
      "nom": "Lilyth_Minerva",
      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/47802ae9-c2a9-4b93-86e6-be0dfc2fd998-profile_image-300x300.png"
+    },
+    {
+     "login": "mandouee",
+     "nom": "mandouee",
+     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/86f2d065-4d84-452a-9f35-d44985d1b378-profile_image-300x300.png"
     }
    ]
   },
@@ -78,6 +83,11 @@
      "login": "emmamarmotte",
      "nom": "EmmaMarmotte",
      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/73ce8fad-d150-4b8f-85ba-2605e9d60fb4-profile_image-300x300.png"
+    },
+    {
+     "login": "mandouee",
+     "nom": "mandouee",
+     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/86f2d065-4d84-452a-9f35-d44985d1b378-profile_image-300x300.png"
     }
    ]
   },
@@ -145,7 +155,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 9,
+    "viewers": 11,
     "jeu": "It Takes Two",
     "titre": "✨ Aprem chill avec la Reine des Kitsunes cette fois on est douer ou non?✨",
     "depuis": "2026-12-11T13:58:47Z",
@@ -183,13 +193,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": {
-    "viewers": 2,
-    "jeu": "FINAL FANTASY XIV ONLINE",
-    "titre": "FF XIV [FR] : Farm de raid pour chill et improvisation une fois fini",
-    "depuis": "2026-12-11T13:55:38Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -331,7 +335,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Pillars Party",
+    "titre": "🎉 On est 7... ça va forcément mal finir ! | Pillars Party 😂",
+    "depuis": "2026-12-11T17:26:56Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
+   },
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -492,7 +502,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 4,
+    "viewers": 8,
     "jeu": "Overwatch",
     "titre": "je decouvre le nouveau hero et les evenement de Noel, venez me rejoindre ou discutez",
     "depuis": "2026-12-11T15:31:03Z",
@@ -684,7 +694,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 4,
+    "viewers": 1,
     "jeu": "VALORANT",
     "titre": "[FR] L'ascension continue ! Objectif [Silver] avant la fin du live 📈",
     "depuis": "2026-12-11T14:39:10Z",
@@ -761,7 +771,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 9,
+    "viewers": 10,
     "jeu": "It Takes Two",
     "titre": "🔞[⛄Badge de noël⛄] On chill avec la reine panda @aly0806. Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-11T13:04:38Z",
@@ -790,7 +800,7 @@
     "FINAL FANTASY XIV ONLINE",
     "Overwatch",
     "Dead by Daylight",
-    "FINAL FANTASY XVI"
+    "It Takes Two"
    ],
    "clip": {
     "url": "https://www.twitch.tv/lilyth_minerva/clip/KnottyCovertWitchBIRB-izscW-17AIzjPh_g",
@@ -850,7 +860,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 5,
+    "viewers": 6,
     "jeu": "Minecraft",
     "titre": "Le début de l'aventuuuuure ! Ft @despe_boy22 !lurk !discord",
     "depuis": "2026-12-11T16:28:31Z",
@@ -1033,7 +1043,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Dreamsnaps & on farm 🎄🌨️ | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-11T17:00:17Z",
@@ -1224,9 +1234,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 20,
+    "viewers": 18,
     "jeu": "S.O.N.A.R.: Submarine Operators Not Actually Ready",
-    "titre": "[OPE Lightquest] S.O.N.A.R. - Submarine Operators Not Actually Ready",
+    "titre": "[OPE Lightquest] S.O.N.A.R. Ou comment survivre à ses collègues? @marrahlyaa @duucky_duucky @cannelle88 @deapforce @vituuria",
     "depuis": "2026-12-11T10:45:16Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1296,7 +1306,7 @@
    "staff": false,
    "depuis": "2026-11-07",
    "live": {
-    "viewers": 14,
+    "viewers": 11,
     "jeu": "Disney Dreamlight Valley",
     "titre": "⭐ NOUVELLE MAJ DDV #2 (VDE et quêtes) | !discord !lurk",
     "depuis": "2026-12-11T15:44:24Z",
@@ -1331,5 +1341,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-11T17:07:37.118Z"
+ "maj": "2026-12-11T18:07:41.346Z"
 }
