@@ -7,57 +7,14 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2300,
-  "followsGagnes30": 598,
+  "heuresLive30": 2240,
+  "followsGagnes30": 583,
   "periode": {
-   "du": "2026-11-11",
+   "du": "2026-11-12",
    "au": "2026-12-11"
   }
  },
  "agenda": [
-  {
-   "id": "ev_7bd254b9",
-   "titre": "Soirée de La cabane",
-   "date": "2026-12-11",
-   "heure": "21:00",
-   "type": "Soirée jeux",
-   "description": "Coucou tout le monde !  je vous propose de lancer les parties à 21h!! Je serais en vocal dans la cabane vers les 20h40/50",
-   "lien": "",
-   "duree": 240,
-   "discord": "https://discord.com/channels/1550885636322492476/1551942576230240287/1580698388410798151",
-   "participants": [
-    {
-     "login": "aly0806",
-     "nom": "aly0806",
-     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a82dd431-b906-4991-802b-e16ded62c062-profile_image-300x300.png"
-    },
-    {
-     "login": "aulit42369",
-     "nom": "Aulit42369",
-     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f33ce494-5527-426f-bc67-7a59bbf51609-profile_image-300x300.png"
-    },
-    {
-     "login": "emmamarmotte",
-     "nom": "EmmaMarmotte",
-     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/73ce8fad-d150-4b8f-85ba-2605e9d60fb4-profile_image-300x300.png"
-    },
-    {
-     "login": "rggk_obelix_14",
-     "nom": "RGGK_Obelix_14",
-     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/addaa251-ad07-4f1d-b628-8611fd8c1bce-profile_image-300x300.png"
-    },
-    {
-     "login": "lilyth_minerva",
-     "nom": "Lilyth_Minerva",
-     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/47802ae9-c2a9-4b93-86e6-be0dfc2fd998-profile_image-300x300.png"
-    },
-    {
-     "login": "mandouee",
-     "nom": "mandouee",
-     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/86f2d065-4d84-452a-9f35-d44985d1b378-profile_image-300x300.png"
-    }
-   ]
-  },
   {
    "id": "ev_604dfcf2",
    "titre": "Aprem de La cabane",
@@ -134,7 +91,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Rocket League",
+    "titre": "Rocket League/PS5",
+    "depuis": "2026-12-11T22:22:02Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -155,7 +118,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 12,
+    "viewers": 5,
     "jeu": "Among Us",
     "titre": "✨Soirée des streameur de la Cabane!!! Dans les rire et la bonhumeur✨",
     "depuis": "2026-12-11T18:18:48Z",
@@ -194,7 +157,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 2,
+    "viewers": 1,
     "jeu": "Among Us",
     "titre": "[Crew Cabane] Among us : Un bon Crewmate ou un bon assassin ? Voir l'inverse !",
     "depuis": "2026-12-11T19:52:59Z",
@@ -445,7 +408,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 2,
     "jeu": "Among Us",
     "titre": "✨C'est la soirée des streamers ! 💛 | Fun & Friends💖",
     "depuis": "2026-12-11T20:00:30Z",
@@ -463,8 +426,8 @@
     "Disney Dreamlight Valley",
     "Art",
     "Petit Planet",
-    "Silver Service",
-    "Farming"
+    "Among Us",
+    "Silver Service"
    ],
    "clip": {
     "url": "https://www.twitch.tv/emmamarmotte/clip/AlertBumblingChinchillaHeyGirl-YBRHWuJfcqdH0nXo",
@@ -773,7 +736,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 7,
     "jeu": "Among Us",
     "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-11T13:04:38Z",
@@ -1188,7 +1151,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 9,
+    "viewers": 7,
     "jeu": "Skull and Bones",
     "titre": "[PC] va t'on etre coulez aujourd'hui | EP.02|  | !serveur | !discord",
     "depuis": "2026-12-11T19:27:26Z",
@@ -1210,7 +1173,7 @@
    "staff": false,
    "depuis": "2026-10-21",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "Among Us",
     "titre": "Among Us Soirée cool avec les copains de la cabane",
     "depuis": "2026-12-11T19:56:23Z",
@@ -1235,7 +1198,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-16",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "R.E.P.O.",
+    "titre": "Formatrice Rinka apprend les rudiments du déménagement à @the_devil_mom :3",
+    "depuis": "2026-12-11T22:46:24Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinka_henbyou-440x248.jpg"
+   },
    "premierStream": "2025-06-23",
    "succes": [],
    "jeux": [
@@ -1251,13 +1220,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 20,
-    "jeu": "R.E.P.O.",
-    "titre": "R.E.P.O sans repos  @marrahlyaa @duucky_duucky",
-    "depuis": "2026-12-11T10:45:16Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1353,5 +1316,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-11T22:07:43.042Z"
+ "maj": "2026-12-11T23:07:44.939Z"
 }
