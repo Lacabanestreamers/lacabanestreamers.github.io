@@ -8,10 +8,10 @@
   "affilies": 46,
   "nouveaux30": 6,
   "heuresLive30": 2209,
-  "followsGagnes30": 573,
+  "followsGagnes30": 583,
   "periode": {
    "du": "2026-11-11",
-   "au": "2026-12-10"
+   "au": "2026-12-11"
   }
  },
  "agenda": [
@@ -140,8 +140,8 @@
    ],
    "jeux": [
     "Disney Dreamlight Valley",
-    "Just Chatting",
     "7 Days to Die",
+    "Just Chatting",
     "Crack",
     "Dressmaker (2026)"
    ],
@@ -323,8 +323,8 @@
     }
    ],
    "jeux": [
-    "Planet Zoo 2",
     "Disney Dreamlight Valley",
+    "Planet Zoo 2",
     "Invokyr",
     "The Sims 4",
     "Dispatch"
@@ -506,11 +506,11 @@
     }
    ],
    "jeux": [
-    "PEAK",
     "Writing & Reading",
     "Granny: Escape Together",
     "Tavern Talk",
-    "Just Chatting"
+    "Photomaly",
+    "PEAK"
    ],
    "clip": {
     "url": "https://www.twitch.tv/galyssiane/clip/LazyNaiveWombatBIRB-3FetxVzH0NjozMhz",
@@ -571,9 +571,9 @@
    "jeux": [
     "Moon Sweepers",
     "The Legend of Zelda: Ocarina of Time",
-    "Valheim",
     "R.E.P.O.",
-    "Petit Planet"
+    "Petit Planet",
+    "Fire Emblem: Fortune's Weave"
    ],
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/PlausibleBumblingChowderTwitchRaid-b2g5GaYBVA_BG-BQ",
@@ -714,7 +714,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "FINAL FANTASY XIV ONLINE",
+    "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-12-11T08:04:18Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1049,7 +1055,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Paralives",
+    "titre": "PARALIVES [FR] | On repart su Paralives découvrir les nouveautés | !discord",
+    "depuis": "2026-12-11T07:25:33Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
+   },
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1255,5 +1267,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-11T07:07:41.437Z"
+ "maj": "2026-12-11T08:07:39.119Z"
 }
