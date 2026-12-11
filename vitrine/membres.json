@@ -7,8 +7,8 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2261,
-  "followsGagnes30": 586,
+  "heuresLive30": 2271,
+  "followsGagnes30": 598,
   "periode": {
    "du": "2026-11-11",
    "au": "2026-12-11"
@@ -155,10 +155,10 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 10,
     "jeu": "It Takes Two",
     "titre": "✨ Aprem chill avec la Reine des Kitsunes cette fois on est douer ou non?✨",
-    "depuis": "2026-12-11T13:58:47Z",
+    "depuis": "2026-12-11T18:18:48Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
    },
    "premierStream": "2025-03-29",
@@ -391,7 +391,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Path of Exile 2",
+    "titre": "[Path of Exile 2] 1.0 in coming !!",
+    "depuis": "2026-12-11T18:56:26Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -501,15 +507,15 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": {
-    "viewers": 8,
-    "jeu": "Overwatch",
-    "titre": "je decouvre le nouveau hero et les evenement de Noel, venez me rejoindre ou discutez",
-    "depuis": "2026-12-11T15:31:03Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
-   "succes": [],
+   "succes": [
+    {
+     "type": "palier",
+     "palier": 50,
+     "date": "2026-12-11"
+    }
+   ],
    "jeux": [
     "Overwatch"
    ],
@@ -540,7 +546,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "Writing & Reading",
+    "titre": "Croc Blanc : petit moment lecture chill pour finir la semaine en douceur <3 [!ttc !commandes]",
+    "depuis": "2026-12-11T18:50:08Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
+   },
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -650,13 +662,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 17,
-    "jeu": "Art",
-    "titre": "✦ FOOD ART ✦ LA SOUPE CAPYBARA ! 🍲 | #rushto500follows | !liens !boutique",
-    "depuis": "2026-12-11T14:14:43Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kristal_et_ses_ac-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-19",
    "succes": [],
    "jeux": [
@@ -693,13 +699,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 1,
-    "jeu": "VALORANT",
-    "titre": "[FR] L'ascension continue ! Objectif [Silver] avant la fin du live 📈",
-    "depuis": "2026-12-11T14:39:10Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -771,8 +771,8 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
-    "jeu": "It Takes Two",
+    "viewers": 8,
+    "jeu": "Just Chatting",
     "titre": "🔞[⛄Badge de noël⛄] On chill avec la reine panda @aly0806. Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-11T13:04:38Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
@@ -860,7 +860,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 6,
+    "viewers": 7,
     "jeu": "Minecraft",
     "titre": "Le début de l'aventuuuuure ! Ft @despe_boy22 !lurk !discord",
     "depuis": "2026-12-11T16:28:31Z",
@@ -1043,7 +1043,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 5,
+    "viewers": 10,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Dreamsnaps & on farm 🎄🌨️ | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-11T17:00:17Z",
@@ -1234,7 +1234,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 18,
+    "viewers": 13,
     "jeu": "S.O.N.A.R.: Submarine Operators Not Actually Ready",
     "titre": "[OPE Lightquest] S.O.N.A.R. Ou comment survivre à ses collègues? @marrahlyaa @duucky_duucky @cannelle88 @deapforce @vituuria",
     "depuis": "2026-12-11T10:45:16Z",
@@ -1305,13 +1305,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-07",
-   "live": {
-    "viewers": 11,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "⭐ NOUVELLE MAJ DDV #2 (VDE et quêtes) | !discord !lurk",
-    "depuis": "2026-12-11T15:44:24Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_unoceandedouceur-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1341,5 +1335,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-11T18:07:41.346Z"
+ "maj": "2026-12-11T19:07:36.035Z"
 }
