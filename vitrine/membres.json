@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2207,
+  "heuresLive30": 2208,
   "followsGagnes30": 573,
   "periode": {
    "du": "2026-11-11",
@@ -105,7 +105,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 11,
+    "viewers": 6,
     "jeu": "Rocket League",
     "titre": "Rocket League/PS5",
     "depuis": "2026-12-11T00:27:59Z",
@@ -679,14 +679,7 @@
     "Palia",
     "Aniimo"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/lapetiteanie/clip/AmazingRichShallotFreakinStinkin-npwh7bBH8F3wJQNH",
-    "titre": "elle a fait sa blague de m***e elle est contente mdr",
-    "vues": 6,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3612e50e-9e8b-4e19-9c7f-b06b35236f58/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-03",
-    "duree": 33
-   }
+   "clip": null
   },
   {
    "login": "liiapin",
@@ -893,12 +886,12 @@
     "MECCHA CHAMELEON"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/melpastelplay/clip/BrainyGiantThymeMoreCowbell-yAfqtUFWJXeSDftN",
-    "titre": "WzBot CLIP | Stardew Valley // On va draguer tout le monde, mais c'est OK!  * On est bie (by choc_do",
-    "vues": 6,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f0494ce2-7dac-4d32-bf9e-8fc715fa141e/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-03",
-    "duree": 60
+    "url": "https://www.twitch.tv/melpastelplay/clip/SilkyCoyMetalKeepo-agt2J8Y4OxHvBo9C",
+    "titre": "travail d’equipe",
+    "vues": 4,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c881e73d-f7a7-4da4-af98-0bff0c8d6902/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-04",
+    "duree": 54
    }
   },
   {
@@ -1191,7 +1184,7 @@
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/LuckyBreakablePanKippa-FoxaDMIftFfdH80H",
     "titre": "[ANI'SOLIDAIRE J1/3] Top départ! Code Name à 21h! !asso !don",
-    "vues": 12,
+    "vues": 13,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a22dfa6e-4eed-4902-bc4f-6d874e4da4e0/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-04",
     "duree": 30
@@ -1240,14 +1233,7 @@
     "Disney Dreamlight Valley",
     "Petit Planet"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/unoceandedouceur/clip/MotionlessLaconicChoughTinyFace-6Lcu20pxBsarTs-7",
-    "titre": "le teaser !!",
-    "vues": 11,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a31d01be-9051-4551-80a8-6baf04beb1f1/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-03",
-    "duree": 31
-   }
+   "clip": null
   },
   {
    "login": "yukaho_35",
@@ -1270,5 +1256,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-11T01:07:38.306Z"
+ "maj": "2026-12-11T02:07:52.918Z"
 }
