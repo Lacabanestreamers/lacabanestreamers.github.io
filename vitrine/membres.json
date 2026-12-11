@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2215,
+  "heuresLive30": 2218,
   "followsGagnes30": 583,
   "periode": {
    "du": "2026-11-11",
@@ -73,6 +73,11 @@
      "login": "rggk_obelix_14",
      "nom": "RGGK_Obelix_14",
      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/addaa251-ad07-4f1d-b628-8611fd8c1bce-profile_image-300x300.png"
+    },
+    {
+     "login": "emmamarmotte",
+     "nom": "EmmaMarmotte",
+     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/73ce8fad-d150-4b8f-85ba-2605e9d60fb4-profile_image-300x300.png"
     }
    ]
   },
@@ -101,6 +106,11 @@
      "login": "mandouee",
      "nom": "mandouee",
      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/86f2d065-4d84-452a-9f35-d44985d1b378-profile_image-300x300.png"
+    },
+    {
+     "login": "emmamarmotte",
+     "nom": "EmmaMarmotte",
+     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/73ce8fad-d150-4b8f-85ba-2605e9d60fb4-profile_image-300x300.png"
     }
    ]
   }
@@ -309,7 +319,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 7,
     "jeu": "Petit Planet",
     "titre": "🌍 Petit Planet | On continue de faire grandir notre petit coin de paradis 💚",
     "depuis": "2026-12-11T08:42:30Z",
@@ -541,7 +551,7 @@
    "staff": false,
    "depuis": "2026-10-11",
    "live": {
-    "viewers": 4,
+    "viewers": 9,
     "jeu": "Cyberpunk 2077",
     "titre": "🔞 C'est parti pour une grosse session à Night City ! On avance enfin la quête principale ? 🦾🌃  !commandes",
     "depuis": "2026-12-11T08:57:24Z",
@@ -732,7 +742,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 17,
+    "viewers": 15,
     "jeu": "FINAL FANTASY XIV ONLINE",
     "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-11T08:04:18Z",
@@ -1182,7 +1192,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "Just Chatting",
+    "titre": "[NO SPOIL: TO/BAN] Réact aux Game Awards (en diagonale faut pas déconner)",
+    "depuis": "2026-12-11T10:45:16Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1278,5 +1294,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-11T10:07:39.628Z"
+ "maj": "2026-12-11T11:07:46.061Z"
 }
