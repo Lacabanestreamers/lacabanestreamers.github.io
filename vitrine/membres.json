@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2243,
+  "heuresLive30": 2251,
   "followsGagnes30": 586,
   "periode": {
    "du": "2026-11-11",
@@ -145,7 +145,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 9,
     "jeu": "It Takes Two",
     "titre": "✨ Aprem chill avec la Reine des Kitsunes cette fois on est douer ou non?✨",
     "depuis": "2026-12-11T13:58:47Z",
@@ -161,8 +161,8 @@
    ],
    "jeux": [
     "Disney Dreamlight Valley",
-    "7 Days to Die",
     "It Takes Two",
+    "7 Days to Die",
     "Just Chatting",
     "Crack"
    ],
@@ -684,7 +684,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "VALORANT",
     "titre": "[FR] L'ascension continue ! Objectif [Silver] avant la fin du live 📈",
     "depuis": "2026-12-11T14:39:10Z",
@@ -761,7 +761,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 9,
     "jeu": "It Takes Two",
     "titre": "🔞[⛄Badge de noël⛄] On chill avec la reine panda @aly0806. Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-11T13:04:38Z",
@@ -849,7 +849,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Minecraft",
+    "titre": "Le début de l'aventuuuuure ! Ft @despe_boy22 !lurk !discord",
+    "depuis": "2026-12-11T16:28:31Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lylu_live-440x248.jpg"
+   },
    "premierStream": "2025-10-29",
    "succes": [],
    "jeux": [
@@ -1026,7 +1032,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "[FR] Dreamsnaps & on farm 🎄🌨️ | Disney Dreamlight Valley | !discord !commandes",
+    "depuis": "2026-12-11T17:00:17Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
+   },
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1212,9 +1224,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 19,
-    "jeu": "Silk Collector: Tidy Up the Clothing Store!",
-    "titre": "On range des fringues! C'est le bordel dans le magasin!",
+    "viewers": 20,
+    "jeu": "S.O.N.A.R.: Submarine Operators Not Actually Ready",
+    "titre": "[OPE Lightquest] S.O.N.A.R. - Submarine Operators Not Actually Ready",
     "depuis": "2026-12-11T10:45:16Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1284,7 +1296,7 @@
    "staff": false,
    "depuis": "2026-11-07",
    "live": {
-    "viewers": 11,
+    "viewers": 14,
     "jeu": "Disney Dreamlight Valley",
     "titre": "⭐ NOUVELLE MAJ DDV #2 (VDE et quêtes) | !discord !lurk",
     "depuis": "2026-12-11T15:44:24Z",
@@ -1319,5 +1331,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-11T16:07:36.390Z"
+ "maj": "2026-12-11T17:07:37.118Z"
 }
