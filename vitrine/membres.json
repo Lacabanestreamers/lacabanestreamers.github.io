@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2292,
+  "heuresLive30": 2300,
   "followsGagnes30": 598,
   "periode": {
    "du": "2026-11-11",
@@ -194,7 +194,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 1,
+    "viewers": 2,
     "jeu": "Among Us",
     "titre": "[Crew Cabane] Among us : Un bon Crewmate ou un bon assassin ? Voir l'inverse !",
     "depuis": "2026-12-11T19:52:59Z",
@@ -445,7 +445,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 6,
     "jeu": "Among Us",
     "titre": "✨C'est la soirée des streamers ! 💛 | Fun & Friends💖",
     "depuis": "2026-12-11T20:00:30Z",
@@ -509,7 +509,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "Among Us",
     "titre": "soiré among us avec la Cabane.",
     "depuis": "2026-12-11T20:00:40Z",
@@ -773,7 +773,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 9,
+    "viewers": 8,
     "jeu": "Among Us",
     "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-11T13:04:38Z",
@@ -1188,7 +1188,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 8,
+    "viewers": 9,
     "jeu": "Skull and Bones",
     "titre": "[PC] va t'on etre coulez aujourd'hui | EP.02|  | !serveur | !discord",
     "depuis": "2026-12-11T19:27:26Z",
@@ -1252,7 +1252,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 15,
+    "viewers": 20,
     "jeu": "R.E.P.O.",
     "titre": "R.E.P.O sans repos  @marrahlyaa @duucky_duucky",
     "depuis": "2026-12-11T10:45:16Z",
@@ -1353,5 +1353,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-11T21:07:42.273Z"
+ "maj": "2026-12-11T22:07:43.042Z"
 }
