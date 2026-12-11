@@ -7,8 +7,8 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2218,
-  "followsGagnes30": 583,
+  "heuresLive30": 2222,
+  "followsGagnes30": 586,
   "periode": {
    "du": "2026-11-11",
    "au": "2026-12-11"
@@ -319,7 +319,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 7,
+    "viewers": 17,
     "jeu": "Petit Planet",
     "titre": "🌍 Petit Planet | On continue de faire grandir notre petit coin de paradis 💚",
     "depuis": "2026-12-11T08:42:30Z",
@@ -347,8 +347,8 @@
     "Disney Dreamlight Valley",
     "Planet Zoo 2",
     "Invokyr",
-    "The Sims 4",
-    "Petit Planet"
+    "Petit Planet",
+    "The Sims 4"
    ],
    "clip": null
   },
@@ -741,13 +741,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 15,
-    "jeu": "FINAL FANTASY XIV ONLINE",
-    "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-11T08:04:18Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1193,7 +1187,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 8,
+    "viewers": 16,
     "jeu": "Just Chatting",
     "titre": "[NO SPOIL: TO/BAN] Réact aux Game Awards (en diagonale faut pas déconner)",
     "depuis": "2026-12-11T10:45:16Z",
@@ -1294,5 +1288,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-11T11:07:46.061Z"
+ "maj": "2026-12-11T12:07:37.327Z"
 }
