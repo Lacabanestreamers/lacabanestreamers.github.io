@@ -4,9 +4,9 @@
  "texte": "Une communauté d'entraide et de motivation entre streamers. Viens découvrir nos membres et passe leur dire bonjour en live !",
  "lienDiscord": "",
  "chiffres": {
-  "membres": 50,
-  "affilies": 46,
-  "nouveaux30": 6,
+  "membres": 51,
+  "affilies": 47,
+  "nouveaux30": 7,
   "heuresLive30": 2279,
   "followsGagnes30": 598,
   "periode": {
@@ -547,7 +547,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 6,
     "jeu": "Writing & Reading",
     "titre": "Croc Blanc : petit moment lecture chill pour finir la semaine en douceur <3 [!ttc !commandes]",
     "depuis": "2026-12-11T18:50:08Z",
@@ -771,7 +771,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 7,
+    "viewers": 9,
     "jeu": "Just Chatting",
     "titre": "🔞[⛄Badge de noël⛄] On chill avec la reine panda @aly0806. Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-11T13:04:38Z",
@@ -860,7 +860,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "Minecraft",
     "titre": "Le début de l'aventuuuuure ! Ft @despe_boy22 !lurk !discord",
     "depuis": "2026-12-11T16:28:31Z",
@@ -1043,7 +1043,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 10,
+    "viewers": 11,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Dreamsnaps & on farm 🎄🌨️ | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-11T17:00:17Z",
@@ -1190,6 +1190,20 @@
    "clip": null
   },
   {
+   "login": "ravencroc",
+   "nom": "ravencroc",
+   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/56ed91e5-2c11-4ea8-889c-d9e199af2509-profile_image-300x300.png",
+   "bio": "🚒 Salut à tous ! J’ai 31 ans et je suis passionné de roleplay sur GTA 5. 🔥 Retrouvez-moi sur le serveur American Dream où j’incarne un pompier, prêt à intervenir pour sauver des vies ! 🚨 Bonne humeur, immersion et action sont au rendez-vous. Bienvenue chez moi ! 🎮",
+   "type": "affiliate",
+   "staff": false,
+   "depuis": "2026-12-11",
+   "live": null,
+   "premierStream": null,
+   "succes": [],
+   "jeux": [],
+   "clip": null
+  },
+  {
    "login": "rggk_obelix_14",
    "nom": "RGGK_Obelix_14",
    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/addaa251-ad07-4f1d-b628-8611fd8c1bce-profile_image-300x300.png",
@@ -1234,7 +1248,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 13,
+    "viewers": 14,
     "jeu": "S.O.N.A.R.: Submarine Operators Not Actually Ready",
     "titre": "[OPE Lightquest] S.O.N.A.R. Ou comment survivre à ses collègues? @marrahlyaa @duucky_duucky @cannelle88 @deapforce @vituuria",
     "depuis": "2026-12-11T10:45:16Z",
@@ -1335,5 +1349,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-11T19:16:59.896Z"
+ "maj": "2026-12-11T19:21:03.313Z"
 }
