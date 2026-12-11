@@ -45,6 +45,11 @@
      "login": "rggk_obelix_14",
      "nom": "RGGK_Obelix_14",
      "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/addaa251-ad07-4f1d-b628-8611fd8c1bce-profile_image-300x300.png"
+    },
+    {
+     "login": "lilyth_minerva",
+     "nom": "Lilyth_Minerva",
+     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/47802ae9-c2a9-4b93-86e6-be0dfc2fd998-profile_image-300x300.png"
     }
    ]
   },
@@ -1250,5 +1255,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-11T03:07:36.515Z"
+ "maj": "2026-12-11T07:07:41.437Z"
 }
