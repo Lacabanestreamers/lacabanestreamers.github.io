@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2204,
+  "heuresLive30": 2205,
   "followsGagnes30": 573,
   "periode": {
    "du": "2026-11-11",
@@ -105,7 +105,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 5,
+    "viewers": 7,
     "jeu": "Games + Demos",
     "titre": "Uncharted collection/PS4",
     "depuis": "2026-12-10T23:11:51Z",
@@ -1276,5 +1276,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-10T23:58:16.120Z"
+ "maj": "2026-12-11T00:07:36.935Z"
 }
