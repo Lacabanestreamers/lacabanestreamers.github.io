@@ -7,7 +7,7 @@
   "membres": 50,
   "affilies": 46,
   "nouveaux30": 6,
-  "heuresLive30": 2271,
+  "heuresLive30": 2279,
   "followsGagnes30": 598,
   "periode": {
    "du": "2026-11-11",
@@ -392,7 +392,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 1,
+    "viewers": 3,
     "jeu": "Path of Exile 2",
     "titre": "[Path of Exile 2] 1.0 in coming !!",
     "depuis": "2026-12-11T18:56:26Z",
@@ -771,7 +771,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 7,
     "jeu": "Just Chatting",
     "titre": "🔞[⛄Badge de noël⛄] On chill avec la reine panda @aly0806. Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-11T13:04:38Z",
@@ -860,7 +860,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 7,
+    "viewers": 5,
     "jeu": "Minecraft",
     "titre": "Le début de l'aventuuuuure ! Ft @despe_boy22 !lurk !discord",
     "depuis": "2026-12-11T16:28:31Z",
@@ -872,8 +872,8 @@
     "Phasmophobia",
     "Sons of the Forest",
     "R.E.P.O.",
-    "Toilet 8",
-    "PEAK"
+    "Minecraft",
+    "Toilet 8"
    ],
    "clip": {
     "url": "https://www.twitch.tv/lylu_live/clip/InterestingHandsomeQuailHotPokket--fJCcab-48r7tkg5",
@@ -1335,5 +1335,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-11T19:07:36.035Z"
+ "maj": "2026-12-11T19:16:59.896Z"
 }
