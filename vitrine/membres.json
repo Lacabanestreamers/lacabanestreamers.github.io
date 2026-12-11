@@ -155,9 +155,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
-    "jeu": "It Takes Two",
-    "titre": "✨ Aprem chill avec la Reine des Kitsunes cette fois on est douer ou non?✨",
+    "viewers": 14,
+    "jeu": "Among Us",
+    "titre": "✨Soirée des streameur de la Cabane!!! Dans les rire et la bonhumeur✨",
     "depuis": "2026-12-11T18:18:48Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
    },
@@ -193,7 +193,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Among Us",
+    "titre": "[Crew Cabane] Among us : Un bon Crewmate ou un bon assassin ? Voir l'inverse !",
+    "depuis": "2026-12-11T19:52:59Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -336,7 +342,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 3,
+    "viewers": 1,
     "jeu": "Pillars Party",
     "titre": "🎉 On est 7... ça va forcément mal finir ! | Pillars Party 😂",
     "depuis": "2026-12-11T17:26:56Z",
@@ -449,7 +455,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Among Us",
+    "titre": "✨C'est la soirée des streamers ! 💛 | Fun & Friends💖",
+    "depuis": "2026-12-11T20:00:30Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
+   },
    "premierStream": "2025-05-25",
    "succes": [
     {
@@ -507,7 +519,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Among Us",
+    "titre": "soiré among us avec la Cabane.",
+    "depuis": "2026-12-11T20:00:40Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -547,7 +565,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 11,
     "jeu": "The Veil Express",
     "titre": "OP Lightquest Cozy : The veil Express ! Venez vous détendre :) <3 [!ttc !commandes]",
     "depuis": "2026-12-11T18:50:08Z",
@@ -771,8 +789,8 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
-    "jeu": "Just Chatting",
+    "viewers": 9,
+    "jeu": "Among Us",
     "titre": "🔞[⛄Badge de noël⛄] On chill avec la reine panda @aly0806. Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-11T13:04:38Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
@@ -1037,7 +1055,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 10,
+    "viewers": 9,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Dreamsnaps & on farm 🎄🌨️ | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-11T17:00:17Z",
@@ -1192,7 +1210,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 4,
+    "viewers": 8,
     "jeu": "Skull and Bones",
     "titre": "[PC] va t'on etre coulez aujourd'hui | EP.02|  | !serveur | !discord",
     "depuis": "2026-12-11T19:27:26Z",
@@ -1213,7 +1231,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-21",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Among Us",
+    "titre": "Among Us Soirée cool avec les copains de la cabane",
+    "depuis": "2026-12-11T19:56:23Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rggk_obelix_14-440x248.jpg"
+   },
    "premierStream": "2026-08-22",
    "succes": [],
    "jeux": [
@@ -1250,7 +1274,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 14,
+    "viewers": 7,
     "jeu": "S.O.N.A.R.: Submarine Operators Not Actually Ready",
     "titre": "[OPE Lightquest] S.O.N.A.R. Ou comment survivre à ses collègues? @marrahlyaa @duucky_duucky @cannelle88 @deapforce @vituuria",
     "depuis": "2026-12-11T10:45:16Z",
@@ -1351,5 +1375,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-11T19:41:19.723Z"
+ "maj": "2026-12-11T20:07:44.826Z"
 }
