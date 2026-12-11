@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2280,
+  "heuresLive30": 2292,
   "followsGagnes30": 598,
   "periode": {
    "du": "2026-11-11",
@@ -155,7 +155,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 14,
+    "viewers": 12,
     "jeu": "Among Us",
     "titre": "✨Soirée des streameur de la Cabane!!! Dans les rire et la bonhumeur✨",
     "depuis": "2026-12-11T18:18:48Z",
@@ -194,7 +194,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 3,
+    "viewers": 1,
     "jeu": "Among Us",
     "titre": "[Crew Cabane] Among us : Un bon Crewmate ou un bon assassin ? Voir l'inverse !",
     "depuis": "2026-12-11T19:52:59Z",
@@ -204,7 +204,8 @@
    "succes": [],
    "jeux": [
     "R.E.P.O.",
-    "FINAL FANTASY XIV ONLINE"
+    "FINAL FANTASY XIV ONLINE",
+    "Among Us"
    ],
    "clip": null
   },
@@ -341,13 +342,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 1,
-    "jeu": "Pillars Party",
-    "titre": "🎉 On est 7... ça va forcément mal finir ! | Pillars Party 😂",
-    "depuis": "2026-12-11T17:26:56Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -397,13 +392,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 4,
-    "jeu": "Path of Exile 2",
-    "titre": "[Path of Exile 2] 1.0 in coming !!",
-    "depuis": "2026-12-11T18:56:26Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -456,7 +445,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 8,
     "jeu": "Among Us",
     "titre": "✨C'est la soirée des streamers ! 💛 | Fun & Friends💖",
     "depuis": "2026-12-11T20:00:30Z",
@@ -520,7 +509,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 1,
+    "viewers": 4,
     "jeu": "Among Us",
     "titre": "soiré among us avec la Cabane.",
     "depuis": "2026-12-11T20:00:40Z",
@@ -535,7 +524,8 @@
     }
    ],
    "jeux": [
-    "Overwatch"
+    "Overwatch",
+    "Among Us"
    ],
    "clip": null
   },
@@ -564,13 +554,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 11,
-    "jeu": "The Veil Express",
-    "titre": "OP Lightquest Cozy : The veil Express ! Venez vous détendre :) <3 [!ttc !commandes]",
-    "depuis": "2026-12-11T18:50:08Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -791,7 +775,7 @@
    "live": {
     "viewers": 9,
     "jeu": "Among Us",
-    "titre": "🔞[⛄Badge de noël⛄] On chill avec la reine panda @aly0806. Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
+    "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-11T13:04:38Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
    },
@@ -1054,13 +1038,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 9,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "[FR] Dreamsnaps & on farm 🎄🌨️ | Disney Dreamlight Valley | !discord !commandes",
-    "depuis": "2026-12-11T17:00:17Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1232,7 +1210,7 @@
    "staff": false,
    "depuis": "2026-10-21",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "Among Us",
     "titre": "Among Us Soirée cool avec les copains de la cabane",
     "depuis": "2026-12-11T19:56:23Z",
@@ -1274,9 +1252,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 7,
-    "jeu": "S.O.N.A.R.: Submarine Operators Not Actually Ready",
-    "titre": "[OPE Lightquest] S.O.N.A.R. Ou comment survivre à ses collègues? @marrahlyaa @duucky_duucky @cannelle88 @deapforce @vituuria",
+    "viewers": 15,
+    "jeu": "R.E.P.O.",
+    "titre": "R.E.P.O sans repos  @marrahlyaa @duucky_duucky",
     "depuis": "2026-12-11T10:45:16Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1375,5 +1353,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-11T20:07:44.826Z"
+ "maj": "2026-12-11T21:07:42.273Z"
 }
