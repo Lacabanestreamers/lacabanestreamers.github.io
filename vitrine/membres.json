@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2279,
+  "heuresLive30": 2290,
   "followsGagnes30": 610,
   "periode": {
    "du": "2026-11-12",
@@ -112,7 +112,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 12,
+    "viewers": 13,
     "jeu": "Just Chatting",
     "titre": "✨Aprem des streameur de la Cabane!!! Dans les rire et la bon humeur✨",
     "depuis": "2026-12-12T13:10:44Z",
@@ -351,7 +351,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 2,
+    "viewers": 9,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27) Stream special des 100 follows ! Giveaway ce soir des 100 pl !",
     "depuis": "2026-12-12T13:55:47Z",
@@ -408,7 +408,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "R.E.P.O.",
+    "titre": "✨2eme jour avec les amis streamers ! 💛 | Fun & Friends💖",
+    "depuis": "2026-12-12T14:45:40Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
+   },
    "premierStream": "2025-05-25",
    "succes": [
     {
@@ -467,7 +473,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 3,
+    "viewers": 5,
     "jeu": "R.E.P.O.",
     "titre": "je decouvre Repo avec la Cabane.",
     "depuis": "2026-12-12T13:41:50Z",
@@ -484,7 +490,8 @@
    "jeux": [
     "Overwatch",
     "Among Us",
-    "skribbl.io"
+    "skribbl.io",
+    "R.E.P.O."
    ],
    "clip": null
   },
@@ -894,7 +901,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 7,
+    "viewers": 10,
     "jeu": "Poppy Playtime",
     "titre": "Poppy Playtime //Go le chapitre 5!!!!!  !  !discord !regles !don",
     "depuis": "2026-12-12T12:24:47Z",
@@ -912,7 +919,8 @@
     "Stardew Valley",
     "Poppy Playtime: Chapter 4 - Safe Haven",
     "Among the Sleep",
-    "MECCHA CHAMELEON"
+    "MECCHA CHAMELEON",
+    "Poppy Playtime"
    ],
    "clip": null
   },
@@ -942,7 +950,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 6,
+    "viewers": 8,
     "jeu": "Cosy Housing",
     "titre": "❄️Rangement du marché de noël. 🎅 🎃 Les citrouilles enfilent leur bonnet de noël! Prends ton chocolat chaud [tidy up the christmas market]",
     "depuis": "2026-12-12T13:38:13Z",
@@ -952,9 +960,9 @@
    "succes": [],
    "jeux": [
     "Lego & Brickbuilding",
+    "Cosy Housing",
     "We’re In Trouble",
-    "Fearwoods",
-    "Cosy Housing"
+    "Fearwoods"
    ],
    "clip": null
   },
@@ -1010,7 +1018,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 8,
+    "viewers": 10,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Décorations ToonTown en mode Noël 🎄🎅🏻 | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-12T13:00:15Z",
@@ -1046,7 +1054,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 5,
+    "viewers": 3,
     "jeu": "Euro Truck Simulator 2",
     "titre": "Coucou tout le monde, je reprend la route sur haulMP!!!",
     "depuis": "2026-12-12T12:08:10Z",
@@ -1129,7 +1137,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "Disney Dreamlight Valley",
     "titre": "On avance dans la voie des étoiles ! En vocal avec @nyxenfox",
     "depuis": "2026-12-12T12:09:19Z",
@@ -1199,7 +1207,7 @@
    "staff": false,
    "depuis": "2026-10-21",
    "live": {
-    "viewers": 2,
+    "viewers": 4,
     "jeu": "R.E.P.O.",
     "titre": "REPO aprem cool avec les copains de la cabane",
     "depuis": "2026-12-12T13:41:38Z",
@@ -1242,7 +1250,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 15,
+    "viewers": 20,
     "jeu": "Petit Planet",
     "titre": "Nouveau tunnel? Petit Planet? <3",
     "depuis": "2026-12-12T12:54:07Z",
@@ -1350,5 +1358,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-12T14:07:45.099Z"
+ "maj": "2026-12-12T15:07:43.691Z"
 }
