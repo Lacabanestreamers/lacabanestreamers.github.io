@@ -7,81 +7,14 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2351,
-  "followsGagnes30": 616,
+  "heuresLive30": 2299,
+  "followsGagnes30": 617,
   "periode": {
-   "du": "2026-11-12",
+   "du": "2026-11-13",
    "au": "2026-12-12"
   }
  },
- "agenda": [
-  {
-   "id": "ev_604dfcf2",
-   "titre": "Aprem de La cabane",
-   "date": "2026-12-12",
-   "heure": "14:00",
-   "type": "Soirée jeux",
-   "description": "Coucou tout le monde ! je vous propose de lancer les parties à 14h!! Je serais en vocal dans la cabane au plus tôt vers 13h45",
-   "lien": "",
-   "duree": 240,
-   "discord": "https://discord.com/channels/1550885636322492476/1551942576230240287/1580698711158300745",
-   "participants": [
-    {
-     "login": "aly0806",
-     "nom": "aly0806",
-     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a82dd431-b906-4991-802b-e16ded62c062-profile_image-300x300.png"
-    },
-    {
-     "login": "rggk_obelix_14",
-     "nom": "RGGK_Obelix_14",
-     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/addaa251-ad07-4f1d-b628-8611fd8c1bce-profile_image-300x300.png"
-    },
-    {
-     "login": "emmamarmotte",
-     "nom": "EmmaMarmotte",
-     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/73ce8fad-d150-4b8f-85ba-2605e9d60fb4-profile_image-300x300.png"
-    },
-    {
-     "login": "mandouee",
-     "nom": "mandouee",
-     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/86f2d065-4d84-452a-9f35-d44985d1b378-profile_image-300x300.png"
-    }
-   ]
-  },
-  {
-   "id": "ev_488a85e5",
-   "titre": "Soirée de La cabane",
-   "date": "2026-12-12",
-   "heure": "21:00",
-   "type": "Soirée jeux",
-   "description": "Coucou tout le monde ! je vous propose de lancer les parties à 21h!! Je serais en vocal dans la cabane vers les 20h40/50",
-   "lien": "",
-   "duree": 240,
-   "discord": "https://discord.com/channels/1550885636322492476/1551942576230240287/1580698715998396598",
-   "participants": [
-    {
-     "login": "aly0806",
-     "nom": "aly0806",
-     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a82dd431-b906-4991-802b-e16ded62c062-profile_image-300x300.png"
-    },
-    {
-     "login": "rggk_obelix_14",
-     "nom": "RGGK_Obelix_14",
-     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/addaa251-ad07-4f1d-b628-8611fd8c1bce-profile_image-300x300.png"
-    },
-    {
-     "login": "mandouee",
-     "nom": "mandouee",
-     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/86f2d065-4d84-452a-9f35-d44985d1b378-profile_image-300x300.png"
-    },
-    {
-     "login": "emmamarmotte",
-     "nom": "EmmaMarmotte",
-     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/73ce8fad-d150-4b8f-85ba-2605e9d60fb4-profile_image-300x300.png"
-    }
-   ]
-  }
- ],
+ "agenda": [],
  "membres": [
   {
    "login": "alf_de_melmac",
@@ -112,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 10,
     "jeu": "Among Us",
     "titre": "✨Aprem des streameur de la Cabane!!! Dans les rire et la bon humeur✨",
     "depuis": "2026-12-12T13:10:44Z",
@@ -151,7 +84,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 5,
+    "viewers": 2,
     "jeu": "Among Us",
     "titre": "[Crew Cabane] Among us : Un bon Crewmate ou un bon assassin ? Voir l'inverse !",
     "depuis": "2026-12-12T19:56:47Z",
@@ -160,8 +93,8 @@
    "premierStream": null,
    "succes": [],
    "jeux": [
-    "R.E.P.O.",
     "Among Us",
+    "R.E.P.O.",
     "FINAL FANTASY XIV ONLINE"
    ],
    "clip": null
@@ -284,7 +217,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 1,
+    "viewers": 5,
     "jeu": "Among Us",
     "titre": "Live en coop Avec la Cabane",
     "depuis": "2026-12-12T19:49:40Z",
@@ -306,13 +239,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 6,
-    "jeu": "Among Us",
-    "titre": "🔪 L'imposteur est parmi nous... et c'est sûrement pas moi 😇",
-    "depuis": "2026-12-12T19:51:26Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -422,7 +349,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "Among Us",
     "titre": "✨Dernière soirée Among Us avec les copains ! 💛 | Fun & Friends💖",
     "depuis": "2026-12-12T14:45:40Z",
@@ -489,7 +416,7 @@
     "viewers": 3,
     "jeu": "Among Us",
     "titre": "soiré among us avec la Cabane.",
-    "depuis": "2026-12-12T20:17:52Z",
+    "depuis": "2026-12-12T22:58:35Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
    },
    "premierStream": null,
@@ -516,13 +443,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 5,
-    "jeu": "Hela: Of Mice & Magic",
-    "titre": "Un jeu de souris avec un rat [@scottellow] et une souris [@indi_la_souris] ! Mais quelle surprise !!!!!",
-    "depuis": "2026-12-12T19:56:24Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galaadours-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-06-06",
    "succes": [],
    "jeux": [
@@ -674,13 +595,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 12,
-    "jeu": "Just Chatting",
-    "titre": "RÉACT🍿 : Suite INCROYABLE de 90 Day Fiancé / 3 mois pour se marier ! Soyez prêt 🤯 ! | React émission TV & docus Y",
-    "depuis": "2026-12-12T20:30:52Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_laelya_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-10-10",
    "succes": [],
    "jeux": [
@@ -701,10 +616,10 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 4,
-    "jeu": "Metro 2033",
-    "titre": "🔴LIVE METRO 2033 REDUX 🚇 😱 |PREMIÈRE DÈCOUVERTE ... J'ESPÈRE SURVIVRE AUX MONSTRES !",
-    "depuis": "2026-12-12T20:27:36Z",
+    "viewers": 1,
+    "jeu": "Atlas Fallen",
+    "titre": "🔴LIVE ATLAS FALLEN GO CE DEFOULER 😱 |PREMIÈRE DÈCOUVERTE ...",
+    "depuis": "2026-12-12T23:01:44Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
    },
    "premierStream": "2027-08-31",
@@ -1062,13 +977,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 3,
-    "jeu": "Euro Truck Simulator 2",
-    "titre": "Coucou tout le monde, je reprend la route sur haulMP!!!",
-    "depuis": "2026-12-12T20:00:28Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1194,7 +1103,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 3,
+    "viewers": 2,
     "jeu": "Skull and Bones",
     "titre": "[PC] on continue l'aventure | !serveur | !discord",
     "depuis": "2026-12-12T20:11:33Z",
@@ -1367,5 +1276,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-12T22:07:45.073Z"
+ "maj": "2026-12-12T23:07:42.697Z"
 }
