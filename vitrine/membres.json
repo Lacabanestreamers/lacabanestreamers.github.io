@@ -675,7 +675,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Petit Planet",
+    "titre": "🪐 DROP ✨ | On continue notre petite aventure spatiale ! 🌱 Farm, exploration & déco de notre planète | !rs !discord",
+    "depuis": "2026-12-12T07:02:13Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1285,5 +1291,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-12T03:07:39.650Z"
+ "maj": "2026-12-12T07:07:45.116Z"
 }
