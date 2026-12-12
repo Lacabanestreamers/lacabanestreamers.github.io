@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2268,
+  "heuresLive30": 2271,
   "followsGagnes30": 609,
   "periode": {
    "du": "2026-11-12",
@@ -676,9 +676,9 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 38,
-    "jeu": "Petit Planet",
-    "titre": "🪐 DROP ✨ | On continue notre petite aventure spatiale ! 🌱 Farm, exploration & déco de notre planète | !rs !discord",
+    "viewers": 27,
+    "jeu": "Aniimo",
+    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
     "depuis": "2026-12-12T07:02:13Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
    },
@@ -906,13 +906,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": {
-    "viewers": 4,
-    "jeu": "Dead by Daylight",
-    "titre": "On commence par du chill et on fini par du dark",
-    "depuis": "2026-12-12T07:38:35Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1232,7 +1226,7 @@
    "staff": false,
    "depuis": "2026-09-28",
    "live": {
-    "viewers": 5,
+    "viewers": 13,
     "jeu": "Cyberpunk 2077",
     "titre": "🧠[EP:45] CYBERPUNK 2077 - DLC Phantom Liberty🧠 !rs !discord",
     "depuis": "2026-12-12T10:00:16Z",
@@ -1302,5 +1296,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-12T10:07:43.894Z"
+ "maj": "2026-12-12T11:07:44.569Z"
 }
