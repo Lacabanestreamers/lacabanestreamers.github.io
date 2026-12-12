@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2240,
+  "heuresLive30": 2249,
   "followsGagnes30": 583,
   "periode": {
    "du": "2026-11-12",
@@ -92,10 +92,10 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 6,
-    "jeu": "Rocket League",
-    "titre": "Rocket League/PS5",
-    "depuis": "2026-12-11T22:22:02Z",
+    "viewers": 8,
+    "jeu": "Games + Demos",
+    "titre": "Uncharted collection/PS4",
+    "depuis": "2026-12-12T00:01:27Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
    },
    "premierStream": null,
@@ -118,8 +118,8 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
-    "jeu": "Among Us",
+    "viewers": 10,
+    "jeu": "skribbl.io",
     "titre": "✨Soirée des streameur de la Cabane!!! Dans les rire et la bonhumeur✨",
     "depuis": "2026-12-11T18:18:48Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
@@ -136,8 +136,8 @@
     "Disney Dreamlight Valley",
     "It Takes Two",
     "7 Days to Die",
-    "Just Chatting",
-    "Crack"
+    "Crack",
+    "Dressmaker (2026)"
    ],
    "clip": {
     "url": "https://www.twitch.tv/aly0806/clip/SmoggyMiniatureWallabyBrainSlug-WjhwnhrcMKTXdxPG",
@@ -156,13 +156,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": {
-    "viewers": 1,
-    "jeu": "Among Us",
-    "titre": "[Crew Cabane] Among us : Un bon Crewmate ou un bon assassin ? Voir l'inverse !",
-    "depuis": "2026-12-11T19:52:59Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -409,7 +403,7 @@
    "depuis": "2026-09-20",
    "live": {
     "viewers": 2,
-    "jeu": "Among Us",
+    "jeu": "skribbl.io",
     "titre": "✨C'est la soirée des streamers ! 💛 | Fun & Friends💖",
     "depuis": "2026-12-11T20:00:30Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
@@ -425,8 +419,8 @@
    "jeux": [
     "Disney Dreamlight Valley",
     "Art",
-    "Petit Planet",
     "Among Us",
+    "Petit Planet",
     "Silver Service"
    ],
    "clip": {
@@ -472,9 +466,9 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 5,
-    "jeu": "Among Us",
-    "titre": "soiré among us avec la Cabane.",
+    "viewers": 3,
+    "jeu": "skribbl.io",
+    "titre": "skribbleio avec la Cabane.",
     "depuis": "2026-12-11T20:00:40Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
    },
@@ -735,13 +729,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 7,
-    "jeu": "Among Us",
-    "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-11T13:04:38Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1184,9 +1172,9 @@
    "jeux": [
     "Cat Chaos Tidy Up",
     "TV Archive: Tidy Up Together",
-    "Dying Light",
     "Silver Service",
-    "Tidy Bakery"
+    "Tidy Bakery",
+    "Aquatic Store Simulator"
    ],
    "clip": null
   },
@@ -1199,7 +1187,7 @@
    "staff": false,
    "depuis": "2026-10-16",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "R.E.P.O.",
     "titre": "Formatrice Rinka apprend les rudiments du déménagement à @the_devil_mom :3",
     "depuis": "2026-12-11T22:46:24Z",
@@ -1208,7 +1196,8 @@
    "premierStream": "2025-06-23",
    "succes": [],
    "jeux": [
-    "GRAIN ROT"
+    "GRAIN ROT",
+    "R.E.P.O."
    ],
    "clip": null
   },
@@ -1316,5 +1305,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-11T23:07:44.939Z"
+ "maj": "2026-12-12T00:07:44.680Z"
 }
