@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2337,
+  "heuresLive30": 2351,
   "followsGagnes30": 616,
   "periode": {
    "du": "2026-11-12",
@@ -112,7 +112,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 7,
+    "viewers": 6,
     "jeu": "Among Us",
     "titre": "✨Aprem des streameur de la Cabane!!! Dans les rire et la bon humeur✨",
     "depuis": "2026-12-12T13:10:44Z",
@@ -151,7 +151,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 2,
+    "viewers": 5,
     "jeu": "Among Us",
     "titre": "[Crew Cabane] Among us : Un bon Crewmate ou un bon assassin ? Voir l'inverse !",
     "depuis": "2026-12-12T19:56:47Z",
@@ -307,7 +307,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 7,
+    "viewers": 6,
     "jeu": "Among Us",
     "titre": "🔪 L'imposteur est parmi nous... et c'est sûrement pas moi 😇",
     "depuis": "2026-12-12T19:51:26Z",
@@ -369,13 +369,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 3,
-    "jeu": "Path of Exile 2",
-    "titre": "[Path of exile 2]On farm en chill !",
-    "depuis": "2026-12-12T19:23:01Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -428,7 +422,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "Among Us",
     "titre": "✨Dernière soirée Among Us avec les copains ! 💛 | Fun & Friends💖",
     "depuis": "2026-12-12T14:45:40Z",
@@ -492,7 +486,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "Among Us",
     "titre": "soiré among us avec la Cabane.",
     "depuis": "2026-12-12T20:17:52Z",
@@ -508,8 +502,8 @@
    ],
    "jeux": [
     "Overwatch",
-    "R.E.P.O.",
     "Among Us",
+    "R.E.P.O.",
     "skribbl.io"
    ],
    "clip": null
@@ -523,7 +517,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
+    "viewers": 5,
     "jeu": "Hela: Of Mice & Magic",
     "titre": "Un jeu de souris avec un rat [@scottellow] et une souris [@indi_la_souris] ! Mais quelle surprise !!!!!",
     "depuis": "2026-12-12T19:56:24Z",
@@ -681,7 +675,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 16,
+    "viewers": 12,
     "jeu": "Just Chatting",
     "titre": "RÉACT🍿 : Suite INCROYABLE de 90 Day Fiancé / 3 mois pour se marier ! Soyez prêt 🤯 ! | React émission TV & docus Y",
     "depuis": "2026-12-12T20:30:52Z",
@@ -707,7 +701,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 1,
+    "viewers": 4,
     "jeu": "Metro 2033",
     "titre": "🔴LIVE METRO 2033 REDUX 🚇 😱 |PREMIÈRE DÈCOUVERTE ... J'ESPÈRE SURVIVRE AUX MONSTRES !",
     "depuis": "2026-12-12T20:27:36Z",
@@ -1069,7 +1063,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "Euro Truck Simulator 2",
     "titre": "Coucou tout le monde, je reprend la route sur haulMP!!!",
     "depuis": "2026-12-12T20:00:28Z",
@@ -1200,9 +1194,9 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 6,
+    "viewers": 3,
     "jeu": "Skull and Bones",
-    "titre": "[PC] va t'on etre coulez aujourd'hui | EP.02|  | !serveur | !discord",
+    "titre": "[PC] on continue l'aventure | !serveur | !discord",
     "depuis": "2026-12-12T20:11:33Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
    },
@@ -1231,8 +1225,8 @@
    "premierStream": "2026-08-22",
    "succes": [],
    "jeux": [
-    "Cat Chaos Tidy Up",
     "Among Us",
+    "Cat Chaos Tidy Up",
     "TV Archive: Tidy Up Together",
     "R.E.P.O.",
     "Silver Service"
@@ -1265,7 +1259,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 14,
+    "viewers": 7,
     "jeu": "Redhowl",
     "titre": "Le Redhowl! <3 Ft @chouchen_ @kick4xe @Jesus_sama_",
     "depuis": "2026-12-12T12:54:07Z",
@@ -1373,5 +1367,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-12T21:07:41.807Z"
+ "maj": "2026-12-12T22:07:45.073Z"
 }
