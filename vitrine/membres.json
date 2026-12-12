@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2273,
+  "heuresLive30": 2274,
   "followsGagnes30": 610,
   "periode": {
    "du": "2026-11-12",
@@ -675,13 +675,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": {
-    "viewers": 37,
-    "jeu": "Aniimo",
-    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
-    "depuis": "2026-12-12T07:02:13Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -881,7 +875,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-25",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "Poppy Playtime: Chapter 4 - Safe Haven",
+    "titre": "Poppy Playtime // Va-t-on terminer le boss du chapitre 4???? Si oui Go le chapitre 5!!!!!  !  !discord !regles !don",
+    "depuis": "2026-12-12T12:24:47Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melpastelplay-440x248.jpg"
+   },
    "premierStream": "2026-03-26",
    "succes": [
     {
@@ -979,7 +979,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "[FR] Décorations ToonTown en mode Noël 🎄🎅🏻 | Disney Dreamlight Valley | !discord !commandes",
+    "depuis": "2026-12-12T13:00:15Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
+   },
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1009,7 +1015,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Euro Truck Simulator 2",
+    "titre": "Coucou tout le monde, je reprend la route sur haulMP!!!",
+    "depuis": "2026-12-12T12:08:10Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1086,7 +1098,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "On avance dans la voie des étoiles ! En vocal avec @nyxenfox",
+    "depuis": "2026-12-12T12:09:19Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_paygadream-440x248.jpg"
+   },
    "premierStream": "2026-05-02",
    "succes": [],
    "jeux": [
@@ -1187,7 +1205,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Petit Planet",
+    "titre": "Nouveau tunnel? Petit Planet? <3",
+    "depuis": "2026-12-12T12:54:07Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1290,5 +1314,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-12T12:07:44.104Z"
+ "maj": "2026-12-12T13:07:44.348Z"
 }
