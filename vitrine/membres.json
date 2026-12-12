@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2249,
+  "heuresLive30": 2256,
   "followsGagnes30": 583,
   "periode": {
    "du": "2026-11-12",
@@ -92,7 +92,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 8,
+    "viewers": 6,
     "jeu": "Games + Demos",
     "titre": "Uncharted collection/PS4",
     "depuis": "2026-12-12T00:01:27Z",
@@ -117,13 +117,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 10,
-    "jeu": "skribbl.io",
-    "titre": "✨Soirée des streameur de la Cabane!!! Dans les rire et la bonhumeur✨",
-    "depuis": "2026-12-11T18:18:48Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -402,9 +396,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 2,
-    "jeu": "skribbl.io",
-    "titre": "✨C'est la soirée des streamers ! 💛 | Fun & Friends💖",
+    "viewers": 8,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "✨On fini la soirée sur DDV ! 💛 | Fun & Friends💖",
     "depuis": "2026-12-11T20:00:30Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
    },
@@ -465,13 +459,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": {
-    "viewers": 3,
-    "jeu": "skribbl.io",
-    "titre": "skribbleio avec la Cabane.",
-    "depuis": "2026-12-11T20:00:40Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -482,7 +470,8 @@
    ],
    "jeux": [
     "Overwatch",
-    "Among Us"
+    "Among Us",
+    "skribbl.io"
    ],
    "clip": null
   },
@@ -658,7 +647,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Games + Demos",
+    "titre": "🔴Live Uncharted 👀 On continue la légende de nathan drake! 😱💎 On débute  l'aventure 😅",
+    "depuis": "2026-12-12T00:10:40Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -1139,7 +1134,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 7,
+    "viewers": 11,
     "jeu": "Skull and Bones",
     "titre": "[PC] va t'on etre coulez aujourd'hui | EP.02|  | !serveur | !discord",
     "depuis": "2026-12-11T19:27:26Z",
@@ -1160,21 +1155,15 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-21",
-   "live": {
-    "viewers": 3,
-    "jeu": "Among Us",
-    "titre": "Among Us Soirée cool avec les copains de la cabane",
-    "depuis": "2026-12-11T19:56:23Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rggk_obelix_14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-08-22",
    "succes": [],
    "jeux": [
     "Cat Chaos Tidy Up",
     "TV Archive: Tidy Up Together",
+    "Among Us",
     "Silver Service",
-    "Tidy Bakery",
-    "Aquatic Store Simulator"
+    "Tidy Bakery"
    ],
    "clip": null
   },
@@ -1187,7 +1176,7 @@
    "staff": false,
    "depuis": "2026-10-16",
    "live": {
-    "viewers": 5,
+    "viewers": 6,
     "jeu": "R.E.P.O.",
     "titre": "Formatrice Rinka apprend les rudiments du déménagement à @the_devil_mom :3",
     "depuis": "2026-12-11T22:46:24Z",
@@ -1305,5 +1294,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-12T00:07:44.680Z"
+ "maj": "2026-12-12T01:07:46.159Z"
 }
