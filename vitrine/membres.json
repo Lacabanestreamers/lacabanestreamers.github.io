@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2256,
+  "heuresLive30": 2261,
   "followsGagnes30": 583,
   "periode": {
    "du": "2026-11-12",
@@ -92,18 +92,18 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 6,
+    "viewers": 4,
     "jeu": "Games + Demos",
     "titre": "Uncharted collection/PS4",
-    "depuis": "2026-12-12T00:01:27Z",
+    "depuis": "2026-12-12T01:20:53Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
    },
    "premierStream": null,
    "succes": [],
    "jeux": [
     "Rocket League",
-    "God of War III: Remastered",
     "Games + Demos",
+    "God of War III: Remastered",
     "Fortnite",
     "A Plague Tale: Innocence"
    ],
@@ -319,7 +319,14 @@
     "Invokyr",
     "The Sims 4"
    ],
-   "clip": null
+   "clip": {
+    "url": "https://www.twitch.tv/chezelodie/clip/PricklyEnticingAsteriskHeyGuys-AsvswjgBVYOd1PPr",
+    "titre": "WzBot CLIP | 🌍 Petit Planet | On continue de faire grandir notre petit coin de paradi (by honinbo_)",
+    "vues": 2,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/eea7d12d-7a07-4b28-9816-5645978556e6/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-11",
+    "duree": 60
+   }
   },
   {
    "login": "cosy_loutte",
@@ -395,13 +402,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 8,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "✨On fini la soirée sur DDV ! 💛 | Fun & Friends💖",
-    "depuis": "2026-12-11T20:00:30Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-05-25",
    "succes": [
     {
@@ -543,7 +544,14 @@
     "Tailor Simulator",
     "StarRupture"
    ],
-   "clip": null
+   "clip": {
+    "url": "https://www.twitch.tv/hagosan/clip/SparklingProudGarbageSeemsGood-mPDjBOJ1u3W1Sa9x",
+    "titre": "C'est bon vu l'efficacité de l'IA on est safe (by aulit42369)",
+    "vues": 3,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/23fb858d-ca73-4bed-852b-231f0472d815/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-11",
+    "duree": 31
+   }
   },
   {
    "login": "hyroshimaeu",
@@ -580,12 +588,12 @@
     "Fire Emblem: Fortune's Weave"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/hyroshimaeu/clip/PlausibleBumblingChowderTwitchRaid-b2g5GaYBVA_BG-BQ",
-    "titre": "le sapin valheim",
-    "vues": 2,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5ee71605-6c13-4855-86cf-b74b9957e56f/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-08",
-    "duree": 31
+    "url": "https://www.twitch.tv/hyroshimaeu/clip/HedonisticPlacidPheasantDAESuppy-jx9QGYCDXBarEnRl",
+    "titre": "FR_VT -  Nouveau monde Mignon",
+    "vues": 4,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/35152f1b-8b5c-46e2-a3bf-a130b32125ad/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-06",
+    "duree": 30
    }
   },
   {
@@ -818,12 +826,12 @@
     "Toilet 8"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/lylu_live/clip/InterestingHandsomeQuailHotPokket--fJCcab-48r7tkg5",
-    "titre": "comment quoi ?",
-    "vues": 1,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5e4a56d6-61a9-4d78-bcbd-1477c44e3df7/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-09",
-    "duree": 30
+    "url": "https://www.twitch.tv/lylu_live/clip/MiniatureStupidEchidnaFloof-2SLIIzi73KOFIUMD",
+    "titre": "WzBot CLIP | La promenade de santé avec les qq ! Ft @sahaku__ !lurk !discord (by lylu_live)",
+    "vues": 3,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/68b307a8-b405-4590-912e-1c353b34b72b/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-10",
+    "duree": 60
    }
   },
   {
@@ -894,14 +902,7 @@
     "Among the Sleep",
     "MECCHA CHAMELEON"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/melpastelplay/clip/SilkyCoyMetalKeepo-agt2J8Y4OxHvBo9C",
-    "titre": "travail d’equipe",
-    "vues": 4,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c881e73d-f7a7-4da4-af98-0bff0c8d6902/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-04",
-    "duree": 54
-   }
+   "clip": null
   },
   {
    "login": "miilae",
@@ -997,7 +998,14 @@
     "Disney Dreamlight Valley",
     "Art"
    ],
-   "clip": null
+   "clip": {
+    "url": "https://www.twitch.tv/nabelle_/clip/AmusedGoodWalrusMcaT-loXIkyozVEzRlWB4",
+    "titre": "Le coin coin de Vanille !",
+    "vues": 8,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0266f8c6-aeb1-4fb5-be20-19ffc4498a29/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-11",
+    "duree": 55
+   }
   },
   {
    "login": "nyxenfox",
@@ -1133,13 +1141,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": {
-    "viewers": 11,
-    "jeu": "Skull and Bones",
-    "titre": "[PC] va t'on etre coulez aujourd'hui | EP.02|  | !serveur | !discord",
-    "depuis": "2026-12-11T19:27:26Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1175,13 +1177,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-16",
-   "live": {
-    "viewers": 6,
-    "jeu": "R.E.P.O.",
-    "titre": "Formatrice Rinka apprend les rudiments du déménagement à @the_devil_mom :3",
-    "depuis": "2026-12-11T22:46:24Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinka_henbyou-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-06-23",
    "succes": [],
    "jeux": [
@@ -1220,12 +1216,12 @@
     "Milki Delivery"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/sakkiel/clip/LuckyBreakablePanKippa-FoxaDMIftFfdH80H",
-    "titre": "[ANI'SOLIDAIRE J1/3] Top départ! Code Name à 21h! !asso !don",
-    "vues": 13,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a22dfa6e-4eed-4902-bc4f-6d874e4da4e0/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-04",
-    "duree": 30
+    "url": "https://www.twitch.tv/sakkiel/clip/IncredulousThirstyCocoaFunRun-uT5pQO2Mr50g5FGb",
+    "titre": "L'asmr sans S... oups",
+    "vues": 11,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2f7f5a9a-7ea5-4ae1-8983-04f3a6f8fa06/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-05",
+    "duree": 29
    }
   },
   {
@@ -1271,7 +1267,14 @@
     "Disney Dreamlight Valley",
     "Petit Planet"
    ],
-   "clip": null
+   "clip": {
+    "url": "https://www.twitch.tv/unoceandedouceur/clip/CreativeSweetEagleTBCheesePull--o-BNcGRxioHHaAr",
+    "titre": "Océ découvre LA fonctionnalité avec les quêtes VDE 😎",
+    "vues": 12,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/53aea4a5-805b-4028-a78b-9c7402751a96/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-11",
+    "duree": 21
+   }
   },
   {
    "login": "yukaho_35",
@@ -1294,5 +1297,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-12T01:07:46.159Z"
+ "maj": "2026-12-12T02:08:07.603Z"
 }
