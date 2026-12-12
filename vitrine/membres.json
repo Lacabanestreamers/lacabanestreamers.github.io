@@ -7,11 +7,11 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2263,
-  "followsGagnes30": 583,
+  "heuresLive30": 2264,
+  "followsGagnes30": 609,
   "periode": {
    "du": "2026-11-12",
-   "au": "2026-12-11"
+   "au": "2026-12-12"
   }
  },
  "agenda": [
@@ -575,9 +575,9 @@
     }
    ],
    "jeux": [
-    "Moon Sweepers",
     "The Legend of Zelda: Ocarina of Time",
     "R.E.P.O.",
+    "Moon Sweepers",
     "Petit Planet",
     "Fire Emblem: Fortune's Weave"
    ],
@@ -676,7 +676,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 6,
+    "viewers": 14,
     "jeu": "Petit Planet",
     "titre": "🪐 DROP ✨ | On continue notre petite aventure spatiale ! 🌱 Farm, exploration & déco de notre planète | !rs !discord",
     "depuis": "2026-12-12T07:02:13Z",
@@ -685,8 +685,8 @@
    "premierStream": null,
    "succes": [],
    "jeux": [
-    "Heart of Altai",
     "Petit Planet",
+    "Heart of Altai",
     "Palia",
     "Aniimo"
    ],
@@ -1015,8 +1015,7 @@
    "jeux": [
     "World of Warcraft",
     "Euro Truck Simulator 2",
-    "American Truck Simulator",
-    "Disney Dreamlight Valley"
+    "American Truck Simulator"
    ],
    "clip": null
   },
@@ -1291,5 +1290,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-12T07:07:45.116Z"
+ "maj": "2026-12-12T07:37:19.476Z"
 }
