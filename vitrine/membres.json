@@ -7,8 +7,8 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2318,
-  "followsGagnes30": 610,
+  "heuresLive30": 2324,
+  "followsGagnes30": 616,
   "periode": {
    "du": "2026-11-12",
    "au": "2026-12-12"
@@ -112,8 +112,8 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 12,
-    "jeu": "R.E.P.O.",
+    "viewers": 17,
+    "jeu": "Disney Dreamlight Valley",
     "titre": "✨Aprem des streameur de la Cabane!!! Dans les rire et la bon humeur✨",
     "depuis": "2026-12-12T13:10:44Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
@@ -403,9 +403,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
-    "jeu": "R.E.P.O.",
-    "titre": "✨2eme jour avec les amis streamers ! 💛 | Fun & Friends💖",
+    "viewers": 8,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "✨Pause DDV 💛 | Fun & Friends💖",
     "depuis": "2026-12-12T14:45:40Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
    },
@@ -421,8 +421,8 @@
     "Disney Dreamlight Valley",
     "Art",
     "Among Us",
-    "Petit Planet",
-    "R.E.P.O."
+    "R.E.P.O.",
+    "Petit Planet"
    ],
    "clip": {
     "url": "https://www.twitch.tv/emmamarmotte/clip/AlertBumblingChinchillaHeyGirl-YBRHWuJfcqdH0nXo",
@@ -466,13 +466,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": {
-    "viewers": 2,
-    "jeu": "R.E.P.O.",
-    "titre": "je decouvre Repo avec la Cabane.",
-    "depuis": "2026-12-12T13:41:50Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -483,8 +477,8 @@
    ],
    "jeux": [
     "Overwatch",
-    "Among Us",
     "R.E.P.O.",
+    "Among Us",
     "skribbl.io"
    ],
    "clip": null
@@ -739,13 +733,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 8,
-    "jeu": "R.E.P.O.",
-    "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!! avec les streaumeur de la cabane / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-12T16:29:45Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1171,21 +1159,15 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-21",
-   "live": {
-    "viewers": 6,
-    "jeu": "R.E.P.O.",
-    "titre": "REPO aprem cool avec les copains de la cabane",
-    "depuis": "2026-12-12T13:41:38Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rggk_obelix_14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-08-22",
    "succes": [],
    "jeux": [
     "Cat Chaos Tidy Up",
     "TV Archive: Tidy Up Together",
     "Among Us",
-    "Silver Service",
-    "Tidy Bakery"
+    "R.E.P.O.",
+    "Silver Service"
    ],
    "clip": null
   },
@@ -1215,7 +1197,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 25,
+    "viewers": 23,
     "jeu": "Petit Planet",
     "titre": "Nouveau tunnel? Petit Planet? <3",
     "depuis": "2026-12-12T12:54:07Z",
@@ -1323,5 +1305,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-12T18:07:52.484Z"
+ "maj": "2026-12-12T19:07:43.654Z"
 }
