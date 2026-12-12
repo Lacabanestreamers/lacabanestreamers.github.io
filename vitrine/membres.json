@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2302,
+  "heuresLive30": 2311,
   "followsGagnes30": 610,
   "periode": {
    "du": "2026-11-12",
@@ -112,8 +112,8 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 12,
-    "jeu": "Just Chatting",
+    "viewers": 11,
+    "jeu": "R.E.P.O.",
     "titre": "✨Aprem des streameur de la Cabane!!! Dans les rire et la bon humeur✨",
     "depuis": "2026-12-12T13:10:44Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
@@ -130,8 +130,8 @@
     "Disney Dreamlight Valley",
     "It Takes Two",
     "7 Days to Die",
-    "Crack",
-    "Just Chatting"
+    "Just Chatting",
+    "Crack"
    ],
    "clip": {
     "url": "https://www.twitch.tv/aly0806/clip/SmoggyMiniatureWallabyBrainSlug-WjhwnhrcMKTXdxPG",
@@ -467,7 +467,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 5,
+    "viewers": 2,
     "jeu": "R.E.P.O.",
     "titre": "je decouvre Repo avec la Cabane.",
     "depuis": "2026-12-12T13:41:50Z",
@@ -739,7 +739,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "R.E.P.O.",
+    "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!! avec les streaumeur de la cabane / !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-12-12T16:29:45Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -937,20 +943,15 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-03",
-   "live": {
-    "viewers": 13,
-    "jeu": "Petit Planet",
-    "titre": "🎃 Petit Planet en folie ! On récolte, arrose et rend visite aux copaings",
-    "depuis": "2026-12-12T13:38:13Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mme_bhs-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
     "Cosy Housing",
     "Lego & Brickbuilding",
     "We’re In Trouble",
-    "Fearwoods"
+    "Fearwoods",
+    "Petit Planet"
    ],
    "clip": null
   },
@@ -962,7 +963,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Just Chatting",
+    "titre": "On fait des trucs cool !",
+    "depuis": "2026-12-12T16:31:11Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_morganokonrin-440x248.jpg"
+   },
    "premierStream": "2024-12-03",
    "succes": [],
    "jeux": [
@@ -979,13 +986,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 2,
-    "jeu": "The Sims 4",
-    "titre": "[FR] ~ Sims 4 - Rénovation des Mondes - Sulani #19 ~",
-    "depuis": "2026-12-12T13:23:47Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mysti94-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-11",
    "succes": [],
    "jeux": [
@@ -1035,13 +1036,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 4,
-    "jeu": "Euro Truck Simulator 2",
-    "titre": "Coucou tout le monde, je reprend la route sur haulMP!!!",
-    "depuis": "2026-12-12T12:08:10Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1118,13 +1113,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 9,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "On avance dans la voie des étoiles ! En vocal avec @nyxenfox",
-    "depuis": "2026-12-12T12:09:19Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_paygadream-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-05-02",
    "succes": [],
    "jeux": [
@@ -1189,7 +1178,7 @@
    "staff": false,
    "depuis": "2026-10-21",
    "live": {
-    "viewers": 6,
+    "viewers": 3,
     "jeu": "R.E.P.O.",
     "titre": "REPO aprem cool avec les copains de la cabane",
     "depuis": "2026-12-12T13:41:38Z",
@@ -1232,7 +1221,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 16,
+    "viewers": 18,
     "jeu": "Petit Planet",
     "titre": "Nouveau tunnel? Petit Planet? <3",
     "depuis": "2026-12-12T12:54:07Z",
@@ -1340,5 +1329,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-12T16:07:44.642Z"
+ "maj": "2026-12-12T17:07:40.955Z"
 }
