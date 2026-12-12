@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2324,
+  "heuresLive30": 2327,
   "followsGagnes30": 616,
   "periode": {
    "du": "2026-11-12",
@@ -112,7 +112,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 17,
+    "viewers": 13,
     "jeu": "Disney Dreamlight Valley",
     "titre": "✨Aprem des streameur de la Cabane!!! Dans les rire et la bon humeur✨",
     "depuis": "2026-12-12T13:10:44Z",
@@ -150,7 +150,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Among Us",
+    "titre": "[Crew Cabane] Among us : Un bon Crewmate ou un bon assassin ? Voir l'inverse !",
+    "depuis": "2026-12-12T19:56:47Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -277,7 +283,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Among Us",
+    "titre": "Live en coop Avec la Cabane",
+    "depuis": "2026-12-12T19:49:40Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_brastentv-440x248.jpg"
+   },
    "premierStream": "2026-06-05",
    "succes": [],
    "jeux": [
@@ -293,7 +305,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 11,
+    "jeu": "Among Us",
+    "titre": "🔪 L'imposteur est parmi nous... et c'est sûrement pas moi 😇",
+    "depuis": "2026-12-12T19:51:26Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
+   },
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -350,7 +368,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27) Stream special des 100 follows ! Giveaway ce soir des 100 pl !",
+    "depuis": "2026-12-12T19:23:01Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -403,9 +427,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "✨Pause DDV 💛 | Fun & Friends💖",
+    "viewers": 7,
+    "jeu": "Among Us",
+    "titre": "✨Dernière soirée Among Us avec les copains ! 💛 | Fun & Friends💖",
     "depuis": "2026-12-12T14:45:40Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
    },
@@ -491,7 +515,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Hela: Of Mice & Magic",
+    "titre": "Un jeu de souris avec un rat [@scottellow] et une souris [@indi_la_souris] ! Mais quelle surprise !!!!!",
+    "depuis": "2026-12-12T19:56:24Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galaadours-440x248.jpg"
+   },
    "premierStream": "2023-06-06",
    "succes": [],
    "jeux": [
@@ -1018,7 +1048,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 0,
+    "jeu": "Euro Truck Simulator 2",
+    "titre": "Coucou tout le monde, je reprend la route sur haulMP!!!",
+    "depuis": "2026-12-12T20:00:28Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1159,7 +1195,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-21",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Among Us",
+    "titre": "Among Us soirée cool avec les copains de la cabane",
+    "depuis": "2026-12-12T19:53:40Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rggk_obelix_14-440x248.jpg"
+   },
    "premierStream": "2026-08-22",
    "succes": [],
    "jeux": [
@@ -1197,9 +1239,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 23,
-    "jeu": "Petit Planet",
-    "titre": "Nouveau tunnel? Petit Planet? <3",
+    "viewers": 14,
+    "jeu": "Redhowl",
+    "titre": "Le Redhowl! <3",
     "depuis": "2026-12-12T12:54:07Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1305,5 +1347,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-12T19:07:43.654Z"
+ "maj": "2026-12-12T20:07:48.395Z"
 }
