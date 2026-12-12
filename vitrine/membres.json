@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2299,
+  "heuresLive30": 2308,
   "followsGagnes30": 617,
   "periode": {
    "du": "2026-11-13",
@@ -45,9 +45,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
-    "jeu": "Among Us",
-    "titre": "✨Aprem des streameur de la Cabane!!! Dans les rire et la bon humeur✨",
+    "viewers": 12,
+    "jeu": "Overwatch",
+    "titre": "✨On fini la soirée sur OW!!! Dans les rire et la bon humeur✨",
     "depuis": "2026-12-12T13:10:44Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
    },
@@ -83,13 +83,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": {
-    "viewers": 2,
-    "jeu": "Among Us",
-    "titre": "[Crew Cabane] Among us : Un bon Crewmate ou un bon assassin ? Voir l'inverse !",
-    "depuis": "2026-12-12T19:56:47Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -216,18 +210,12 @@
    "type": "",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 5,
-    "jeu": "Among Us",
-    "titre": "Live en coop Avec la Cabane",
-    "depuis": "2026-12-12T19:49:40Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_brastentv-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-06-05",
    "succes": [],
    "jeux": [
-    "Disney Dreamlight Valley",
-    "Among Us"
+    "Among Us",
+    "Disney Dreamlight Valley"
    ],
    "clip": null
   },
@@ -350,8 +338,8 @@
    "depuis": "2026-09-20",
    "live": {
     "viewers": 4,
-    "jeu": "Among Us",
-    "titre": "✨Dernière soirée Among Us avec les copains ! 💛 | Fun & Friends💖",
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "✨DDV pour finir 💛 | Fun & Friends💖",
     "depuis": "2026-12-12T14:45:40Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
    },
@@ -413,9 +401,9 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 3,
-    "jeu": "Among Us",
-    "titre": "soiré among us avec la Cabane.",
+    "viewers": 4,
+    "jeu": "Overwatch",
+    "titre": "overwatch avec des de la cabane",
     "depuis": "2026-12-12T22:58:35Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
    },
@@ -615,13 +603,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 1,
-    "jeu": "Atlas Fallen",
-    "titre": "🔴LIVE ATLAS FALLEN GO CE DEFOULER 😱 |PREMIÈRE DÈCOUVERTE ...",
-    "depuis": "2026-12-12T23:01:44Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -1102,13 +1084,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": {
-    "viewers": 2,
-    "jeu": "Skull and Bones",
-    "titre": "[PC] on continue l'aventure | !serveur | !discord",
-    "depuis": "2026-12-12T20:11:33Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1124,13 +1100,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-21",
-   "live": {
-    "viewers": 1,
-    "jeu": "Among Us",
-    "titre": "Among Us soirée cool avec les copains de la cabane",
-    "depuis": "2026-12-12T19:53:40Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rggk_obelix_14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-08-22",
    "succes": [],
    "jeux": [
@@ -1168,7 +1138,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 7,
+    "viewers": 8,
     "jeu": "Redhowl",
     "titre": "Le Redhowl! <3 Ft @chouchen_ @kick4xe @Jesus_sama_",
     "depuis": "2026-12-12T12:54:07Z",
@@ -1192,7 +1162,7 @@
     "Grand Theft Auto VI",
     "Art",
     "Potions Galore",
-    "Milki Delivery"
+    "Redhowl"
    ],
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/IncredulousThirstyCocoaFunRun-uT5pQO2Mr50g5FGb",
@@ -1276,5 +1246,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-12T23:07:42.697Z"
+ "maj": "2026-12-12T23:58:22.640Z"
 }
