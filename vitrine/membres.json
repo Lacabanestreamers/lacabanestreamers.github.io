@@ -676,7 +676,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 14,
+    "viewers": 23,
     "jeu": "Petit Planet",
     "titre": "🪐 DROP ✨ | On continue notre petite aventure spatiale ! 🌱 Farm, exploration & déco de notre planète | !rs !discord",
     "depuis": "2026-12-12T07:02:13Z",
@@ -906,7 +906,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Better Mart Simulator",
+    "titre": "On commence par du chill et on fini par du dark",
+    "depuis": "2026-12-12T07:38:35Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1290,5 +1296,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-12T07:37:19.476Z"
+ "maj": "2026-12-12T08:07:44.569Z"
 }
