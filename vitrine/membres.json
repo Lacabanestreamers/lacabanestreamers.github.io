@@ -7,8 +7,8 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2271,
-  "followsGagnes30": 609,
+  "heuresLive30": 2273,
+  "followsGagnes30": 610,
   "periode": {
    "du": "2026-11-12",
    "au": "2026-12-12"
@@ -676,7 +676,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 27,
+    "viewers": 37,
     "jeu": "Aniimo",
     "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
     "depuis": "2026-12-12T07:02:13Z",
@@ -686,9 +686,9 @@
    "succes": [],
    "jeux": [
     "Petit Planet",
+    "Aniimo",
     "Heart of Altai",
-    "Palia",
-    "Aniimo"
+    "Palia"
    ],
    "clip": null
   },
@@ -1225,13 +1225,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-28",
-   "live": {
-    "viewers": 13,
-    "jeu": "Cyberpunk 2077",
-    "titre": "🧠[EP:45] CYBERPUNK 2077 - DLC Phantom Liberty🧠 !rs !discord",
-    "depuis": "2026-12-12T10:00:16Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tata_gazouille-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-19",
    "succes": [
     {
@@ -1296,5 +1290,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-12T11:07:44.569Z"
+ "maj": "2026-12-12T12:07:44.104Z"
 }
