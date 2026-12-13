@@ -7,10 +7,10 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2372,
-  "followsGagnes30": 632,
+  "heuresLive30": 2305,
+  "followsGagnes30": 613,
   "periode": {
-   "du": "2026-11-13",
+   "du": "2026-11-14",
    "au": "2026-12-13"
   }
  },
@@ -387,13 +387,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": {
-    "viewers": 4,
-    "jeu": "R.E.P.O.",
-    "titre": "REPO solo, decouverte",
-    "depuis": "2026-12-13T18:18:48Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -953,13 +947,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 2,
-    "jeu": "Euro Truck Simulator 2",
-    "titre": "Coucou tout le monde, je reprend la route sur haulMP!!!",
-    "depuis": "2026-12-13T18:51:37Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1084,7 +1072,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 8,
+    "viewers": 6,
     "jeu": "Grand Theft Auto V",
     "titre": "[PC] Sherrif Croc en service | ep.99 | !serveur | !discord",
     "depuis": "2026-12-13T20:29:23Z",
@@ -1144,7 +1132,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 18,
+    "viewers": 15,
     "jeu": "Just Chatting",
     "titre": "Blind test! La pôtite soirée d'anniversaire <3",
     "depuis": "2026-12-13T17:49:14Z",
@@ -1252,5 +1240,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T22:07:41.512Z"
+ "maj": "2026-12-13T23:07:42.286Z"
 }
