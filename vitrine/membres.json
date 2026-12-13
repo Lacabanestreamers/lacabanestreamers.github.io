@@ -585,7 +585,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Atlas Fallen",
+    "titre": "🔴LIVE ATLAS FALLEN 🏜️ DES MONSTRES, DES COMBAT ET UNE  AVENTURE  DE FOU😱🔥",
+    "depuis": "2026-12-13T01:05:41Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -1222,5 +1228,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T01:06:23.425Z"
+ "maj": "2026-12-13T01:07:42.913Z"
 }
