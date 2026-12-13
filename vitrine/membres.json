@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2319,
+  "heuresLive30": 2322,
   "followsGagnes30": 626,
   "periode": {
    "du": "2026-11-13",
@@ -611,7 +611,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 26,
+    "viewers": 22,
     "jeu": "Petit Planet",
     "titre": "🌙 DROP 🌟 | On continue notre aventure sur Petit Planet ! 🪐 | Farm, déco & exploration ✨ | !rs !discord",
     "depuis": "2026-12-13T07:10:07Z",
@@ -849,8 +849,8 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 2,
-    "jeu": "Better Mart Simulator",
+    "viewers": 4,
+    "jeu": "Dead by Daylight",
     "titre": "On commence patronne et on fini survivante !!",
     "depuis": "2026-12-13T07:41:13Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
@@ -929,7 +929,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 8,
+    "viewers": 7,
     "jeu": "Art",
     "titre": "[FR] On termine le colo de l'Hiver ? ❄️✨ | Coloriage Mystère | !discord !commandes",
     "depuis": "2026-12-13T08:01:01Z",
@@ -1244,5 +1244,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T09:07:43.811Z"
+ "maj": "2026-12-13T10:07:42.836Z"
 }
