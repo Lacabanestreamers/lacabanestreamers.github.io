@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2331,
+  "heuresLive30": 2336,
   "followsGagnes30": 627,
   "periode": {
    "du": "2026-11-13",
@@ -128,7 +128,7 @@
    "staff": false,
    "depuis": "2026-09-22",
    "live": {
-    "viewers": 5,
+    "viewers": 6,
     "jeu": "Just Chatting",
     "titre": "Après-midi avec Hanao et Rayth",
     "depuis": "2026-12-13T13:01:13Z",
@@ -879,7 +879,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 9,
+    "viewers": 7,
     "jeu": "Fortnite",
     "titre": "🎃 attention joueuse dangereuse (pour son équipe). 0 skill mais beaucoup d'ambition  [c'est bientôt noël]",
     "depuis": "2026-12-13T12:53:11Z",
@@ -1257,5 +1257,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T13:07:42.308Z"
+ "maj": "2026-12-13T13:11:05.653Z"
 }
