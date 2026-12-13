@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2341,
+  "heuresLive30": 2346,
   "followsGagnes30": 627,
   "periode": {
    "du": "2026-11-13",
@@ -128,7 +128,7 @@
    "staff": false,
    "depuis": "2026-09-22",
    "live": {
-    "viewers": 12,
+    "viewers": 9,
     "jeu": "Slay the Spire II",
     "titre": "Après-midi Slay multi avec Hanao et Rayth",
     "depuis": "2026-12-13T13:01:13Z",
@@ -145,8 +145,8 @@
    "jeux": [
     "The Red Strings Club",
     "Cat Mail Co.",
-    "Outbound",
     "Slay the Spire II",
+    "Outbound",
     "Petit Planet"
    ],
    "clip": null
@@ -437,7 +437,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 9,
+    "viewers": 17,
     "jeu": "The Veil Express",
     "titre": "OP Lightquest Cozy : The veil Express ! Venez vous détendre :) <3 [!ttc !commandes]",
     "depuis": "2026-12-13T13:50:38Z",
@@ -596,7 +596,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Atlas Fallen",
+    "titre": "🔴LIVE ATLAS FALLEN 🏜️ DES MONSTRES, DES COMBAT 😱🔥",
+    "depuis": "2026-12-13T15:31:26Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -796,13 +802,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 5,
-    "jeu": "Dungeon of the Endless",
-    "titre": "on va bien finir par y arriver",
-    "depuis": "2026-12-13T10:32:49Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-08",
    "succes": [
     {
@@ -813,8 +813,8 @@
    ],
    "jeux": [
     "Slime Rancher 2",
-    "Slime Rancher",
     "Dungeon of the Endless",
+    "Slime Rancher",
     "Planet Crafter",
     "Besiege"
    ],
@@ -879,7 +879,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 18,
+    "viewers": 20,
     "jeu": "Fortnite",
     "titre": "🎃 attention joueuse dangereuse (pour son équipe). 0 skill mais beaucoup d'ambition  [c'est bientôt noël]",
     "depuis": "2026-12-13T12:53:11Z",
@@ -889,10 +889,10 @@
    "succes": [],
    "jeux": [
     "Cosy Housing",
+    "Fortnite",
     "Lego & Brickbuilding",
     "We’re In Trouble",
-    "Fearwoods",
-    "Fortnite"
+    "Fearwoods"
    ],
    "clip": null
   },
@@ -971,13 +971,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 3,
-    "jeu": "Euro Truck Simulator 2",
-    "titre": "Coucou tout le monde, je reprend la route sur haulMP!!!",
-    "depuis": "2026-12-13T12:30:41Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1257,5 +1251,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T15:07:41.341Z"
+ "maj": "2026-12-13T16:07:39.799Z"
 }
