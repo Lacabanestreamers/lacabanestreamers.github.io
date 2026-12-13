@@ -7,8 +7,8 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2353,
-  "followsGagnes30": 627,
+  "heuresLive30": 2357,
+  "followsGagnes30": 632,
   "periode": {
    "du": "2026-11-13",
    "au": "2026-12-13"
@@ -127,13 +127,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-22",
-   "live": {
-    "viewers": 10,
-    "jeu": "Slay the Spire II",
-    "titre": "Après-midi Slay multi avec Hanao et Rayth",
-    "depuis": "2026-12-13T13:01:13Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asalie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-07-27",
    "succes": [
     {
@@ -393,7 +387,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "R.E.P.O.",
+    "titre": "REPO solo, decouverte",
+    "depuis": "2026-12-13T18:18:48Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -497,7 +497,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 15,
+    "viewers": 9,
     "jeu": "Fortnite",
     "titre": "FR_VT -  Je joue mal !! mais c'est drôle",
     "depuis": "2026-12-13T16:09:16Z",
@@ -597,7 +597,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 3,
+    "viewers": 8,
     "jeu": "Atlas Fallen",
     "titre": "🔴LIVE ATLAS FALLEN 🏜️ DES MONSTRES, DES COMBAT 😱🔥",
     "depuis": "2026-12-13T15:31:26Z",
@@ -628,7 +628,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": null,
+   "live": {
+    "viewers": 14,
+    "jeu": "Aniimo",
+    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
+    "depuis": "2026-12-13T18:49:44Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -965,7 +971,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Euro Truck Simulator 2",
+    "titre": "Coucou tout le monde, je reprend la route sur haulMP!!!",
+    "depuis": "2026-12-13T18:51:37Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1143,8 +1155,8 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 9,
-    "jeu": "Just Chatting",
+    "viewers": 23,
+    "jeu": "Petit Planet",
     "titre": "La pôtite soirée d'anniversaire <3",
     "depuis": "2026-12-13T17:49:14Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
@@ -1251,5 +1263,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T18:07:44.133Z"
+ "maj": "2026-12-13T19:07:45.118Z"
 }
