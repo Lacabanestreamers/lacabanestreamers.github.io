@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2329,
+  "heuresLive30": 2331,
   "followsGagnes30": 627,
   "periode": {
    "du": "2026-11-13",
@@ -127,7 +127,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-22",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Just Chatting",
+    "titre": "Après-midi avec Hanao et Rayth",
+    "depuis": "2026-12-13T13:01:13Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asalie-440x248.jpg"
+   },
    "premierStream": "2025-07-27",
    "succes": [
     {
@@ -872,7 +878,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-03",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "Fortnite",
+    "titre": "🎃 attention joueuse dangereuse (pour son équipe). 0 skill mais beaucoup d'ambition  [c'est bientôt noël]",
+    "depuis": "2026-12-13T12:53:11Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mme_bhs-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -959,7 +971,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Euro Truck Simulator 2",
+    "titre": "Coucou tout le monde, je reprend la route sur haulMP!!!",
+    "depuis": "2026-12-13T12:30:41Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1239,5 +1257,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T12:07:42.476Z"
+ "maj": "2026-12-13T13:07:42.308Z"
 }
