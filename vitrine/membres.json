@@ -7,8 +7,8 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2325,
-  "followsGagnes30": 626,
+  "heuresLive30": 2329,
+  "followsGagnes30": 627,
   "periode": {
    "du": "2026-11-13",
    "au": "2026-12-13"
@@ -611,7 +611,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 20,
+    "viewers": 35,
     "jeu": "Aniimo",
     "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
     "depuis": "2026-12-13T07:10:07Z",
@@ -791,9 +791,9 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
-    "jeu": "Besiege",
-    "titre": "découverte besiege toalone",
+    "viewers": 3,
+    "jeu": "Dungeon of the Endless",
+    "titre": "on va bien finir par y arriver",
     "depuis": "2026-12-13T10:32:49Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
    },
@@ -809,7 +809,8 @@
     "Slime Rancher 2",
     "Slime Rancher",
     "Dungeon of the Endless",
-    "Planet Crafter"
+    "Planet Crafter",
+    "Besiege"
    ],
    "clip": null
   },
@@ -854,13 +855,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": {
-    "viewers": 3,
-    "jeu": "Dead by Daylight",
-    "titre": "On commence patronne et on fini survivante !!",
-    "depuis": "2026-12-13T07:41:13Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -934,13 +929,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 8,
-    "jeu": "Art",
-    "titre": "[FR] On termine le colo de l'Hiver ? ❄️✨ | Coloriage Mystère | !discord !commandes",
-    "depuis": "2026-12-13T08:01:01Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1250,5 +1239,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T11:07:43.665Z"
+ "maj": "2026-12-13T12:07:42.476Z"
 }
