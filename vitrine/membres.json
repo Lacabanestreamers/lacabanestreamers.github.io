@@ -128,9 +128,9 @@
    "staff": false,
    "depuis": "2026-09-22",
    "live": {
-    "viewers": 6,
-    "jeu": "Just Chatting",
-    "titre": "Après-midi avec Hanao et Rayth",
+    "viewers": 13,
+    "jeu": "Slay the Spire II",
+    "titre": "Après-midi Slay multi avec Hanao et Rayth",
     "depuis": "2026-12-13T13:01:13Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asalie-440x248.jpg"
    },
@@ -436,7 +436,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "The Veil Express",
+    "titre": "OP Lightquest Cozy : The veil Express ! Venez vous détendre :) <3 [!ttc !commandes]",
+    "depuis": "2026-12-13T13:50:38Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
+   },
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -616,13 +622,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": {
-    "viewers": 35,
-    "jeu": "Aniimo",
-    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
-    "depuis": "2026-12-13T07:10:07Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -879,7 +879,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 7,
+    "viewers": 20,
     "jeu": "Fortnite",
     "titre": "🎃 attention joueuse dangereuse (pour son équipe). 0 skill mais beaucoup d'ambition  [c'est bientôt noël]",
     "depuis": "2026-12-13T12:53:11Z",
@@ -972,7 +972,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 1,
     "jeu": "Euro Truck Simulator 2",
     "titre": "Coucou tout le monde, je reprend la route sur haulMP!!!",
     "depuis": "2026-12-13T12:30:41Z",
@@ -1257,5 +1257,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T13:11:05.653Z"
+ "maj": "2026-12-13T14:07:46.228Z"
 }
