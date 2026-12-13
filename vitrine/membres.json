@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2357,
+  "heuresLive30": 2363,
   "followsGagnes30": 632,
   "periode": {
    "du": "2026-11-13",
@@ -388,7 +388,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "R.E.P.O.",
     "titre": "REPO solo, decouverte",
     "depuis": "2026-12-13T18:18:48Z",
@@ -497,7 +497,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
+    "viewers": 10,
     "jeu": "Fortnite",
     "titre": "FR_VT -  Je joue mal !! mais c'est drôle",
     "depuis": "2026-12-13T16:09:16Z",
@@ -597,7 +597,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 8,
+    "viewers": 6,
     "jeu": "Atlas Fallen",
     "titre": "🔴LIVE ATLAS FALLEN 🏜️ DES MONSTRES, DES COMBAT 😱🔥",
     "depuis": "2026-12-13T15:31:26Z",
@@ -628,13 +628,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": {
-    "viewers": 14,
-    "jeu": "Aniimo",
-    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
-    "depuis": "2026-12-13T18:49:44Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -972,7 +966,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 1,
+    "viewers": 4,
     "jeu": "Euro Truck Simulator 2",
     "titre": "Coucou tout le monde, je reprend la route sur haulMP!!!",
     "depuis": "2026-12-13T18:51:37Z",
@@ -1156,8 +1150,8 @@
    "depuis": "2026-10-27",
    "live": {
     "viewers": 23,
-    "jeu": "Petit Planet",
-    "titre": "La pôtite soirée d'anniversaire <3",
+    "jeu": "Just Chatting",
+    "titre": "Blind test! La pôtite soirée d'anniversaire <3",
     "depuis": "2026-12-13T17:49:14Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1263,5 +1257,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T19:07:45.118Z"
+ "maj": "2026-12-13T20:07:43.427Z"
 }
