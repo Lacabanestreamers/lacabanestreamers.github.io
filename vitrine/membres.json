@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2314,
+  "heuresLive30": 2315,
   "followsGagnes30": 617,
   "periode": {
    "du": "2026-11-13",
@@ -585,13 +585,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 3,
-    "jeu": "Atlas Fallen",
-    "titre": "🔴LIVE ATLAS FALLEN 🏜️ DES MONSTRES, DES COMBAT ET UNE  AVENTURE  DE FOU😱🔥",
-    "depuis": "2026-12-13T01:05:41Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -1235,5 +1229,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T02:08:02.945Z"
+ "maj": "2026-12-13T03:07:42.595Z"
 }
