@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2350,
+  "heuresLive30": 2353,
   "followsGagnes30": 627,
   "periode": {
    "du": "2026-11-13",
@@ -143,8 +143,8 @@
     }
    ],
    "jeux": [
-    "The Red Strings Club",
     "Slay the Spire II",
+    "The Red Strings Club",
     "Cat Mail Co.",
     "Outbound",
     "Petit Planet"
@@ -497,7 +497,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 17,
+    "viewers": 15,
     "jeu": "Fortnite",
     "titre": "FR_VT -  Je joue mal !! mais c'est drôle",
     "depuis": "2026-12-13T16:09:16Z",
@@ -597,7 +597,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "Atlas Fallen",
     "titre": "🔴LIVE ATLAS FALLEN 🏜️ DES MONSTRES, DES COMBAT 😱🔥",
     "depuis": "2026-12-13T15:31:26Z",
@@ -1142,7 +1142,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "Just Chatting",
+    "titre": "La pôtite soirée d'anniversaire <3",
+    "depuis": "2026-12-13T17:49:14Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1245,5 +1251,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T17:07:41.778Z"
+ "maj": "2026-12-13T18:07:44.133Z"
 }
