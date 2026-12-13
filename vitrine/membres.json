@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2336,
+  "heuresLive30": 2341,
   "followsGagnes30": 627,
   "periode": {
    "du": "2026-11-13",
@@ -128,7 +128,7 @@
    "staff": false,
    "depuis": "2026-09-22",
    "live": {
-    "viewers": 13,
+    "viewers": 12,
     "jeu": "Slay the Spire II",
     "titre": "Après-midi Slay multi avec Hanao et Rayth",
     "depuis": "2026-12-13T13:01:13Z",
@@ -146,8 +146,8 @@
     "The Red Strings Club",
     "Cat Mail Co.",
     "Outbound",
-    "Petit Planet",
-    "Slay the Spire II"
+    "Slay the Spire II",
+    "Petit Planet"
    ],
    "clip": null
   },
@@ -437,7 +437,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 9,
     "jeu": "The Veil Express",
     "titre": "OP Lightquest Cozy : The veil Express ! Venez vous détendre :) <3 [!ttc !commandes]",
     "depuis": "2026-12-13T13:50:38Z",
@@ -797,7 +797,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 3,
+    "viewers": 5,
     "jeu": "Dungeon of the Endless",
     "titre": "on va bien finir par y arriver",
     "depuis": "2026-12-13T10:32:49Z",
@@ -879,7 +879,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 20,
+    "viewers": 18,
     "jeu": "Fortnite",
     "titre": "🎃 attention joueuse dangereuse (pour son équipe). 0 skill mais beaucoup d'ambition  [c'est bientôt noël]",
     "depuis": "2026-12-13T12:53:11Z",
@@ -892,7 +892,7 @@
     "Lego & Brickbuilding",
     "We’re In Trouble",
     "Fearwoods",
-    "Petit Planet"
+    "Fortnite"
    ],
    "clip": null
   },
@@ -972,7 +972,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 1,
+    "viewers": 3,
     "jeu": "Euro Truck Simulator 2",
     "titre": "Coucou tout le monde, je reprend la route sur haulMP!!!",
     "depuis": "2026-12-13T12:30:41Z",
@@ -1257,5 +1257,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T14:07:46.228Z"
+ "maj": "2026-12-13T15:07:41.341Z"
 }
