@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2368,
+  "heuresLive30": 2372,
   "followsGagnes30": 632,
   "periode": {
    "du": "2026-11-13",
@@ -1084,7 +1084,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 5,
+    "viewers": 8,
     "jeu": "Grand Theft Auto V",
     "titre": "[PC] Sherrif Croc en service | ep.99 | !serveur | !discord",
     "depuis": "2026-12-13T20:29:23Z",
@@ -1093,7 +1093,8 @@
    "premierStream": null,
    "succes": [],
    "jeux": [
-    "Skull and Bones"
+    "Skull and Bones",
+    "Grand Theft Auto V"
    ],
    "clip": null
   },
@@ -1143,7 +1144,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 20,
+    "viewers": 18,
     "jeu": "Just Chatting",
     "titre": "Blind test! La pôtite soirée d'anniversaire <3",
     "depuis": "2026-12-13T17:49:14Z",
@@ -1251,5 +1252,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T21:07:41.703Z"
+ "maj": "2026-12-13T22:07:41.512Z"
 }
