@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2308,
+  "heuresLive30": 2313,
   "followsGagnes30": 617,
   "periode": {
    "du": "2026-11-13",
@@ -44,13 +44,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 10,
-    "jeu": "Overwatch",
-    "titre": "✨On fini la soirée sur OW!!! Dans les rire et la bon humeur✨",
-    "depuis": "2026-12-12T13:10:44Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -336,13 +330,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 5,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "✨DDV pour finir 💛 | Fun & Friends💖",
-    "depuis": "2026-12-12T14:45:40Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-05-25",
    "succes": [
     {
@@ -400,13 +388,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": {
-    "viewers": 4,
-    "jeu": "Overwatch",
-    "titre": "overwatch avec des de la cabane",
-    "depuis": "2026-12-12T22:58:35Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -603,13 +585,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 1,
-    "jeu": "Games + Demos",
-    "titre": "🔴LIVE WORLD WAR Z 🧟‍♂️ EN DUO , ON VA ESSAYER DE SURVIVRE A CHAQUE HORDE ! 😱🔥",
-    "depuis": "2026-12-12T23:59:57Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -1143,13 +1119,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 10,
-    "jeu": "Redhowl",
-    "titre": "Le Redhowl! <3 Ft @chouchen_ @kick4xe @Jesus_sama_",
-    "depuis": "2026-12-12T12:54:07Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1252,5 +1222,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T00:07:41.709Z"
+ "maj": "2026-12-13T01:06:23.425Z"
 }
