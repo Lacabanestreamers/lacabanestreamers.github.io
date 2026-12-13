@@ -7,11 +7,11 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2315,
-  "followsGagnes30": 617,
+  "heuresLive30": 2316,
+  "followsGagnes30": 626,
   "periode": {
    "du": "2026-11-13",
-   "au": "2026-12-12"
+   "au": "2026-12-13"
   }
  },
  "agenda": [],
@@ -375,8 +375,7 @@
    "jeux": [
     "Hogwarts Legacy",
     "Disney Dreamlight Valley",
-    "Red Dead Redemption II",
-    "Call of Duty: Modern Warfare 4"
+    "Red Dead Redemption II"
    ],
    "clip": null
   },
@@ -612,10 +611,10 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 10,
+    "viewers": 24,
     "jeu": "Petit Planet",
     "titre": "🌙 DROP 🌟 | On continue notre aventure sur Petit Planet ! 🪐 | Farm, déco & exploration ✨ | !rs !discord",
-    "depuis": "2026-12-13T07:06:37Z",
+    "depuis": "2026-12-13T07:10:07Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
    },
    "premierStream": null,
@@ -778,9 +777,8 @@
    "jeux": [
     "Writing & Reading",
     "Co-working & Studying",
-    "Fortnite",
     "Petit Planet",
-    "Genshin Impact"
+    "Fortnite"
    ],
    "clip": null
   },
@@ -850,7 +848,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Better Mart Simulator",
+    "titre": "On commence patronne et on fini survivante !!",
+    "depuis": "2026-12-13T07:41:13Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -909,10 +913,10 @@
    "succes": [],
    "jeux": [
     "The Sims 4",
-    "PUMPKIN PANIC",
     "Just Chatting",
     "What Remains of Edith Finch",
-    "Powder Park"
+    "Powder Park",
+    "Kholat"
    ],
    "clip": null
   },
@@ -924,7 +928,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Art",
+    "titre": "[FR] On termine le colo de l'Hiver ? ❄️✨ | Coloriage Mystère | !discord !commandes",
+    "depuis": "2026-12-13T08:01:01Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
+   },
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1066,7 +1076,6 @@
    "succes": [],
    "jeux": [
     "World of Warcraft",
-    "Split Fiction",
     "The Dark Pictures Anthology: House of Ashes"
    ],
    "clip": null
@@ -1235,5 +1244,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T07:07:46.902Z"
+ "maj": "2026-12-13T08:07:38.463Z"
 }
