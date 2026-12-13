@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2363,
+  "heuresLive30": 2368,
   "followsGagnes30": 632,
   "periode": {
    "du": "2026-11-13",
@@ -404,8 +404,8 @@
    ],
    "jeux": [
     "Overwatch",
-    "Among Us",
     "R.E.P.O.",
+    "Among Us",
     "skribbl.io"
    ],
    "clip": null
@@ -496,13 +496,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 10,
-    "jeu": "Fortnite",
-    "titre": "FR_VT -  Je joue mal !! mais c'est drôle",
-    "depuis": "2026-12-13T16:09:16Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -526,7 +520,7 @@
     "R.E.P.O.",
     "Moon Sweepers",
     "Petit Planet",
-    "Fire Emblem: Fortune's Weave"
+    "Fortnite"
    ],
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/HedonisticPlacidPheasantDAESuppy-jx9QGYCDXBarEnRl",
@@ -596,13 +590,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 6,
-    "jeu": "Atlas Fallen",
-    "titre": "🔴LIVE ATLAS FALLEN 🏜️ DES MONSTRES, DES COMBAT 😱🔥",
-    "depuis": "2026-12-13T15:31:26Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -966,7 +954,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
+    "viewers": 2,
     "jeu": "Euro Truck Simulator 2",
     "titre": "Coucou tout le monde, je reprend la route sur haulMP!!!",
     "depuis": "2026-12-13T18:51:37Z",
@@ -1095,7 +1083,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Grand Theft Auto V",
+    "titre": "[PC] Sherrif Croc en service | ep.99 | !serveur | !discord",
+    "depuis": "2026-12-13T20:29:23Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1149,7 +1143,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 23,
+    "viewers": 20,
     "jeu": "Just Chatting",
     "titre": "Blind test! La pôtite soirée d'anniversaire <3",
     "depuis": "2026-12-13T17:49:14Z",
@@ -1257,5 +1251,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-13T20:07:43.427Z"
+ "maj": "2026-12-13T21:07:41.703Z"
 }
