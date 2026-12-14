@@ -7,10 +7,10 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2403,
-  "followsGagnes30": 630,
+  "heuresLive30": 2308,
+  "followsGagnes30": 621,
   "periode": {
-   "du": "2026-11-14",
+   "du": "2026-11-15",
    "au": "2026-12-14"
   }
  },
@@ -1075,13 +1075,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": {
-    "viewers": 3,
-    "jeu": "Grand Theft Auto V",
-    "titre": "[PC] Sheriff Croc en service | ep.100 | !serveur | !discord",
-    "depuis": "2026-12-14T20:11:54Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1239,5 +1233,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-14T22:53:00.685Z"
+ "maj": "2026-12-14T23:07:46.712Z"
 }
