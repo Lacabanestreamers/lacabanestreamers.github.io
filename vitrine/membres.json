@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2391,
+  "heuresLive30": 2400,
   "followsGagnes30": 630,
   "periode": {
    "du": "2026-11-14",
@@ -130,13 +130,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-22",
-   "live": {
-    "viewers": 12,
-    "jeu": "Backdraft",
-    "titre": "Découverte d'un jeu de cartes",
-    "depuis": "2026-12-14T19:00:35Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asalie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-07-27",
    "succes": [
     {
@@ -313,13 +307,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 3,
-    "jeu": "Pokémon Quest",
-    "titre": "◻️Pokemon Quest ~ On continue l'aventure ! - !réseaux",
-    "depuis": "2026-12-14T19:02:17Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -402,13 +390,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": {
-    "viewers": 4,
-    "jeu": "Overwatch",
-    "titre": "5 min de delai scrim avec la Kitsune de la Yomotsu hirasaka contre la Kirin de la Mystery shack",
-    "depuis": "2026-12-14T20:01:16Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -451,13 +433,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 14,
-    "jeu": "OVERDUE",
-    "titre": "Gone Digging avec @sakkiel et @malikura ! On va creuser, et essayer de survivre !  [!ttc !commandes] #overdue #keymailer",
-    "depuis": "2026-12-14T18:50:05Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -927,7 +903,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "The Sims 4",
     "titre": "[FR] ~ Sims 4 - Challenge des Festivités- Christmas #2 ~",
     "depuis": "2026-12-14T19:50:32Z",
@@ -982,13 +958,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 2,
-    "jeu": "World of Warcraft",
-    "titre": "Bonsoir, kalimdor je suis la !!!",
-    "depuis": "2026-12-14T19:25:59Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1112,7 +1082,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "Grand Theft Auto V",
     "titre": "[PC] Sheriff Croc en service | ep.100 | !serveur | !discord",
     "depuis": "2026-12-14T20:11:54Z",
@@ -1134,13 +1104,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-21",
-   "live": {
-    "viewers": 6,
-    "jeu": "Sort the Pandas",
-    "titre": "Sort The Pandas on va ranger Aly et sa famille",
-    "depuis": "2026-12-14T19:44:10Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rggk_obelix_14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-08-22",
    "succes": [],
    "jeux": [
@@ -1178,9 +1142,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 16,
+    "viewers": 19,
     "jeu": "OVERDUE",
-    "titre": "Session test multi! #Overdue #keymailer",
+    "titre": "On finit sur du rangement! #kitchentidy #keymailer",
     "depuis": "2026-12-14T14:49:09Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1287,5 +1251,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-14T21:07:42.070Z"
+ "maj": "2026-12-14T22:07:52.401Z"
 }
