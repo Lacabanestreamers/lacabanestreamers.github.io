@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2312,
+  "heuresLive30": 2313,
   "followsGagnes30": 613,
   "periode": {
    "du": "2026-11-14",
@@ -1125,13 +1125,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 12,
-    "jeu": "Petit Planet",
-    "titre": "Blind test! La pôtite soirée d'anniversaire <3",
-    "depuis": "2026-12-13T17:49:14Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1234,5 +1228,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-14T02:07:55.985Z"
+ "maj": "2026-12-14T03:07:41.354Z"
 }
