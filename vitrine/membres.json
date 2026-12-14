@@ -7,8 +7,8 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2320,
-  "followsGagnes30": 620,
+  "heuresLive30": 2324,
+  "followsGagnes30": 621,
   "periode": {
    "du": "2026-11-14",
    "au": "2026-12-14"
@@ -78,7 +78,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 2,
+    "viewers": 8,
     "jeu": "Marvel Rivals",
     "titre": "Marvel [FR] + [Drop] : Chillax en rapide",
     "depuis": "2026-12-14T10:24:14Z",
@@ -89,7 +89,8 @@
    "jeux": [
     "Among Us",
     "R.E.P.O.",
-    "FINAL FANTASY XIV ONLINE"
+    "FINAL FANTASY XIV ONLINE",
+    "Marvel Rivals"
    ],
    "clip": null
   },
@@ -102,7 +103,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 7,
+    "viewers": 13,
     "jeu": "theHunter: Call of the Wild",
     "titre": "the hunter new map, on la decouvre ! vive le TEXAS pt20",
     "depuis": "2026-12-14T09:54:53Z",
@@ -669,13 +670,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 21,
-    "jeu": "Overwatch",
-    "titre": "🔞[⛄Badge de noël⛄] Petite journée avec les fou du kitsubus !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-14T08:26:18Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -696,8 +691,8 @@
    ],
    "jeux": [
     "R.E.P.O.",
-    "FINAL FANTASY XIV ONLINE",
     "Overwatch",
+    "FINAL FANTASY XIV ONLINE",
     "Dead by Daylight",
     "It Takes Two"
    ],
@@ -805,7 +800,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "Curious Expedition",
     "titre": "bonne nuit arca",
     "depuis": "2026-12-14T09:11:55Z",
@@ -823,8 +818,8 @@
     "Slime Rancher 2",
     "Dungeon of the Endless",
     "Slime Rancher",
-    "Planet Crafter",
-    "Curious Expedition"
+    "Curious Expedition",
+    "Planet Crafter"
    ],
    "clip": null
   },
@@ -1254,5 +1249,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-14T11:07:45.157Z"
+ "maj": "2026-12-14T12:07:42.371Z"
 }
