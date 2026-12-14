@@ -903,7 +903,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "The Sims 4",
     "titre": "[FR] ~ Sims 4 - Challenge des Festivités- Christmas #2 ~",
     "depuis": "2026-12-14T19:50:32Z",
@@ -1082,7 +1082,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "Grand Theft Auto V",
     "titre": "[PC] Sheriff Croc en service | ep.100 | !serveur | !discord",
     "depuis": "2026-12-14T20:11:54Z",
@@ -1142,7 +1142,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 19,
+    "viewers": 18,
     "jeu": "Kitchen Tidy",
     "titre": "On finit sur du rangement! #kitchentidy #keymailer",
     "depuis": "2026-12-14T14:49:09Z",
@@ -1265,5 +1265,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-14T22:16:24.066Z"
+ "maj": "2026-12-14T22:18:42.285Z"
 }
