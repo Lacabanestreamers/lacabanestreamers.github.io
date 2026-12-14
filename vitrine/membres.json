@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2374,
+  "heuresLive30": 2382,
   "followsGagnes30": 630,
   "periode": {
    "du": "2026-11-14",
@@ -131,8 +131,8 @@
    "staff": false,
    "depuis": "2026-09-22",
    "live": {
-    "viewers": 5,
-    "jeu": "Just Chatting",
+    "viewers": 12,
+    "jeu": "Backdraft",
     "titre": "Découverte d'un jeu de cartes",
     "depuis": "2026-12-14T19:00:35Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asalie-440x248.jpg"
@@ -287,7 +287,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27) Debut de la semaine on farme !",
+    "depuis": "2026-12-14T19:27:10Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -314,7 +320,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 1,
+    "viewers": 2,
     "jeu": "Pokémon Quest",
     "titre": "◻️Pokemon Quest ~ On continue l'aventure ! - !réseaux",
     "depuis": "2026-12-14T19:02:17Z",
@@ -403,10 +409,10 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "Overwatch",
-    "titre": "echauffement avant mon scrim de ce soir 21H",
-    "depuis": "2026-12-14T17:17:45Z",
+    "titre": "scrim avec la Kitsune de la Yomotsu hirasaka contre la Kirin de la Mystery shack",
+    "depuis": "2026-12-14T20:01:16Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
    },
    "premierStream": null,
@@ -452,9 +458,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 7,
-    "jeu": "Writing & Reading",
-    "titre": "Moment Lecture : Venez démarrer la semaine en douceur avec Croc Blanc <3 [!ttc !commandes]",
+    "viewers": 8,
+    "jeu": "Gone Digging",
+    "titre": "Gone Digging avec @sakkiel et @malikura ! On va creuser, et essayer de survivre !  [!ttc !commandes]",
     "depuis": "2026-12-14T18:50:05Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
    },
@@ -467,9 +473,9 @@
     }
    ],
    "jeux": [
+    "Writing & Reading",
     "Granny: Escape Together",
     "Tavern Talk",
-    "Writing & Reading",
     "PEAK",
     "The Veil Express"
    ],
@@ -766,13 +772,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 9,
-    "jeu": "Minecraft",
-    "titre": "Qui va mourir ? Ft @despe_boy22 !lurk !discord",
-    "depuis": "2026-12-14T16:59:51Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lylu_live-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-10-29",
    "succes": [],
    "jeux": [
@@ -932,7 +932,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Cat Mail Co.",
+    "titre": "[FR] ~ Lundécouverte - Cat Mail Co -Démo ~",
+    "depuis": "2026-12-14T19:50:32Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mysti94-440x248.jpg"
+   },
    "premierStream": "2025-08-11",
    "succes": [],
    "jeux": [
@@ -952,13 +958,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 9,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "[FR] BON LUNDI ! Farm & Papote ❄️✨ | Disney Dreamlight Valley | !discord !commandes",
-    "depuis": "2026-12-14T17:00:18Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -988,7 +988,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "World of Warcraft",
+    "titre": "Bonsoir, kalimdor je suis la !!!",
+    "depuis": "2026-12-14T19:25:59Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1128,7 +1134,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-21",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Sort the Pandas",
+    "titre": "Sort The Pandas on va ranger Aly et sa famille",
+    "depuis": "2026-12-14T19:44:10Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rggk_obelix_14-440x248.jpg"
+   },
    "premierStream": "2026-08-22",
    "succes": [],
    "jeux": [
@@ -1166,9 +1178,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 23,
-    "jeu": "",
-    "titre": "Petit planet avant la soirée multi!",
+    "viewers": 17,
+    "jeu": "Gone Digging",
+    "titre": "Session test multi! #gonedigging #keymailer",
     "depuis": "2026-12-14T14:49:09Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1237,18 +1249,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-07",
-   "live": {
-    "viewers": 19,
-    "jeu": "Just Chatting",
-    "titre": "⭐ Petit Planet | J1 - Découverte du jeu | !discord !lurk",
-    "depuis": "2026-12-14T16:03:41Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_unoceandedouceur-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
     "Disney Dreamlight Valley",
-    "Petit Planet"
+    "Petit Planet",
+    "Just Chatting"
    ],
    "clip": {
     "url": "https://www.twitch.tv/unoceandedouceur/clip/CreativeSweetEagleTBCheesePull--o-BNcGRxioHHaAr",
@@ -1280,5 +1287,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-14T19:07:41.207Z"
+ "maj": "2026-12-14T20:07:45.127Z"
 }
