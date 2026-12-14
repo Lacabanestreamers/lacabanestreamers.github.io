@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2357,
+  "heuresLive30": 2367,
   "followsGagnes30": 621,
   "periode": {
    "du": "2026-11-14",
@@ -77,13 +77,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": {
-    "viewers": 3,
-    "jeu": "R.E.P.O.",
-    "titre": "Repos [FR] : Les robots qui vont piller les lieux !",
-    "depuis": "2026-12-14T13:28:05Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -372,13 +366,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-09",
-   "live": {
-    "viewers": 1,
-    "jeu": "Hogwarts Legacy",
-    "titre": "[FR] [HL] 🪄 LIVE 🔴 HOGWARTS LEGACY : ON PART À LA DÉCOUVERTE DES SECRETS DE POUDLARD",
-    "depuis": "2026-12-14T12:34:18Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evodp-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-10",
    "succes": [
     {
@@ -402,7 +390,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Overwatch",
+    "titre": "echauffement avant mon scrim de ce soir 21H",
+    "depuis": "2026-12-14T17:17:45Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -599,13 +593,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 4,
-    "jeu": "Grand Theft Auto VI",
-    "titre": "🔴LIVE GTA 6 ON REPREND UN PEU LE JEU",
-    "depuis": "2026-12-14T12:27:37Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -632,9 +620,9 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 16,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "✨ De retour dans la Vallée ! ✨| Quêtes, farm & DLC🏰 | !rs !discord",
+    "viewers": 39,
+    "jeu": "Petit Planet",
+    "titre": "🌙 DROP 🌟 | On continue notre aventure sur Petit Planet ! 🪐 | Farm, déco & exploration ✨ | !rs !discord",
     "depuis": "2026-12-14T14:47:20Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
    },
@@ -643,9 +631,9 @@
    "jeux": [
     "Petit Planet",
     "Aniimo",
+    "Disney Dreamlight Valley",
     "Heart of Altai",
-    "Palia",
-    "Disney Dreamlight Valley"
+    "Palia"
    ],
    "clip": null
   },
@@ -684,7 +672,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 15,
+    "viewers": 14,
     "jeu": "R.E.P.O.",
     "titre": "🔞[⛄Badge de noël⛄] Petite journée avec les fou du kitsubus !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-14T13:23:59Z",
@@ -784,8 +772,8 @@
    "jeux": [
     "Phasmophobia",
     "Sons of the Forest",
-    "R.E.P.O.",
     "Minecraft",
+    "R.E.P.O.",
     "PEAK"
    ],
    "clip": {
@@ -959,7 +947,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
+    "viewers": 8,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] BON LUNDI ! Farm & Papote ❄️✨ | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-14T17:00:18Z",
@@ -1045,13 +1033,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 11,
-    "jeu": "Petit Planet",
-    "titre": "PETIT PLANET [FR] | On découvre ensemble le tout nouveau jeu tout pipou | !discord",
-    "depuis": "2026-12-14T14:52:54Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1065,7 +1047,7 @@
     "Phasmophobia",
     "Jurassic Architect",
     "Waterpark Simulator",
-    "Terrible Lizards"
+    "Petit Planet"
    ],
    "clip": null
   },
@@ -1178,9 +1160,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 26,
-    "jeu": "Terrible Lizards",
-    "titre": "Vous avez créé des raptors? Session test #terriblelizards #keymailer",
+    "viewers": 17,
+    "jeu": "",
+    "titre": "Petit planet avant la soirée multi!",
     "depuis": "2026-12-14T14:49:09Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1250,7 +1232,7 @@
    "staff": false,
    "depuis": "2026-11-07",
    "live": {
-    "viewers": 16,
+    "viewers": 13,
     "jeu": "Petit Planet",
     "titre": "⭐ Petit Planet | J1 - Découverte du jeu | !discord !lurk",
     "depuis": "2026-12-14T16:03:41Z",
@@ -1292,5 +1274,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-14T17:07:44.504Z"
+ "maj": "2026-12-14T18:07:45.740Z"
 }
