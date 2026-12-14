@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2333,
+  "heuresLive30": 2338,
   "followsGagnes30": 621,
   "periode": {
    "du": "2026-11-14",
@@ -78,7 +78,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "R.E.P.O.",
     "titre": "Repos [FR] : Les robots qui vont piller les lieux !",
     "depuis": "2026-12-14T13:28:05Z",
@@ -339,7 +339,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 11,
+    "jeu": "Art",
+    "titre": "✨Petite session coloriage💛 | Fun & Chill 💖",
+    "depuis": "2026-12-14T14:45:16Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
+   },
    "premierStream": "2025-05-25",
    "succes": [
     {
@@ -600,7 +606,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "Grand Theft Auto VI",
     "titre": "🔴LIVE GTA 6 ON REPREND UN PEU LE JEU",
     "depuis": "2026-12-14T12:27:37Z",
@@ -631,7 +637,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "✨ De retour dans la Vallée ! ✨| Quêtes, farm & DLC🏰 | !rs !discord",
+    "depuis": "2026-12-14T14:47:20Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -677,7 +689,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 17,
+    "viewers": 12,
     "jeu": "R.E.P.O.",
     "titre": "🔞[⛄Badge de noël⛄] Petite journée avec les fou du kitsubus !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-14T13:23:59Z",
@@ -976,7 +988,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "Euro Truck Simulator 2",
     "titre": "Coucou tout le monde, je reprend la route sur haulMP!!!",
     "depuis": "2026-12-14T12:11:45Z",
@@ -1032,7 +1044,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": null,
+   "live": {
+    "viewers": 7,
+    "jeu": "Petit Planet",
+    "titre": "PETIT PLANET [FR] | On découvre ensemble le tout nouveau jeu tout pipou | !discord",
+    "depuis": "2026-12-14T14:52:54Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
+   },
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1158,7 +1176,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 13,
+    "jeu": "Terrible Lizards",
+    "titre": "Vous avez créé des raptors? Session test #terriblelizards #keymailer",
+    "depuis": "2026-12-14T14:49:09Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1261,5 +1285,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-14T14:07:43.026Z"
+ "maj": "2026-12-14T15:07:47.240Z"
 }
