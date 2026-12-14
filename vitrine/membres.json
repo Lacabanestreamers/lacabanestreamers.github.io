@@ -8,10 +8,10 @@
   "affilies": 47,
   "nouveaux30": 7,
   "heuresLive30": 2313,
-  "followsGagnes30": 613,
+  "followsGagnes30": 620,
   "periode": {
    "du": "2026-11-14",
-   "au": "2026-12-13"
+   "au": "2026-12-14"
   }
  },
  "agenda": [],
@@ -32,7 +32,7 @@
     "Games + Demos",
     "God of War III: Remastered",
     "Fortnite",
-    "A Plague Tale: Innocence"
+    "Uncharted: Drake's Fortune"
    ],
    "clip": null
   },
@@ -440,11 +440,11 @@
     }
    ],
    "jeux": [
-    "Writing & Reading",
     "Granny: Escape Together",
     "Tavern Talk",
-    "Photomaly",
-    "PEAK"
+    "Writing & Reading",
+    "PEAK",
+    "The Veil Express"
    ],
    "clip": {
     "url": "https://www.twitch.tv/galyssiane/clip/KawaiiLitigiousDaikonPunchTrees-EYqAT0x6RUyf1SpX",
@@ -746,7 +746,7 @@
     "Sons of the Forest",
     "R.E.P.O.",
     "Minecraft",
-    "Toilet 8"
+    "PEAK"
    ],
    "clip": {
     "url": "https://www.twitch.tv/lylu_live/clip/MiniatureStupidEchidnaFloof-2SLIIzi73KOFIUMD",
@@ -843,7 +843,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Fortnite",
+    "titre": "C'est pour nous le top 1 aujourd'hui !!",
+    "depuis": "2026-12-14T07:30:39Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1058,8 +1064,7 @@
    "premierStream": "2023-03-23",
    "succes": [],
    "jeux": [
-    "World of Warcraft",
-    "The Dark Pictures Anthology: House of Ashes"
+    "World of Warcraft"
    ],
    "clip": null
   },
@@ -1228,5 +1233,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-14T03:07:41.354Z"
+ "maj": "2026-12-14T08:07:41.071Z"
 }
