@@ -7,8 +7,8 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2367,
-  "followsGagnes30": 621,
+  "heuresLive30": 2374,
+  "followsGagnes30": 630,
   "periode": {
    "du": "2026-11-14",
    "au": "2026-12-14"
@@ -130,7 +130,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-22",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Just Chatting",
+    "titre": "Découverte d'un jeu de cartes",
+    "depuis": "2026-12-14T19:00:35Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asalie-440x248.jpg"
+   },
    "premierStream": "2025-07-27",
    "succes": [
     {
@@ -307,7 +313,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Pokémon Quest",
+    "titre": "◻️Pokemon Quest ~ On continue l'aventure ! - !réseaux",
+    "depuis": "2026-12-14T19:02:17Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
+   },
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -439,7 +451,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 7,
+    "jeu": "Writing & Reading",
+    "titre": "Moment Lecture : Venez démarrer la semaine en douceur avec Croc Blanc <3 [!ttc !commandes]",
+    "depuis": "2026-12-14T18:50:05Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
+   },
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -619,13 +637,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": {
-    "viewers": 39,
-    "jeu": "Petit Planet",
-    "titre": "🌙 DROP 🌟 | On continue notre aventure sur Petit Planet ! 🪐 | Farm, déco & exploration ✨ | !rs !discord",
-    "depuis": "2026-12-14T14:47:20Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -671,13 +683,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 14,
-    "jeu": "R.E.P.O.",
-    "titre": "🔞[⛄Badge de noël⛄] Petite journée avec les fou du kitsubus !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-14T13:23:59Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -761,7 +767,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 7,
+    "viewers": 9,
     "jeu": "Minecraft",
     "titre": "Qui va mourir ? Ft @despe_boy22 !lurk !discord",
     "depuis": "2026-12-14T16:59:51Z",
@@ -947,7 +953,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 8,
+    "viewers": 9,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] BON LUNDI ! Farm & Papote ❄️✨ | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-14T17:00:18Z",
@@ -1160,7 +1166,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 17,
+    "viewers": 23,
     "jeu": "",
     "titre": "Petit planet avant la soirée multi!",
     "depuis": "2026-12-14T14:49:09Z",
@@ -1232,8 +1238,8 @@
    "staff": false,
    "depuis": "2026-11-07",
    "live": {
-    "viewers": 13,
-    "jeu": "Petit Planet",
+    "viewers": 19,
+    "jeu": "Just Chatting",
     "titre": "⭐ Petit Planet | J1 - Découverte du jeu | !discord !lurk",
     "depuis": "2026-12-14T16:03:41Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_unoceandedouceur-440x248.jpg"
@@ -1274,5 +1280,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-14T18:07:45.740Z"
+ "maj": "2026-12-14T19:07:41.207Z"
 }
