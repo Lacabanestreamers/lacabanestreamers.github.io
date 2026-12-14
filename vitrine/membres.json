@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2314,
+  "heuresLive30": 2317,
   "followsGagnes30": 620,
   "periode": {
    "du": "2026-11-14",
@@ -95,7 +95,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-03",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "theHunter: Call of the Wild",
+    "titre": "the hunter new map, on la decouvre ! vive le TEXAS pt20",
+    "depuis": "2026-12-14T09:54:53Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_angels_mch-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [],
@@ -656,7 +662,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 15,
+    "viewers": 18,
     "jeu": "Overwatch",
     "titre": "🔞[⛄Badge de noël⛄] Petite journée avec les fou du kitsubus !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-14T08:26:18Z",
@@ -791,10 +797,10 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "Curious Expedition",
     "titre": "bonne nuit arca",
-    "depuis": "2026-12-14T09:04:26Z",
+    "depuis": "2026-12-14T09:11:55Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
    },
    "premierStream": "2025-01-08",
@@ -855,13 +861,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": {
-    "viewers": 1,
-    "jeu": "Fortnite",
-    "titre": "C'est pour nous le top 1 aujourd'hui !!",
-    "depuis": "2026-12-14T07:30:39Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1246,5 +1246,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-14T09:07:40.046Z"
+ "maj": "2026-12-14T10:07:41.116Z"
 }
