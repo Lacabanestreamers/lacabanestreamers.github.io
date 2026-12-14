@@ -4,9 +4,9 @@
  "texte": "Une communauté d'entraide et de motivation entre streamers. Viens découvrir nos membres et passe leur dire bonjour en live !",
  "lienDiscord": "",
  "chiffres": {
-  "membres": 52,
-  "affilies": 48,
-  "nouveaux30": 8,
+  "membres": 51,
+  "affilies": 47,
+  "nouveaux30": 7,
   "heuresLive30": 2403,
   "followsGagnes30": 630,
   "periode": {
@@ -902,13 +902,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 3,
-    "jeu": "The Sims 4",
-    "titre": "[FR] ~ Sims 4 - Challenge des Festivités- Christmas #2 ~",
-    "depuis": "2026-12-14T19:50:32Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mysti94-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-11",
    "succes": [],
    "jeux": [
@@ -1082,7 +1076,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 5,
+    "viewers": 3,
     "jeu": "Grand Theft Auto V",
     "titre": "[PC] Sheriff Croc en service | ep.100 | !serveur | !discord",
     "depuis": "2026-12-14T20:11:54Z",
@@ -1141,13 +1135,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 18,
-    "jeu": "Kitchen Tidy",
-    "titre": "On finit sur du rangement! #kitchentidy #keymailer",
-    "depuis": "2026-12-14T14:49:09Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1176,20 +1164,6 @@
     "date": "2026-12-09",
     "duree": 14
    }
-  },
-  {
-   "login": "sanjixix",
-   "nom": "SanjiXiX",
-   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9a58b412-2ae6-4ec7-8f95-71e38bcd76c9-profile_image-300x300.png",
-   "bio": "🌙 Bienvenue dans l'univers XIX.🎮 Gaming, IRL, débats, découvertes & concept.🎧 Une vibe lofi, du chill et des délires imprévisibles.☁️ Ici, on vient comme on est, on reste pour la vibe.🖤 Pose-toi, prends ta place et rejoins la XIX Family.**XIX — good vibes. ♡**",
-   "type": "affiliate",
-   "staff": false,
-   "depuis": "2026-12-14",
-   "live": null,
-   "premierStream": null,
-   "succes": [],
-   "jeux": [],
-   "clip": null
   },
   {
    "login": "tata_gazouille",
@@ -1265,5 +1239,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-14T22:18:42.285Z"
+ "maj": "2026-12-14T22:53:00.685Z"
 }
