@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2313,
+  "heuresLive30": 2314,
   "followsGagnes30": 620,
   "periode": {
    "du": "2026-11-14",
@@ -655,7 +655,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 15,
+    "jeu": "Overwatch",
+    "titre": "🔞[⛄Badge de noël⛄] Petite journée avec les fou du kitsubus !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-12-14T08:26:18Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -784,7 +790,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Curious Expedition",
+    "titre": "bonne nuit arca",
+    "depuis": "2026-12-14T09:04:26Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
+   },
    "premierStream": "2025-01-08",
    "succes": [
     {
@@ -844,7 +856,7 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 4,
+    "viewers": 1,
     "jeu": "Fortnite",
     "titre": "C'est pour nous le top 1 aujourd'hui !!",
     "depuis": "2026-12-14T07:30:39Z",
@@ -854,7 +866,8 @@
    "succes": [],
    "jeux": [
     "Dead by Daylight",
-    "Better Mart Simulator"
+    "Better Mart Simulator",
+    "Fortnite"
    ],
    "clip": null
   },
@@ -1233,5 +1246,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-14T08:07:41.071Z"
+ "maj": "2026-12-14T09:07:40.046Z"
 }
