@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2307,
+  "heuresLive30": 2310,
   "followsGagnes30": 613,
   "periode": {
    "du": "2026-11-14",
@@ -584,13 +584,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 4,
-    "jeu": "VALORANT",
-    "titre": "🔴 LIVE VALORANT 🎯 | GO RETOURNER EN FER, C'EST NOTRE PLACE ! 😭💀",
-    "depuis": "2026-12-13T23:38:51Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -1078,7 +1072,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 5,
+    "viewers": 6,
     "jeu": "Skull and Bones",
     "titre": "[PC] pirate d'eau douce a votre service | ep./ | !serveur | !discord",
     "depuis": "2026-12-13T20:29:23Z",
@@ -1138,7 +1132,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 13,
+    "viewers": 10,
     "jeu": "Petit Planet",
     "titre": "Blind test! La pôtite soirée d'anniversaire <3",
     "depuis": "2026-12-13T17:49:14Z",
@@ -1246,5 +1240,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-14T00:07:42.856Z"
+ "maj": "2026-12-14T01:07:40.390Z"
 }
