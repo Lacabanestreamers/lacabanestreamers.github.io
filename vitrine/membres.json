@@ -4,10 +4,10 @@
  "texte": "Une communauté d'entraide et de motivation entre streamers. Viens découvrir nos membres et passe leur dire bonjour en live !",
  "lienDiscord": "",
  "chiffres": {
-  "membres": 51,
-  "affilies": 47,
-  "nouveaux30": 7,
-  "heuresLive30": 2400,
+  "membres": 52,
+  "affilies": 48,
+  "nouveaux30": 8,
+  "heuresLive30": 2403,
   "followsGagnes30": 630,
   "periode": {
    "du": "2026-11-14",
@@ -903,7 +903,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
+    "viewers": 2,
     "jeu": "The Sims 4",
     "titre": "[FR] ~ Sims 4 - Challenge des Festivités- Christmas #2 ~",
     "depuis": "2026-12-14T19:50:32Z",
@@ -1143,7 +1143,7 @@
    "depuis": "2026-10-27",
    "live": {
     "viewers": 19,
-    "jeu": "OVERDUE",
+    "jeu": "Kitchen Tidy",
     "titre": "On finit sur du rangement! #kitchentidy #keymailer",
     "depuis": "2026-12-14T14:49:09Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
@@ -1176,6 +1176,20 @@
     "date": "2026-12-09",
     "duree": 14
    }
+  },
+  {
+   "login": "sanjixix",
+   "nom": "SanjiXiX",
+   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9a58b412-2ae6-4ec7-8f95-71e38bcd76c9-profile_image-300x300.png",
+   "bio": "🌙 Bienvenue dans l'univers XIX.🎮 Gaming, IRL, débats, découvertes & concept.🎧 Une vibe lofi, du chill et des délires imprévisibles.☁️ Ici, on vient comme on est, on reste pour la vibe.🖤 Pose-toi, prends ta place et rejoins la XIX Family.**XIX — good vibes. ♡**",
+   "type": "affiliate",
+   "staff": false,
+   "depuis": "2026-12-14",
+   "live": null,
+   "premierStream": null,
+   "succes": [],
+   "jeux": [],
+   "clip": null
   },
   {
    "login": "tata_gazouille",
@@ -1251,5 +1265,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-14T22:07:52.401Z"
+ "maj": "2026-12-14T22:16:24.066Z"
 }
