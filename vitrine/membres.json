@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2336,
+  "heuresLive30": 2338,
   "followsGagnes30": 633,
   "periode": {
    "du": "2026-11-15",
@@ -24,7 +24,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Fortnite",
+    "titre": "Fortnite/PS5",
+    "depuis": "2026-12-15T12:59:33Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -466,13 +472,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-11",
-   "live": {
-    "viewers": 12,
-    "jeu": "Dressmaker (2026)",
-    "titre": "On finit tranquillement sur de la couture, encore une petite heure ! ☕🎮  !commandes",
-    "depuis": "2026-12-15T08:35:27Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hagosan-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-07-10",
    "succes": [],
    "jeux": [
@@ -619,7 +619,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 28,
+    "viewers": 33,
     "jeu": "Aniimo",
     "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
     "depuis": "2026-12-15T07:00:26Z",
@@ -676,7 +676,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "Big Walk",
+    "titre": "🔞mets tes baskets et vient te promener avec nous 🥾/ !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-12-15T12:30:45Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1248,5 +1254,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-15T12:07:42.541Z"
+ "maj": "2026-12-15T13:07:41.741Z"
 }
