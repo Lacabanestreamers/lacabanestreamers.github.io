@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2359,
+  "heuresLive30": 2364,
   "followsGagnes30": 644,
   "periode": {
    "du": "2026-11-15",
@@ -157,7 +157,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 18,
+    "viewers": 14,
     "jeu": "VALORANT",
     "titre": "On prend des tetes et on reste nul",
     "depuis": "2026-12-15T16:19:24Z",
@@ -315,7 +315,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 0,
+    "viewers": 3,
     "jeu": "Super Kirby Clash",
     "titre": "⭐️Super Kirby Clash~ On continue l'aventure ! - !réseaux",
     "depuis": "2026-12-15T19:04:03Z",
@@ -429,7 +429,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 7,
     "jeu": "Hela: Of Mice & Magic",
     "titre": "On continu le jeu de souris avec un rat [@scottellow] et une souris [@indi_la_souris] ! Mais quelle surprise !!!!!",
     "depuis": "2026-12-15T19:01:51Z",
@@ -439,8 +439,8 @@
    "succes": [],
    "jeux": [
     "World of Warcraft",
-    "Just Chatting",
-    "Hela: Of Mice & Magic"
+    "Hela: Of Mice & Magic",
+    "Just Chatting"
    ],
    "clip": null
   },
@@ -512,7 +512,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "Moon Sweepers",
+    "titre": "FR_VT -  Chill et relax ce soir !!",
+    "depuis": "2026-12-15T19:32:55Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
+   },
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -924,7 +930,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "The Sims 4",
+    "titre": "[FR] ~ Sims 4 - Challenge des Festivités- Christmas #3 ~",
+    "depuis": "2026-12-15T19:52:29Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mysti94-440x248.jpg"
+   },
    "premierStream": "2025-08-11",
    "succes": [],
    "jeux": [
@@ -1267,5 +1279,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-15T19:07:41.139Z"
+ "maj": "2026-12-15T20:07:42.651Z"
 }
