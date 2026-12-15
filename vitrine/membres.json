@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2352,
+  "heuresLive30": 2353,
   "followsGagnes30": 633,
   "periode": {
    "du": "2026-11-15",
@@ -157,7 +157,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 8,
     "jeu": "Ashen Swarm",
     "titre": "On test des jeux",
     "depuis": "2026-12-15T16:19:24Z",
@@ -501,7 +501,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 11,
+    "viewers": 15,
     "jeu": "Drunken Goddess Reflux",
     "titre": "FR_VT -  L'abus de ce jeux est dangereux pour la santé !!!",
     "depuis": "2026-12-15T13:15:37Z",
@@ -677,13 +677,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 7,
-    "jeu": "Overwatch",
-    "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-15T12:30:45Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -944,7 +938,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "[FR] Et si on commencer les quêtes amitiés du DLC 4 🏴‍☠️🦜 | Disney Dreamlight Valley | !discord !commandes",
+    "depuis": "2026-12-15T17:00:10Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
+   },
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1218,7 +1218,7 @@
    "staff": false,
    "depuis": "2026-11-07",
    "live": {
-    "viewers": 27,
+    "viewers": 23,
     "jeu": "Disney Dreamlight Valley",
     "titre": "⭐ NOUVELLE MAJ DDV #3 (VDE et quêtes) | !discord !lurk",
     "depuis": "2026-12-15T15:01:58Z",
@@ -1261,5 +1261,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-15T16:41:07.826Z"
+ "maj": "2026-12-15T17:07:41.305Z"
 }
