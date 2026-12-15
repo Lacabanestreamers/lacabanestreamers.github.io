@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2348,
+  "heuresLive30": 2352,
   "followsGagnes30": 633,
   "periode": {
    "du": "2026-11-15",
@@ -156,7 +156,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Ashen Swarm",
+    "titre": "On test des jeux",
+    "depuis": "2026-12-15T16:19:24Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aulit42369-440x248.jpg"
+   },
    "premierStream": "2025-10-09",
    "succes": [
     {
@@ -207,13 +213,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 1,
-    "jeu": "Just Chatting",
-    "titre": "On Avance sur DDV",
-    "depuis": "2026-12-15T13:52:44Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_brastentv-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-06-05",
    "succes": [],
    "jeux": [
@@ -678,7 +678,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 7,
     "jeu": "Overwatch",
     "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-15T12:30:45Z",
@@ -704,8 +704,8 @@
    ],
    "jeux": [
     "R.E.P.O.",
-    "FINAL FANTASY XIV ONLINE",
     "Overwatch",
+    "FINAL FANTASY XIV ONLINE",
     "Dead by Daylight",
     "It Takes Two"
    ],
@@ -1218,7 +1218,7 @@
    "staff": false,
    "depuis": "2026-11-07",
    "live": {
-    "viewers": 16,
+    "viewers": 27,
     "jeu": "Disney Dreamlight Valley",
     "titre": "⭐ NOUVELLE MAJ DDV #3 (VDE et quêtes) | !discord !lurk",
     "depuis": "2026-12-15T15:01:58Z",
@@ -1261,5 +1261,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-15T16:07:44.574Z"
+ "maj": "2026-12-15T16:41:07.826Z"
 }
