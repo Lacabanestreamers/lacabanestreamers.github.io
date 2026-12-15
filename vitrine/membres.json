@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2326,
+  "heuresLive30": 2332,
   "followsGagnes30": 630,
   "periode": {
    "du": "2026-11-15",
@@ -281,13 +281,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 9,
-    "jeu": "Warframe",
-    "titre": "[Warframe](MR27) Debut de la semaine on farme !",
-    "depuis": "2026-12-15T07:56:04Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -473,7 +467,7 @@
    "staff": false,
    "depuis": "2026-10-11",
    "live": {
-    "viewers": 11,
+    "viewers": 15,
     "jeu": "Mini Monuments",
     "titre": "Ce matin on se balade sur des petites découvertes ☕🎮  !commandes",
     "depuis": "2026-12-15T08:35:27Z",
@@ -625,9 +619,9 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 29,
-    "jeu": "Petit Planet",
-    "titre": "🌙 DROP 🌟 | On continue notre aventure sur Petit Planet ! 🪐 | Farm, déco & exploration ✨ | !rs !discord",
+    "viewers": 21,
+    "jeu": "Aniimo",
+    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
     "depuis": "2026-12-15T07:00:26Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
    },
@@ -683,8 +677,8 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 15,
-    "jeu": "Big Walk",
+    "viewers": 21,
+    "jeu": "FINAL FANTASY XIV ONLINE",
     "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-15T07:53:16Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
@@ -842,13 +836,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-25",
-   "live": {
-    "viewers": 10,
-    "jeu": "Stardew Valley",
-    "titre": "Stardew Valley //Objectif un maxxx de coeur avec tout le monde... On fait les 180 follows cette semaine ????  !  !discord !regles !don",
-    "depuis": "2026-12-15T08:02:44Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melpastelplay-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-26",
    "succes": [
     {
@@ -1037,7 +1025,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 12,
+    "viewers": 10,
     "jeu": "The Sims 4",
     "titre": "THE SIMS 4 [FR] | Live constru : On décors et transforme une maison en vacances de rêve d'hiver 🎄🏠| !discord",
     "depuis": "2026-12-15T08:00:42Z",
@@ -1272,5 +1260,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-15T10:07:42.860Z"
+ "maj": "2026-12-15T11:07:44.778Z"
 }
