@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2371,
+  "heuresLive30": 2378,
   "followsGagnes30": 644,
   "periode": {
    "du": "2026-11-15",
@@ -113,9 +113,9 @@
    "staff": false,
    "depuis": "2026-10-14",
    "live": {
-    "viewers": 4,
-    "jeu": "OVERDUE",
-    "titre": "🦺 Mardi c'est Survie ! | \"Mourir, c'est considéré comme un abandon de poste ?\"  w/ M'dame @Galyssiane 📋 | ❗cmd ❗rs ❗clip",
+    "viewers": 3,
+    "jeu": "Invokyr",
+    "titre": "🎲 Mardi c'est Survie ! | La taverne organise une soirée jeux. Mauvaise idée w/ M'dame @Galyssiane 📋 | ❗cmd ❗rs ❗clip",
     "depuis": "2026-12-15T20:21:34Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asakha-440x248.jpg"
    },
@@ -124,7 +124,8 @@
    "jeux": [
     "PEAK",
     "Demonologist",
-    "Invokyr"
+    "Invokyr",
+    "OVERDUE"
    ],
    "clip": null
   },
@@ -163,7 +164,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 9,
+    "viewers": 5,
     "jeu": "VALORANT",
     "titre": "On prend des tetes et on reste nul",
     "depuis": "2026-12-15T16:19:24Z",
@@ -428,13 +429,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 8,
-    "jeu": "Hela: Of Mice & Magic",
-    "titre": "On continu le jeu de souris avec un rat [@scottellow] et une souris [@indi_la_souris] ! Mais quelle surprise !!!!!",
-    "depuis": "2026-12-15T19:01:51Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galaadours-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-06-06",
    "succes": [],
    "jeux": [
@@ -454,8 +449,8 @@
    "depuis": "2026-09-20",
    "live": {
     "viewers": 5,
-    "jeu": "OVERDUE",
-    "titre": "📦 Productivité maximale, espérance de vie minimale | OVERDUE avec @asakha [!ttc !commandes] #overdue #keymailer",
+    "jeu": "Invokyr",
+    "titre": "Un plateau , des règles, et deux survivants - INVOKYR [!ttc !commandes]",
     "depuis": "2026-12-15T20:20:10Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
    },
@@ -519,7 +514,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 11,
+    "viewers": 9,
     "jeu": "Moon Sweepers",
     "titre": "FR_VT -  Chill et relax ce soir !!",
     "depuis": "2026-12-15T19:32:55Z",
@@ -544,8 +539,8 @@
     }
    ],
    "jeux": [
-    "The Legend of Zelda: Ocarina of Time",
     "Moon Sweepers",
+    "The Legend of Zelda: Ocarina of Time",
     "Petit Planet",
     "R.E.P.O.",
     "Fortnite"
@@ -937,7 +932,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "The Sims 4",
     "titre": "[FR] ~ Sims 4 - Challenge des Festivités- Christmas #3 ~",
     "depuis": "2026-12-15T19:52:29Z",
@@ -993,7 +988,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 1,
+    "viewers": 7,
     "jeu": "Euro Truck Simulator 2",
     "titre": "Bonsoir,  je fait les traditions de Winterland en livrant des fournitures et des cadeaux festifs  !!!",
     "depuis": "2026-12-15T19:00:24Z",
@@ -1121,7 +1116,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "ROBLOX",
+    "titre": "[PC] on gere notre foodtruck | ep.01 | !serveur | !discord",
+    "depuis": "2026-12-15T21:19:58Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1279,5 +1280,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-15T21:08:06.544Z"
+ "maj": "2026-12-15T22:07:41.423Z"
 }
