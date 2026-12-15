@@ -7,11 +7,11 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2312,
-  "followsGagnes30": 621,
+  "heuresLive30": 2313,
+  "followsGagnes30": 630,
   "periode": {
    "du": "2026-11-15",
-   "au": "2026-12-14"
+   "au": "2026-12-15"
   }
  },
  "agenda": [],
@@ -245,8 +245,8 @@
    ],
    "jeux": [
     "Disney Dreamlight Valley",
-    "Planet Zoo 2",
     "Petit Planet",
+    "Planet Zoo 2",
     "Invokyr",
     "The Sims 4"
    ],
@@ -281,7 +281,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27) Debut de la semaine on farme !",
+    "depuis": "2026-12-15T07:56:04Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -319,8 +325,8 @@
    "jeux": [
     "Minecraft",
     "The Survivalists",
-    "Splatoon 3",
     "Pokémon Quest",
+    "Splatoon 3",
     "My Hero Ultra Rumble"
    ],
    "clip": null
@@ -514,9 +520,9 @@
    ],
    "jeux": [
     "The Legend of Zelda: Ocarina of Time",
-    "R.E.P.O.",
     "Moon Sweepers",
     "Petit Planet",
+    "R.E.P.O.",
     "Fortnite"
    ],
    "clip": {
@@ -572,7 +578,6 @@
    "succes": [],
    "jeux": [
     "Just Chatting",
-    "Saloon Simulator",
     "Dungeons & Dynasties",
     "After the Wane",
     "Fall Guys"
@@ -614,14 +619,20 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 4,
+    "viewers": 16,
     "jeu": "Petit Planet",
     "titre": "🌙 DROP 🌟 | On continue notre aventure sur Petit Planet ! 🪐 | Farm, déco & exploration ✨ | !rs !discord",
     "depuis": "2026-12-15T07:00:26Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
    },
    "premierStream": null,
-   "succes": [],
+   "succes": [
+    {
+     "type": "palier",
+     "palier": 800,
+     "date": "2026-12-15"
+    }
+   ],
    "jeux": [
     "Petit Planet",
     "Aniimo",
@@ -650,10 +661,10 @@
    ],
    "jeux": [
     "We Were Here Tomorrow",
-    "Little Nightmares II",
     "Little Nightmares III",
     "Dead Space 3",
-    "Dead Space 2"
+    "Little Nightmares II",
+    "Games + Demos"
    ],
    "clip": null
   },
@@ -665,7 +676,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "Big Walk",
+    "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-12-15T07:53:16Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -720,9 +737,8 @@
    "jeux": [
     "Grand Theft Auto VI",
     "ROB RUN",
-    "Call of Duty: Modern Warfare 4",
-    "Rocket League",
-    "Grand Theft Auto V"
+    "Grand Theft Auto V",
+    "Rocket League"
    ],
    "clip": null
   },
@@ -820,7 +836,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-25",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Stardew Valley",
+    "titre": "Stardew Valley //Objectif un maxxx de coeur avec tout le monde... On fait les 180 follows cette semaine ????  !  !discord !regles !don",
+    "depuis": "2026-12-15T08:02:44Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melpastelplay-440x248.jpg"
+   },
    "premierStream": "2026-03-26",
    "succes": [
     {
@@ -832,7 +854,6 @@
    "jeux": [
     "Stardew Valley",
     "Poppy Playtime: Chapter 4 - Safe Haven",
-    "Among the Sleep",
     "MECCHA CHAMELEON",
     "Poppy Playtime"
    ],
@@ -853,7 +874,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Better Mart Simulator",
+    "titre": "Matinée gaming improvisée : on verra bien ou sa nous mène !",
+    "depuis": "2026-12-15T07:11:58Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1009,7 +1036,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "The Sims 4",
+    "titre": "THE SIMS 4 [FR] | Live constru : On décors et transforme une maison en vacances de rêve d'hiver 🎄🏠| !discord",
+    "depuis": "2026-12-15T08:00:42Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
+   },
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1154,7 +1187,7 @@
     "Grand Theft Auto VI",
     "Art",
     "Potions Galore",
-    "Redhowl"
+    "Just Chatting"
    ],
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/SuaveRenownedLionVoHiYo-eqbAyOQiEqDD2CIA",
@@ -1239,5 +1272,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-15T07:07:46.423Z"
+ "maj": "2026-12-15T08:07:43.588Z"
 }
