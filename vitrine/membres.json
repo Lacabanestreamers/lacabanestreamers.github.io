@@ -7,10 +7,10 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2378,
+  "heuresLive30": 2310,
   "followsGagnes30": 644,
   "periode": {
-   "du": "2026-11-15",
+   "du": "2026-11-16",
    "au": "2026-12-15"
   }
  },
@@ -24,7 +24,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "God of War III: Remastered",
+    "titre": "God of War Remastered/PS4",
+    "depuis": "2026-12-15T23:03:37Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -112,19 +118,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-14",
-   "live": {
-    "viewers": 3,
-    "jeu": "Invokyr",
-    "titre": "🎲 Mardi c'est Survie ! | La taverne organise une soirée jeux. Mauvaise idée w/ M'dame @Galyssiane 📋 | ❗cmd ❗rs ❗clip",
-    "depuis": "2026-12-15T20:21:34Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asakha-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2021-12-06",
    "succes": [],
    "jeux": [
     "PEAK",
-    "Demonologist",
     "Invokyr",
+    "Demonologist",
     "OVERDUE"
    ],
    "clip": null
@@ -163,13 +163,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 5,
-    "jeu": "VALORANT",
-    "titre": "On prend des tetes et on reste nul",
-    "depuis": "2026-12-15T16:19:24Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aulit42369-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-10-09",
    "succes": [
     {
@@ -447,13 +441,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 5,
-    "jeu": "Invokyr",
-    "titre": "Un plateau , des règles, et deux survivants - INVOKYR [!ttc !commandes]",
-    "depuis": "2026-12-15T20:20:10Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -931,13 +919,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 3,
-    "jeu": "The Sims 4",
-    "titre": "[FR] ~ Sims 4 - Challenge des Festivités- Christmas #3 ~",
-    "depuis": "2026-12-15T19:52:29Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mysti94-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-11",
    "succes": [],
    "jeux": [
@@ -987,13 +969,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 7,
-    "jeu": "Euro Truck Simulator 2",
-    "titre": "Bonsoir,  je fait les traditions de Winterland en livrant des fournitures et des cadeaux festifs  !!!",
-    "depuis": "2026-12-15T19:00:24Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1116,18 +1092,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": {
-    "viewers": 8,
-    "jeu": "ROBLOX",
-    "titre": "[PC] on gere notre foodtruck | ep.01 | !serveur | !discord",
-    "depuis": "2026-12-15T21:19:58Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
     "Skull and Bones",
-    "Grand Theft Auto V"
+    "Grand Theft Auto V",
+    "ROBLOX"
    ],
    "clip": null
   },
@@ -1280,5 +1251,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-15T22:07:41.423Z"
+ "maj": "2026-12-15T23:07:41.133Z"
 }
