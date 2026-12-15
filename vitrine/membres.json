@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2338,
+  "heuresLive30": 2341,
   "followsGagnes30": 633,
   "periode": {
    "du": "2026-11-15",
@@ -24,13 +24,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": {
-    "viewers": 3,
-    "jeu": "Fortnite",
-    "titre": "Fortnite/PS5",
-    "depuis": "2026-12-15T12:59:33Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -213,7 +207,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Just Chatting",
+    "titre": "On Avance sur DDV",
+    "depuis": "2026-12-15T13:52:44Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_brastentv-440x248.jpg"
+   },
    "premierStream": "2026-06-05",
    "succes": [],
    "jeux": [
@@ -499,7 +499,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 10,
+    "jeu": "Drunken Goddess Reflux",
+    "titre": "FR_VT -  L'abus de ce jeux est dangereux pour la santé !!!",
+    "depuis": "2026-12-15T13:15:37Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
+   },
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -618,13 +624,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": {
-    "viewers": 33,
-    "jeu": "Aniimo",
-    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
-    "depuis": "2026-12-15T07:00:26Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -677,7 +677,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 9,
+    "viewers": 7,
     "jeu": "Big Walk",
     "titre": "🔞mets tes baskets et vient te promener avec nous 🥾/ !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-15T12:30:45Z",
@@ -1045,7 +1045,7 @@
   {
    "login": "paygadream",
    "nom": "PaygaDream",
-   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/0e1714d9-2efc-4715-b287-eec51e76d674-profile_image-300x300.png",
+   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/201b4e76-2403-4792-a665-18a149272b71-profile_image-300x300.png",
    "bio": "Bienvenue dans l’univers de PaygaDream ✨Ici, on se retrouve pour des lives cosy, chill et remplis de douceur, dans une ambiance lunaire, magique et bienveillante. On prend le temps, on papote, on rigole, on découvre, on construit, on rêve un peu… parfois beaucoup.",
    "type": "affiliate",
    "staff": false,
@@ -1254,5 +1254,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-15T13:07:41.741Z"
+ "maj": "2026-12-15T14:07:44.287Z"
 }
