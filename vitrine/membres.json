@@ -7,8 +7,8 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2357,
-  "followsGagnes30": 633,
+  "heuresLive30": 2359,
+  "followsGagnes30": 644,
   "periode": {
    "du": "2026-11-15",
    "au": "2026-12-15"
@@ -157,7 +157,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 18,
     "jeu": "VALORANT",
     "titre": "On prend des tetes et on reste nul",
     "depuis": "2026-12-15T16:19:24Z",
@@ -314,7 +314,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 0,
+    "jeu": "Super Kirby Clash",
+    "titre": "⭐️Super Kirby Clash~ On continue l'aventure ! - !réseaux",
+    "depuis": "2026-12-15T19:04:03Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
+   },
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -422,7 +428,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Hela: Of Mice & Magic",
+    "titre": "On continu le jeu de souris avec un rat [@scottellow] et une souris [@indi_la_souris] ! Mais quelle surprise !!!!!",
+    "depuis": "2026-12-15T19:01:51Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galaadours-440x248.jpg"
+   },
    "premierStream": "2023-06-06",
    "succes": [],
    "jeux": [
@@ -933,7 +945,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 15,
+    "viewers": 13,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Et si on commencer les quêtes amitiés du DLC 4 🏴‍☠️🦜 | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-15T17:00:10Z",
@@ -968,7 +980,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Euro Truck Simulator 2",
+    "titre": "Bonsoir,  je fait les traditions de Winterland en livrant des fournitures et des cadeaux festifs  !!!",
+    "depuis": "2026-12-15T19:00:24Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1249,5 +1267,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-15T18:07:46.553Z"
+ "maj": "2026-12-15T19:07:41.139Z"
 }
