@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2353,
+  "heuresLive30": 2357,
   "followsGagnes30": 633,
   "periode": {
    "du": "2026-11-15",
@@ -157,9 +157,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
-    "jeu": "Ashen Swarm",
-    "titre": "On test des jeux",
+    "viewers": 11,
+    "jeu": "VALORANT",
+    "titre": "On prend des tetes et on reste nul",
     "depuis": "2026-12-15T16:19:24Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aulit42369-440x248.jpg"
    },
@@ -500,13 +500,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 15,
-    "jeu": "Drunken Goddess Reflux",
-    "titre": "FR_VT -  L'abus de ce jeux est dangereux pour la santé !!!",
-    "depuis": "2026-12-15T13:15:37Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -939,7 +933,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
+    "viewers": 15,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Et si on commencer les quêtes amitiés du DLC 4 🏴‍☠️🦜 | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-15T17:00:10Z",
@@ -1217,13 +1211,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-07",
-   "live": {
-    "viewers": 23,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "⭐ NOUVELLE MAJ DDV #3 (VDE et quêtes) | !discord !lurk",
-    "depuis": "2026-12-15T15:01:58Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_unoceandedouceur-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1261,5 +1249,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-15T17:07:41.305Z"
+ "maj": "2026-12-15T18:07:46.553Z"
 }
