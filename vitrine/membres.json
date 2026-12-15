@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2364,
+  "heuresLive30": 2371,
   "followsGagnes30": 644,
   "periode": {
    "du": "2026-11-15",
@@ -112,7 +112,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-14",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "OVERDUE",
+    "titre": "🦺 Mardi c'est Survie ! | \"Mourir, c'est considéré comme un abandon de poste ?\"  w/ M'dame @Galyssiane 📋 | ❗cmd ❗rs ❗clip",
+    "depuis": "2026-12-15T20:21:34Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_asakha-440x248.jpg"
+   },
    "premierStream": "2021-12-06",
    "succes": [],
    "jeux": [
@@ -157,7 +163,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 14,
+    "viewers": 9,
     "jeu": "VALORANT",
     "titre": "On prend des tetes et on reste nul",
     "depuis": "2026-12-15T16:19:24Z",
@@ -314,13 +320,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 3,
-    "jeu": "Super Kirby Clash",
-    "titre": "⭐️Super Kirby Clash~ On continue l'aventure ! - !réseaux",
-    "depuis": "2026-12-15T19:04:03Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -334,7 +334,7 @@
     "The Survivalists",
     "Pokémon Quest",
     "Splatoon 3",
-    "My Hero Ultra Rumble"
+    "Super Kirby Clash"
    ],
    "clip": null
   },
@@ -429,7 +429,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 7,
+    "viewers": 8,
     "jeu": "Hela: Of Mice & Magic",
     "titre": "On continu le jeu de souris avec un rat [@scottellow] et une souris [@indi_la_souris] ! Mais quelle surprise !!!!!",
     "depuis": "2026-12-15T19:01:51Z",
@@ -452,7 +452,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "OVERDUE",
+    "titre": "📦 Productivité maximale, espérance de vie minimale | OVERDUE avec @asakha [!ttc !commandes] #overdue #keymailer",
+    "depuis": "2026-12-15T20:20:10Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
+   },
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -513,7 +519,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
+    "viewers": 11,
     "jeu": "Moon Sweepers",
     "titre": "FR_VT -  Chill et relax ce soir !!",
     "depuis": "2026-12-15T19:32:55Z",
@@ -956,13 +962,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 13,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "[FR] Et si on commencer les quêtes amitiés du DLC 4 🏴‍☠️🦜 | Disney Dreamlight Valley | !discord !commandes",
-    "depuis": "2026-12-15T17:00:10Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1279,5 +1279,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-15T20:07:42.651Z"
+ "maj": "2026-12-15T21:08:06.544Z"
 }
