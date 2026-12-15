@@ -7,8 +7,8 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2332,
-  "followsGagnes30": 630,
+  "heuresLive30": 2336,
+  "followsGagnes30": 633,
   "periode": {
    "du": "2026-11-15",
    "au": "2026-12-15"
@@ -467,9 +467,9 @@
    "staff": false,
    "depuis": "2026-10-11",
    "live": {
-    "viewers": 15,
-    "jeu": "Mini Monuments",
-    "titre": "Ce matin on se balade sur des petites découvertes ☕🎮  !commandes",
+    "viewers": 12,
+    "jeu": "Dressmaker (2026)",
+    "titre": "On finit tranquillement sur de la couture, encore une petite heure ! ☕🎮  !commandes",
     "depuis": "2026-12-15T08:35:27Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hagosan-440x248.jpg"
    },
@@ -619,7 +619,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 21,
+    "viewers": 28,
     "jeu": "Aniimo",
     "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
     "depuis": "2026-12-15T07:00:26Z",
@@ -676,13 +676,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 21,
-    "jeu": "FINAL FANTASY XIV ONLINE",
-    "titre": "🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-15T07:53:16Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -703,8 +697,8 @@
    ],
    "jeux": [
     "R.E.P.O.",
-    "Overwatch",
     "FINAL FANTASY XIV ONLINE",
+    "Overwatch",
     "Dead by Daylight",
     "It Takes Two"
    ],
@@ -1024,13 +1018,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 10,
-    "jeu": "The Sims 4",
-    "titre": "THE SIMS 4 [FR] | Live constru : On décors et transforme une maison en vacances de rêve d'hiver 🎄🏠| !discord",
-    "depuis": "2026-12-15T08:00:42Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1260,5 +1248,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-15T11:07:44.778Z"
+ "maj": "2026-12-15T12:07:42.541Z"
 }
