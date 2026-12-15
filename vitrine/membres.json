@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2311,
+  "heuresLive30": 2312,
   "followsGagnes30": 621,
   "periode": {
    "du": "2026-11-15",
@@ -390,13 +390,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": {
-    "viewers": 3,
-    "jeu": "R.E.P.O.",
-    "titre": "REPO tranquil objectif atteindre le niveau quatre",
-    "depuis": "2026-12-14T23:20:05Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1239,5 +1233,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-15T03:07:43.561Z"
+ "maj": "2026-12-15T04:07:40.368Z"
 }
