@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2341,
+  "heuresLive30": 2344,
   "followsGagnes30": 633,
   "periode": {
    "du": "2026-11-15",
@@ -218,7 +218,8 @@
    "succes": [],
    "jeux": [
     "Among Us",
-    "Disney Dreamlight Valley"
+    "Disney Dreamlight Valley",
+    "Just Chatting"
    ],
    "clip": null
   },
@@ -500,7 +501,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 10,
+    "viewers": 11,
     "jeu": "Drunken Goddess Reflux",
     "titre": "FR_VT -  L'abus de ce jeux est dangereux pour la santé !!!",
     "depuis": "2026-12-15T13:15:37Z",
@@ -1216,7 +1217,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-07",
-   "live": null,
+   "live": {
+    "viewers": 7,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "⭐ NOUVELLE MAJ DDV #3 (VDE et quêtes) | !discord !lurk",
+    "depuis": "2026-12-15T15:01:58Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_unoceandedouceur-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1254,5 +1261,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-15T14:07:44.287Z"
+ "maj": "2026-12-15T15:07:42.184Z"
 }
