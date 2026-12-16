@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2328,
+  "heuresLive30": 2330,
   "followsGagnes30": 651,
   "periode": {
    "du": "2026-11-16",
@@ -164,7 +164,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Pave the Universe",
+    "titre": "On aime pas les plantes et l'herbe, c'est TCHAOOOOO",
+    "depuis": "2026-12-16T10:00:30Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aulit42369-440x248.jpg"
+   },
    "premierStream": "2025-10-09",
    "succes": [
     {
@@ -291,7 +297,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 7,
+    "viewers": 6,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27) Coffee and plats !",
     "depuis": "2026-12-16T07:54:44Z",
@@ -406,7 +412,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "R.E.P.O.",
     "titre": "insomnie donc REPO solo. objectif atteindre niveau 5",
     "depuis": "2026-12-16T01:18:49Z",
@@ -1258,5 +1264,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T09:07:42.549Z"
+ "maj": "2026-12-16T10:07:46.389Z"
 }
