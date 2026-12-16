@@ -7,8 +7,8 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2333,
-  "followsGagnes30": 651,
+  "heuresLive30": 2335,
+  "followsGagnes30": 652,
   "periode": {
    "du": "2026-11-16",
    "au": "2026-12-16"
@@ -165,7 +165,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 6,
     "jeu": "Pave the Universe",
     "titre": "On aime pas les plantes et l'herbe, c'est TCHAOOOOO",
     "depuis": "2026-12-16T10:00:30Z",
@@ -405,13 +405,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": {
-    "viewers": 5,
-    "jeu": "R.E.P.O.",
-    "titre": "insomnie donc REPO solo. objectif atteindre niveau 5",
-    "depuis": "2026-12-16T01:18:49Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1027,7 +1021,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "The Sims 4",
+    "titre": "THE SIMS 4 [FR] | Episode 23 : On fait une nouvelle chambre de bébé et on organise le mariage 🏠| !perfectlife !agathe",
+    "depuis": "2026-12-16T12:00:25Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
+   },
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1258,5 +1258,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T11:07:45.563Z"
+ "maj": "2026-12-16T12:07:43.326Z"
 }
