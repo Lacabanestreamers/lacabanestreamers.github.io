@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2351,
+  "heuresLive30": 2359,
   "followsGagnes30": 652,
   "periode": {
    "du": "2026-11-16",
@@ -165,9 +165,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
-    "jeu": "Pave the Universe",
-    "titre": "On aime pas les plantes et l'herbe, c'est TCHAOOOOO",
+    "viewers": 14,
+    "jeu": "Punch The Walls",
+    "titre": "On casse des murs à la main pour s'évader",
     "depuis": "2026-12-16T10:00:30Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aulit42369-440x248.jpg"
    },
@@ -322,7 +322,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Splatoon 3",
+    "titre": "🦑Splatoon 3 ~ MULTI ensemble ! - !CA !réseaux",
+    "depuis": "2026-12-16T15:11:35Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
+   },
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -516,7 +522,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 10,
+    "viewers": 9,
     "jeu": "Aniimo",
     "titre": "FR_VT DROP-  On continu l'aventure Mignon",
     "depuis": "2026-12-16T12:59:10Z",
@@ -579,7 +585,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 19,
+    "viewers": 18,
     "jeu": "BOMBANANA!",
     "titre": "✦ GIVEAWAY ✦ à 14h pour fêter les 440 follows ! Puis ✦ BOMBANANA ✦ avec @lenfileur2perles et M.Krikri | #rushto500follows | !liens !boutique",
     "depuis": "2026-12-16T12:49:47Z",
@@ -589,7 +595,8 @@
    "succes": [],
    "jeux": [
     "Art",
-    "Miniatures & Models"
+    "Miniatures & Models",
+    "BOMBANANA!"
    ],
    "clip": null
   },
@@ -647,9 +654,9 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 10,
-    "jeu": "Just Chatting",
-    "titre": "🌟On papote en attendant le MULTI avec les cops 🌟!rs !discord",
+    "viewers": 9,
+    "jeu": "Whiskers of Yesterday",
+    "titre": "🌟  On découvre Whiskers of Yesterday avec les copines ! 🐾@Justcanaan @littlejblondie !rs !discord",
     "depuis": "2026-12-16T14:46:41Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
    },
@@ -891,7 +898,7 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "Fortnite",
     "titre": "En route vers le top 1 !",
     "depuis": "2026-12-16T14:52:11Z",
@@ -1002,7 +1009,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 4,
     "jeu": "Euro Truck Simulator 2",
     "titre": "Bonjour, allez je reprend la route   !!!",
     "depuis": "2026-12-16T12:36:08Z",
@@ -1051,13 +1058,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 11,
-    "jeu": "The Sims 4",
-    "titre": "THE SIMS 4 [FR] | Episode 23 : On fait une nouvelle chambre de bébé et on organise le mariage 🏠| !perfectlife !agathe",
-    "depuis": "2026-12-16T12:00:25Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1185,7 +1186,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 19,
+    "viewers": 18,
     "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
     "titre": "[OP Lightquest] on range des parfums (again)!",
     "depuis": "2026-12-16T13:03:01Z",
@@ -1294,5 +1295,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T15:07:43.582Z"
+ "maj": "2026-12-16T16:07:45.712Z"
 }
