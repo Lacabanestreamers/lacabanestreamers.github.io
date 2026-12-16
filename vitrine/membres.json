@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2325,
+  "heuresLive30": 2326,
   "followsGagnes30": 651,
   "periode": {
    "du": "2026-11-16",
@@ -291,7 +291,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 3,
+    "viewers": 8,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27) Coffee and plats !",
     "depuis": "2026-12-16T07:54:44Z",
@@ -1258,5 +1258,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T07:58:57.962Z"
+ "maj": "2026-12-16T08:07:41.511Z"
 }
