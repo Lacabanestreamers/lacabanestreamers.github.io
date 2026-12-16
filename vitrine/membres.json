@@ -44,7 +44,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 11,
+    "jeu": "Overwatch",
+    "titre": "✨Un peu OW avec les copain!!! Dans les rire et la bon humeur✨",
+    "depuis": "2026-12-16T18:55:00Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
+   },
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -165,7 +171,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 23,
+    "viewers": 20,
     "jeu": "Punch The Walls",
     "titre": "On casse des murs à la main pour s'évader",
     "depuis": "2026-12-16T10:00:30Z",
@@ -322,13 +328,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 4,
-    "jeu": "Splatoon 3",
-    "titre": "🦑Splatoon 3 ~ MULTI ensemble ! - !CA !réseaux",
-    "depuis": "2026-12-16T15:11:35Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -617,7 +617,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 7,
+    "viewers": 8,
     "jeu": "Grand Theft Auto VI",
     "titre": "🔴LIVE GTA 6 On va quoi aujourd'hui ?....",
     "depuis": "2026-12-16T16:46:54Z",
@@ -854,7 +854,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-25",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Poppy Playtime",
+    "titre": "Poppy PlayTime // On poursuit le chapitre 5...  On fait les 190 follows cette semaine ????  !  !discord !regles !don",
+    "depuis": "2026-12-16T19:02:16Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melpastelplay-440x248.jpg"
+   },
    "premierStream": "2026-03-26",
    "succes": [
     {
@@ -1163,7 +1169,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 19,
+    "viewers": 17,
     "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
     "titre": "[OP Lightquest] on range des parfums (again)!",
     "depuis": "2026-12-16T13:03:01Z",
@@ -1272,5 +1278,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T18:51:42.875Z"
+ "maj": "2026-12-16T19:07:42.211Z"
 }
