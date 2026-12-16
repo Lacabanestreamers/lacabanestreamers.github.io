@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2386,
+  "heuresLive30": 2398,
   "followsGagnes30": 659,
   "periode": {
    "du": "2026-11-16",
@@ -45,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
+    "viewers": 10,
     "jeu": "Overwatch",
     "titre": "✨Un peu OW avec les copain!!! Dans les rire et la bon humeur✨",
     "depuis": "2026-12-16T18:55:00Z",
@@ -171,7 +171,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 17,
+    "viewers": 10,
     "jeu": "Overwatch",
     "titre": "On se fout sur la gueule avec les fous",
     "depuis": "2026-12-16T10:00:30Z",
@@ -303,7 +303,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 1,
+    "viewers": 2,
     "jeu": "Monster Hunter Wilds",
     "titre": "[MH Wilds]On reprends le jeu ?",
     "depuis": "2026-12-16T19:25:34Z",
@@ -335,7 +335,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 3,
+    "viewers": 2,
     "jeu": "Tomodachi Life: Living the Dream",
     "titre": "🌐Tomodachi Life 2 ~ On continue la vie de nos Mii ! - !réseaux",
     "depuis": "2026-12-16T19:13:45Z",
@@ -449,7 +449,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
+    "viewers": 2,
     "jeu": "Two & Two: Agents",
     "titre": "[DEMO] On fait la démo d'un nouveau jeu d'enquête avec @orich4lcos , le pro des énigmes !!!",
     "depuis": "2026-12-16T19:59:52Z",
@@ -460,7 +460,8 @@
    "jeux": [
     "World of Warcraft",
     "Hela: Of Mice & Magic",
-    "Just Chatting"
+    "Just Chatting",
+    "Two & Two: Agents"
    ],
    "clip": {
     "url": "https://www.twitch.tv/galaadours/clip/EntertainingThankfulPorcupineWow-BhdFXBspvYTG1eoO",
@@ -635,7 +636,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 9,
+    "viewers": 8,
     "jeu": "Grand Theft Auto VI",
     "titre": "🔴LIVE GTA 6 On va quoi aujourd'hui ?....",
     "depuis": "2026-12-16T16:46:54Z",
@@ -828,7 +829,7 @@
    "staff": false,
    "depuis": "2026-10-14",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "Just Chatting",
     "titre": "je ne sais pas quoi faire ce soir donc je papote avec vous ! 🍵",
     "depuis": "2026-12-16T19:39:53Z",
@@ -840,7 +841,8 @@
     "Writing & Reading",
     "Co-working & Studying",
     "Petit Planet",
-    "Fortnite"
+    "Fortnite",
+    "Just Chatting"
    ],
    "clip": null
   },
@@ -879,7 +881,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 7,
+    "viewers": 8,
     "jeu": "Poppy Playtime",
     "titre": "Poppy PlayTime // On poursuit le chapitre 5...  On fait les 190 follows cette semaine ????  !  !discord !regles !don",
     "depuis": "2026-12-16T19:02:16Z",
@@ -896,8 +898,8 @@
    "jeux": [
     "Stardew Valley",
     "Poppy Playtime: Chapter 4 - Safe Haven",
-    "MECCHA CHAMELEON",
-    "Poppy Playtime"
+    "Poppy Playtime",
+    "MECCHA CHAMELEON"
    ],
    "clip": {
     "url": "https://www.twitch.tv/melpastelplay/clip/HeadstrongAdventurousDogePlanking-hnf-pmkG-2vOZghb",
@@ -1098,7 +1100,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
+    "viewers": 6,
     "jeu": "World of Warcraft",
     "titre": "On continue les quêtes avec ma démoniste ! En compagnie de @nyxenfox",
     "depuis": "2026-12-16T19:52:32Z",
@@ -1107,7 +1109,8 @@
    "premierStream": "2026-05-02",
    "succes": [],
    "jeux": [
-    "Disney Dreamlight Valley"
+    "Disney Dreamlight Valley",
+    "World of Warcraft"
    ],
    "clip": null
   },
@@ -1149,7 +1152,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Grand Theft Auto V",
+    "titre": "[PC] Sheriff Raven Croc en service | ep.101 | !serveur | !discord",
+    "depuis": "2026-12-16T20:19:40Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1205,7 +1214,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 15,
+    "viewers": 9,
     "jeu": "North Pole Workshop",
     "titre": "[GIVEAWAY] Les lutins de Noël bossent dur! #northpoleworkshop #keymailer",
     "depuis": "2026-12-16T13:03:01Z",
@@ -1249,7 +1258,7 @@
    "staff": false,
    "depuis": "2026-09-28",
    "live": {
-    "viewers": 7,
+    "viewers": 16,
     "jeu": "Cyberpunk 2077",
     "titre": "😈 PROJECT R - Session BETA TEST Cyberpunk RP 😈!projectr !rs !discord",
     "depuis": "2026-12-16T19:50:36Z",
@@ -1320,5 +1329,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T20:07:42.363Z"
+ "maj": "2026-12-16T21:07:50.342Z"
 }
