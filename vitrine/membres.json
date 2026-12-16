@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2335,
+  "heuresLive30": 2337,
   "followsGagnes30": 652,
   "periode": {
    "du": "2026-11-16",
@@ -165,7 +165,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 8,
     "jeu": "Pave the Universe",
     "titre": "On aime pas les plantes et l'herbe, c'est TCHAOOOOO",
     "depuis": "2026-12-16T10:00:30Z",
@@ -184,7 +184,7 @@
     "Once Human",
     "Mithril",
     "7 Days to Die",
-    "Ashen Swarm"
+    "Pave the Universe"
    ],
    "clip": {
     "url": "https://www.twitch.tv/aulit42369/clip/ProductiveAthleticAlbatrossTheTarFu-EjLP5NaWfOvmsvT1",
@@ -381,7 +381,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-09",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "[FR] [DDV] Disney Dreamlight Valley",
+    "depuis": "2026-12-16T12:44:53Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evodp-440x248.jpg"
+   },
    "premierStream": "2024-08-10",
    "succes": [
     {
@@ -515,7 +521,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Aniimo",
+    "titre": "FR_VT DROP-  On continu l'aventure Mignon",
+    "depuis": "2026-12-16T12:59:10Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
+   },
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -572,7 +584,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 13,
+    "jeu": "Art",
+    "titre": "✦ GIVEAWAY ✦ à 14h pour fêter les 440 follows ! Puis ✦ BOMBANANA ✦ avec @lenfileur2perles et M.Krikri | #rushto500follows | !liens !boutique",
+    "depuis": "2026-12-16T12:49:47Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kristal_et_ses_ac-440x248.jpg"
+   },
    "premierStream": "2025-09-19",
    "succes": [],
    "jeux": [
@@ -977,7 +995,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Euro Truck Simulator 2",
+    "titre": "Bonjour, allez je reprend la route   !!!",
+    "depuis": "2026-12-16T12:36:08Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1022,7 +1046,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 6,
+    "viewers": 10,
     "jeu": "The Sims 4",
     "titre": "THE SIMS 4 [FR] | Episode 23 : On fait une nouvelle chambre de bébé et on organise le mariage 🏠| !perfectlife !agathe",
     "depuis": "2026-12-16T12:00:25Z",
@@ -1154,7 +1178,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "ANDALAS: Realms of Eternal Lights",
+    "titre": "Session test! Andalas, ou comment fuir la réalité de la maladie devient une épopée. #andalasroel #keymailer",
+    "depuis": "2026-12-16T13:03:01Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1258,5 +1288,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T12:07:43.326Z"
+ "maj": "2026-12-16T13:07:43.966Z"
 }
