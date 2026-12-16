@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2367,
+  "heuresLive30": 2375,
   "followsGagnes30": 652,
   "periode": {
    "du": "2026-11-16",
@@ -165,7 +165,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 12,
     "jeu": "Punch The Walls",
     "titre": "On casse des murs à la main pour s'évader",
     "depuis": "2026-12-16T10:00:30Z",
@@ -340,8 +340,8 @@
    "jeux": [
     "Minecraft",
     "The Survivalists",
-    "Pokémon Quest",
     "Splatoon 3",
+    "Pokémon Quest",
     "Super Kirby Clash"
    ],
    "clip": null
@@ -522,7 +522,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 11,
+    "viewers": 12,
     "jeu": "Aniimo",
     "titre": "FR_VT DROP-  On continu l'aventure Mignon",
     "depuis": "2026-12-16T12:59:10Z",
@@ -585,8 +585,8 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 12,
-    "jeu": "BOMBANANA!",
+    "viewers": 15,
+    "jeu": "A Little to the Left",
     "titre": "✦ GIVEAWAY ✦ à 14h pour fêter les 440 follows ! Puis ✦ BOMBANANA ✦ avec @lenfileur2perles et M.Krikri | #rushto500follows | !liens !boutique",
     "depuis": "2026-12-16T12:49:47Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kristal_et_ses_ac-440x248.jpg"
@@ -628,7 +628,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 3,
+    "viewers": 8,
     "jeu": "Grand Theft Auto VI",
     "titre": "🔴LIVE GTA 6 On va quoi aujourd'hui ?....",
     "depuis": "2026-12-16T16:46:54Z",
@@ -659,13 +659,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": {
-    "viewers": 13,
-    "jeu": "North Pole Workshop",
-    "titre": "🌟 On découvre North Pole Workshop ! Direction l'atelier du Père Noël 🎁 | @melzebuth_ @littlejblondie !rs !discord",
-    "depuis": "2026-12-16T14:46:41Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -903,13 +897,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": {
-    "viewers": 27,
-    "jeu": "Dead by Daylight",
-    "titre": "En route vers le top 1 !",
-    "depuis": "2026-12-16T14:52:11Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1186,7 +1174,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 25,
+    "viewers": 22,
     "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
     "titre": "[OP Lightquest] on range des parfums (again)!",
     "depuis": "2026-12-16T13:03:01Z",
@@ -1295,5 +1283,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T17:07:43.097Z"
+ "maj": "2026-12-16T18:07:51.319Z"
 }
