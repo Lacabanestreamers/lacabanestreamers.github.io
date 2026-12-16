@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2318,
+  "heuresLive30": 2321,
   "followsGagnes30": 644,
   "periode": {
    "du": "2026-11-16",
@@ -24,13 +24,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": {
-    "viewers": 5,
-    "jeu": "Rocket League",
-    "titre": "Rocket League/PS5",
-    "depuis": "2026-12-16T01:46:12Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -406,7 +400,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "R.E.P.O.",
     "titre": "insomnie donc REPO solo. objectif atteindre niveau 5",
     "depuis": "2026-12-16T01:18:49Z",
@@ -614,13 +608,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 2,
-    "jeu": "Grand Theft Auto VI",
-    "titre": "🔴LIVE GTA 6 On braque et on revend ensuite ?....",
-    "depuis": "2026-12-16T00:52:52Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -1264,5 +1252,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T03:07:41.311Z"
+ "maj": "2026-12-16T04:07:41.014Z"
 }
