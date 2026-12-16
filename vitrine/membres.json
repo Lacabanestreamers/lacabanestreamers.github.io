@@ -7,11 +7,11 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2324,
-  "followsGagnes30": 644,
+  "heuresLive30": 2325,
+  "followsGagnes30": 651,
   "periode": {
    "du": "2026-11-16",
-   "au": "2026-12-15"
+   "au": "2026-12-16"
   }
  },
  "agenda": [],
@@ -148,10 +148,10 @@
     }
    ],
    "jeux": [
-    "Slay the Spire II",
-    "The Red Strings Club",
     "Cat Mail Co.",
     "Outbound",
+    "Slay the Spire II",
+    "The Red Strings Club",
     "Petit Planet"
    ],
    "clip": null
@@ -177,8 +177,8 @@
     "VALORANT",
     "Once Human",
     "Mithril",
-    "Dice Hoarder",
-    "7 Days to Die"
+    "7 Days to Die",
+    "Ashen Swarm"
    ],
    "clip": {
     "url": "https://www.twitch.tv/aulit42369/clip/ProductiveAthleticAlbatrossTheTarFu-EjLP5NaWfOvmsvT1",
@@ -290,7 +290,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27) Coffee and plats !",
+    "depuis": "2026-12-16T07:54:44Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -673,8 +679,8 @@
     "We Were Here Tomorrow",
     "Little Nightmares III",
     "Dead Space 3",
-    "Little Nightmares II",
-    "Games + Demos"
+    "Games + Demos",
+    "Disney Dreamlight Valley"
    ],
    "clip": null
   },
@@ -826,9 +832,9 @@
    "jeux": [
     "Slime Rancher 2",
     "Dungeon of the Endless",
-    "Slime Rancher",
     "Curious Expedition",
-    "Planet Crafter"
+    "Planet Crafter",
+    "Besiege"
    ],
    "clip": null
   },
@@ -1252,5 +1258,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T07:07:44.126Z"
+ "maj": "2026-12-16T07:58:57.962Z"
 }
