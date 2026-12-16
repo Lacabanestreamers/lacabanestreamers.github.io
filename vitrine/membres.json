@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2330,
+  "heuresLive30": 2333,
   "followsGagnes30": 651,
   "periode": {
    "du": "2026-11-16",
@@ -165,7 +165,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
+    "viewers": 10,
     "jeu": "Pave the Universe",
     "titre": "On aime pas les plantes et l'herbe, c'est TCHAOOOOO",
     "depuis": "2026-12-16T10:00:30Z",
@@ -296,13 +296,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 6,
-    "jeu": "Warframe",
-    "titre": "[Warframe](MR27) Coffee and plats !",
-    "depuis": "2026-12-16T07:54:44Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -1264,5 +1258,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T10:07:46.389Z"
+ "maj": "2026-12-16T11:07:45.563Z"
 }
