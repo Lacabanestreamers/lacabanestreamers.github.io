@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2326,
+  "heuresLive30": 2328,
   "followsGagnes30": 651,
   "periode": {
    "du": "2026-11-16",
@@ -291,7 +291,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 8,
+    "viewers": 7,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27) Coffee and plats !",
     "depuis": "2026-12-16T07:54:44Z",
@@ -406,7 +406,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "R.E.P.O.",
     "titre": "insomnie donc REPO solo. objectif atteindre niveau 5",
     "depuis": "2026-12-16T01:18:49Z",
@@ -1258,5 +1258,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T08:07:41.511Z"
+ "maj": "2026-12-16T09:07:42.549Z"
 }
