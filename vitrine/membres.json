@@ -7,8 +7,8 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2375,
-  "followsGagnes30": 652,
+  "heuresLive30": 2381,
+  "followsGagnes30": 659,
   "periode": {
    "du": "2026-11-16",
    "au": "2026-12-16"
@@ -165,7 +165,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 12,
+    "viewers": 23,
     "jeu": "Punch The Walls",
     "titre": "On casse des murs à la main pour s'évader",
     "depuis": "2026-12-16T10:00:30Z",
@@ -323,7 +323,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "Splatoon 3",
     "titre": "🦑Splatoon 3 ~ MULTI ensemble ! - !CA !réseaux",
     "depuis": "2026-12-16T15:11:35Z",
@@ -521,13 +521,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 12,
-    "jeu": "Aniimo",
-    "titre": "FR_VT DROP-  On continu l'aventure Mignon",
-    "depuis": "2026-12-16T12:59:10Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -584,19 +578,14 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 15,
-    "jeu": "A Little to the Left",
-    "titre": "✦ GIVEAWAY ✦ à 14h pour fêter les 440 follows ! Puis ✦ BOMBANANA ✦ avec @lenfileur2perles et M.Krikri | #rushto500follows | !liens !boutique",
-    "depuis": "2026-12-16T12:49:47Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kristal_et_ses_ac-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-19",
    "succes": [],
    "jeux": [
     "Art",
     "Miniatures & Models",
-    "BOMBANANA!"
+    "BOMBANANA!",
+    "A Little to the Left"
    ],
    "clip": null
   },
@@ -628,7 +617,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 8,
+    "viewers": 7,
     "jeu": "Grand Theft Auto VI",
     "titre": "🔴LIVE GTA 6 On va quoi aujourd'hui ?....",
     "depuis": "2026-12-16T16:46:54Z",
@@ -1174,7 +1163,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 22,
+    "viewers": 19,
     "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
     "titre": "[OP Lightquest] on range des parfums (again)!",
     "depuis": "2026-12-16T13:03:01Z",
@@ -1283,5 +1272,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T18:07:51.319Z"
+ "maj": "2026-12-16T18:51:42.875Z"
 }
