@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2313,
+  "heuresLive30": 2315,
   "followsGagnes30": 644,
   "periode": {
    "du": "2026-11-16",
@@ -25,18 +25,18 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 5,
-    "jeu": "Games + Demos",
-    "titre": "Uncharted collection/PS4",
-    "depuis": "2026-12-16T00:11:03Z",
+    "viewers": 8,
+    "jeu": "Rocket League",
+    "titre": "Rocket League/PS5",
+    "depuis": "2026-12-16T01:46:12Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
    },
    "premierStream": null,
    "succes": [],
    "jeux": [
     "Rocket League",
-    "God of War III: Remastered",
     "Games + Demos",
+    "God of War III: Remastered",
     "Fortnite",
     "Uncharted: Drake's Fortune"
    ],
@@ -127,7 +127,14 @@
     "Demonologist",
     "OVERDUE"
    ],
-   "clip": null
+   "clip": {
+    "url": "https://www.twitch.tv/asakha/clip/CalmHappyDiscKevinTurtle-wFN_cuRuji6fTWNx",
+    "titre": "🎲 Mardi c'est Survie ! | La taverne organise une soirée jeux. Mauvaise idée w/ M'dame @Galyssiane \ud83d",
+    "vues": 1,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/dd4a4abd-7de7-4f87-9011-743953bd69b1/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-15",
+    "duree": 30
+   }
   },
   {
    "login": "asalie",
@@ -261,7 +268,7 @@
    "clip": {
     "url": "https://www.twitch.tv/chezelodie/clip/AcceptableKitschyToothCoolCat-WWhP79Jec8U03fSD",
     "titre": "WzBot CLIP | 🔪 L'imposteur est parmi nous... et c'est sûrement pas moi 😇 (by calo_vt)",
-    "vues": 10,
+    "vues": 11,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c4674054-42dc-434c-8ecb-9c126ccaaee0/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-12",
     "duree": 60
@@ -398,7 +405,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "R.E.P.O.",
+    "titre": "insomnie donc REPO solo. objectif atteindre niveau 5",
+    "depuis": "2026-12-16T01:18:49Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -431,7 +444,14 @@
     "Hela: Of Mice & Magic",
     "Just Chatting"
    ],
-   "clip": null
+   "clip": {
+    "url": "https://www.twitch.tv/galaadours/clip/EntertainingThankfulPorcupineWow-BhdFXBspvYTG1eoO",
+    "titre": "indi pete un boulon",
+    "vues": 2,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ac97abc8-4f1f-411d-9fbc-06c3ef37a3b7/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-15",
+    "duree": 41
+   }
   },
   {
    "login": "galyssiane",
@@ -460,7 +480,7 @@
    "clip": {
     "url": "https://www.twitch.tv/galyssiane/clip/KawaiiLitigiousDaikonPunchTrees-EYqAT0x6RUyf1SpX",
     "titre": "WzBot CLIP | PEAK, quatre cerveaux, zéro coordination et beaucoup trop de confiance: L' (by galyssia",
-    "vues": 5,
+    "vues": 6,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d984df23-8341-43a6-8724-90595fa1cccf/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-10",
     "duree": 60
@@ -487,7 +507,7 @@
    "clip": {
     "url": "https://www.twitch.tv/hagosan/clip/SparklingProudGarbageSeemsGood-mPDjBOJ1u3W1Sa9x",
     "titre": "C'est bon vu l'efficacité de l'IA on est safe (by aulit42369)",
-    "vues": 3,
+    "vues": 4,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/23fb858d-ca73-4bed-852b-231f0472d815/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-11",
     "duree": 31
@@ -528,12 +548,12 @@
     "Fortnite"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/hyroshimaeu/clip/PlausibleBumblingChowderTwitchRaid-b2g5GaYBVA_BG-BQ",
-    "titre": "le sapin valheim",
-    "vues": 3,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5ee71605-6c13-4855-86cf-b74b9957e56f/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-08",
-    "duree": 31
+    "url": "https://www.twitch.tv/hyroshimaeu/clip/ImpartialCallousBulgogiShazBotstix-ri9EYrkMq7sGrpHi",
+    "titre": "le dernier 1vs1 it's fun x)",
+    "vues": 2,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5b802647-c035-46e8-854a-761e4567f67c/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-11",
+    "duree": 60
    }
   },
   {
@@ -595,7 +615,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 3,
+    "viewers": 2,
     "jeu": "Grand Theft Auto VI",
     "titre": "🔴LIVE GTA 6 On braque et on revend ensuite ?....",
     "depuis": "2026-12-16T00:52:52Z",
@@ -613,8 +633,8 @@
     "VALORANT",
     "Grand Theft Auto VI",
     "Games + Demos",
-    "Fortnite",
-    "God of War Ragnarök"
+    "God of War Ragnarök",
+    "Atlas Fallen"
    ],
    "clip": null
   },
@@ -705,11 +725,11 @@
     "It Takes Two"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/lilyth_minerva/clip/KnottyCovertWitchBIRB-izscW-17AIzjPh_g",
-    "titre": "WzBot CLIP | 🔞[⛄Badge de noël⛄] Entre papote et éclat de fun!!  / !discord !cli (by floryen44ttv)",
-    "vues": 9,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/711c8bf1-4cd9-45ff-919b-3d17b77e28cd/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-08",
+    "url": "https://www.twitch.tv/lilyth_minerva/clip/KindDeliciousPhoneANELE-hjbNSPKcoMXPdnQS",
+    "titre": "WzBot CLIP | 🔞mets tes baskets et vient te promener avec nous 🥾/ !discord !clip !k (by nanoubanano",
+    "vues": 8,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a5602090-0636-47e9-a186-647af8b8b76c/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-15",
     "duree": 60
    }
   },
@@ -848,12 +868,12 @@
     "Poppy Playtime"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/melpastelplay/clip/GoodFancyPepperoniBibleThump-W38xdKqWaTpUl3FV",
-    "titre": "bon anniversaire !!!!!",
+    "url": "https://www.twitch.tv/melpastelplay/clip/HeadstrongAdventurousDogePlanking-hnf-pmkG-2vOZghb",
+    "titre": "bouh",
     "vues": 5,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/23b04671-1185-4db2-a3b9-0cd456a61981/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/255c6fb3-d809-4038-89cf-7a3dbbec9586/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-12",
-    "duree": 48
+    "duree": 60
    }
   },
   {
@@ -955,7 +975,7 @@
    "clip": {
     "url": "https://www.twitch.tv/nabelle_/clip/AmusedGoodWalrusMcaT-loXIkyozVEzRlWB4",
     "titre": "Le coin coin de Vanille !",
-    "vues": 10,
+    "vues": 14,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0266f8c6-aeb1-4fb5-be20-19ffc4498a29/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-11",
     "duree": 55
@@ -1003,14 +1023,7 @@
     "CRACK",
     "Scentkeeper: Tidy Up the Perfume Archive!"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/oko_san_/clip/LazyInexpensiveDumplingsNinjaGrumpy-QTYghMIpY8u0d6Vc",
-    "titre": "WzBot CLIP | [OP LightQuest] SNCF Service National des Créatures Fantastiques - Ici nos (by chezelod",
-    "vues": 8,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ad45a8de-4e32-4fe0-86f6-55bd6550bccb/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-08",
-    "duree": 60
-   }
+   "clip": null
   },
   {
    "login": "p_xline_",
@@ -1251,5 +1264,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T01:07:42.145Z"
+ "maj": "2026-12-16T02:08:02.730Z"
 }
