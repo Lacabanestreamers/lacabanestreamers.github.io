@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2359,
+  "heuresLive30": 2367,
   "followsGagnes30": 652,
   "periode": {
    "du": "2026-11-16",
@@ -165,7 +165,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 14,
+    "viewers": 11,
     "jeu": "Punch The Walls",
     "titre": "On casse des murs à la main pour s'évader",
     "depuis": "2026-12-16T10:00:30Z",
@@ -522,7 +522,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
+    "viewers": 11,
     "jeu": "Aniimo",
     "titre": "FR_VT DROP-  On continu l'aventure Mignon",
     "depuis": "2026-12-16T12:59:10Z",
@@ -585,7 +585,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 18,
+    "viewers": 12,
     "jeu": "BOMBANANA!",
     "titre": "✦ GIVEAWAY ✦ à 14h pour fêter les 440 follows ! Puis ✦ BOMBANANA ✦ avec @lenfileur2perles et M.Krikri | #rushto500follows | !liens !boutique",
     "depuis": "2026-12-16T12:49:47Z",
@@ -627,7 +627,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Grand Theft Auto VI",
+    "titre": "🔴LIVE GTA 6 On va quoi aujourd'hui ?....",
+    "depuis": "2026-12-16T16:46:54Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -654,9 +660,9 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 9,
-    "jeu": "Whiskers of Yesterday",
-    "titre": "🌟  On découvre Whiskers of Yesterday avec les copines ! 🐾@Justcanaan @littlejblondie !rs !discord",
+    "viewers": 13,
+    "jeu": "North Pole Workshop",
+    "titre": "🌟 On découvre North Pole Workshop ! Direction l'atelier du Père Noël 🎁 | @melzebuth_ @littlejblondie !rs !discord",
     "depuis": "2026-12-16T14:46:41Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
    },
@@ -898,8 +904,8 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 4,
-    "jeu": "Fortnite",
+    "viewers": 27,
+    "jeu": "Dead by Daylight",
     "titre": "En route vers le top 1 !",
     "depuis": "2026-12-16T14:52:11Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
@@ -1008,13 +1014,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 4,
-    "jeu": "Euro Truck Simulator 2",
-    "titre": "Bonjour, allez je reprend la route   !!!",
-    "depuis": "2026-12-16T12:36:08Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1186,7 +1186,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 18,
+    "viewers": 25,
     "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
     "titre": "[OP Lightquest] on range des parfums (again)!",
     "depuis": "2026-12-16T13:03:01Z",
@@ -1295,5 +1295,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T16:07:45.712Z"
+ "maj": "2026-12-16T17:07:43.097Z"
 }
