@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2315,
+  "heuresLive30": 2318,
   "followsGagnes30": 644,
   "periode": {
    "du": "2026-11-16",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 8,
+    "viewers": 5,
     "jeu": "Rocket League",
     "titre": "Rocket League/PS5",
     "depuis": "2026-12-16T01:46:12Z",
@@ -421,8 +421,8 @@
     }
    ],
    "jeux": [
-    "Overwatch",
     "R.E.P.O.",
+    "Overwatch",
     "Among Us",
     "skribbl.io"
    ],
@@ -1264,5 +1264,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T02:08:02.730Z"
+ "maj": "2026-12-16T03:07:41.311Z"
 }
