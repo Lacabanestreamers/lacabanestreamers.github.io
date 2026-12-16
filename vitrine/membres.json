@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2337,
+  "heuresLive30": 2344,
   "followsGagnes30": 652,
   "periode": {
    "du": "2026-11-16",
@@ -522,7 +522,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 5,
+    "viewers": 7,
     "jeu": "Aniimo",
     "titre": "FR_VT DROP-  On continu l'aventure Mignon",
     "depuis": "2026-12-16T12:59:10Z",
@@ -585,7 +585,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 13,
+    "viewers": 17,
     "jeu": "Art",
     "titre": "✦ GIVEAWAY ✦ à 14h pour fêter les 440 follows ! Puis ✦ BOMBANANA ✦ avec @lenfileur2perles et M.Krikri | #rushto500follows | !liens !boutique",
     "depuis": "2026-12-16T12:49:47Z",
@@ -1046,7 +1046,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 10,
+    "viewers": 11,
     "jeu": "The Sims 4",
     "titre": "THE SIMS 4 [FR] | Episode 23 : On fait une nouvelle chambre de bébé et on organise le mariage 🏠| !perfectlife !agathe",
     "depuis": "2026-12-16T12:00:25Z",
@@ -1179,7 +1179,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 3,
+    "viewers": 10,
     "jeu": "ANDALAS: Realms of Eternal Lights",
     "titre": "Session test! Andalas, ou comment fuir la réalité de la maladie devient une épopée. #andalasroel #keymailer",
     "depuis": "2026-12-16T13:03:01Z",
@@ -1288,5 +1288,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T13:07:43.966Z"
+ "maj": "2026-12-16T14:07:41.405Z"
 }
