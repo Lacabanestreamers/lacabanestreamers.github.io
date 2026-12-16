@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2381,
+  "heuresLive30": 2386,
   "followsGagnes30": 659,
   "periode": {
    "du": "2026-11-16",
@@ -45,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 13,
     "jeu": "Overwatch",
     "titre": "✨Un peu OW avec les copain!!! Dans les rire et la bon humeur✨",
     "depuis": "2026-12-16T18:55:00Z",
@@ -171,9 +171,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 20,
-    "jeu": "Punch The Walls",
-    "titre": "On casse des murs à la main pour s'évader",
+    "viewers": 17,
+    "jeu": "Overwatch",
+    "titre": "On se fout sur la gueule avec les fous",
     "depuis": "2026-12-16T10:00:30Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aulit42369-440x248.jpg"
    },
@@ -302,7 +302,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Monster Hunter Wilds",
+    "titre": "[MH Wilds]On reprends le jeu ?",
+    "depuis": "2026-12-16T19:25:34Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -328,7 +334,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Tomodachi Life: Living the Dream",
+    "titre": "🌐Tomodachi Life 2 ~ On continue la vie de nos Mii ! - !réseaux",
+    "depuis": "2026-12-16T19:13:45Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
+   },
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -436,7 +448,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Two & Two: Agents",
+    "titre": "[DEMO] On fait la démo d'un nouveau jeu d'enquête avec @orich4lcos , le pro des énigmes !!!",
+    "depuis": "2026-12-16T19:59:52Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galaadours-440x248.jpg"
+   },
    "premierStream": "2023-06-06",
    "succes": [],
    "jeux": [
@@ -617,7 +635,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 8,
+    "viewers": 9,
     "jeu": "Grand Theft Auto VI",
     "titre": "🔴LIVE GTA 6 On va quoi aujourd'hui ?....",
     "depuis": "2026-12-16T16:46:54Z",
@@ -632,8 +650,8 @@
     }
    ],
    "jeux": [
-    "VALORANT",
     "Grand Theft Auto VI",
+    "VALORANT",
     "Games + Demos",
     "God of War Ragnarök",
     "Atlas Fallen"
@@ -809,7 +827,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-14",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Just Chatting",
+    "titre": "je ne sais pas quoi faire ce soir donc je papote avec vous ! 🍵",
+    "depuis": "2026-12-16T19:39:53Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mandouee-440x248.jpg"
+   },
    "premierStream": "2024-10-23",
    "succes": [],
    "jeux": [
@@ -855,7 +879,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 5,
+    "viewers": 7,
     "jeu": "Poppy Playtime",
     "titre": "Poppy PlayTime // On poursuit le chapitre 5...  On fait les 190 follows cette semaine ????  !  !discord !regles !don",
     "depuis": "2026-12-16T19:02:16Z",
@@ -997,7 +1021,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "World of Warcraft",
+    "titre": "Bonsoir, je reprend l'aventure avec paygadream en démos   !!!",
+    "depuis": "2026-12-16T19:54:47Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1067,7 +1097,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "World of Warcraft",
+    "titre": "On continue les quêtes avec ma démoniste ! En compagnie de @nyxenfox",
+    "depuis": "2026-12-16T19:52:32Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_paygadream-440x248.jpg"
+   },
    "premierStream": "2026-05-02",
    "succes": [],
    "jeux": [
@@ -1169,9 +1205,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 17,
-    "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
-    "titre": "[OP Lightquest] on range des parfums (again)!",
+    "viewers": 15,
+    "jeu": "North Pole Workshop",
+    "titre": "[GIVEAWAY] Les lutins de Noël bossent dur! #northpoleworkshop #keymailer",
     "depuis": "2026-12-16T13:03:01Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1212,7 +1248,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-28",
-   "live": null,
+   "live": {
+    "viewers": 7,
+    "jeu": "Cyberpunk 2077",
+    "titre": "😈 PROJECT R - Session BETA TEST Cyberpunk RP 😈!projectr !rs !discord",
+    "depuis": "2026-12-16T19:50:36Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tata_gazouille-440x248.jpg"
+   },
    "premierStream": "2025-01-19",
    "succes": [
     {
@@ -1278,5 +1320,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T19:07:42.211Z"
+ "maj": "2026-12-16T20:07:42.363Z"
 }
