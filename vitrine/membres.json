@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2310,
+  "heuresLive30": 2312,
   "followsGagnes30": 644,
   "periode": {
    "du": "2026-11-16",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 1,
+    "viewers": 5,
     "jeu": "God of War III: Remastered",
     "titre": "God of War Remastered/PS4",
     "depuis": "2026-12-15T23:03:37Z",
@@ -501,13 +501,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 9,
-    "jeu": "Moon Sweepers",
-    "titre": "FR_VT -  Chill et relax ce soir !!",
-    "depuis": "2026-12-15T19:32:55Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -1251,5 +1245,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-15T23:07:41.133Z"
+ "maj": "2026-12-16T00:07:40.778Z"
 }
