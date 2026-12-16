@@ -7,10 +7,10 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2411,
-  "followsGagnes30": 659,
+  "heuresLive30": 2334,
+  "followsGagnes30": 615,
   "periode": {
-   "du": "2026-11-16",
+   "du": "2026-11-17",
    "au": "2026-12-16"
   }
  },
@@ -45,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 9,
+    "viewers": 7,
     "jeu": "Overwatch",
     "titre": "✨Un peu OW avec les copain!!! Dans les rire et la bon humeur✨",
     "depuis": "2026-12-16T18:55:00Z",
@@ -171,7 +171,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 9,
     "jeu": "Overwatch",
     "titre": "On se fout sur la gueule avec les fous",
     "depuis": "2026-12-16T10:00:30Z",
@@ -436,20 +436,15 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 8,
-    "jeu": "Koshmar: The Last Reverie",
-    "titre": "[PLAYTEST] On test KOSHMAR !",
-    "depuis": "2026-12-16T19:59:52Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galaadours-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-06-06",
    "succes": [],
    "jeux": [
     "World of Warcraft",
     "Hela: Of Mice & Magic",
     "Just Chatting",
-    "Two & Two: Agents"
+    "Two & Two: Agents",
+    "Koshmar: The Last Reverie"
    ],
    "clip": {
     "url": "https://www.twitch.tv/galaadours/clip/EntertainingThankfulPorcupineWow-BhdFXBspvYTG1eoO",
@@ -1116,13 +1111,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": {
-    "viewers": 6,
-    "jeu": "Grand Theft Auto V",
-    "titre": "[PC] Sheriff Raven Croc en service | ep.101 | !serveur | !discord",
-    "depuis": "2026-12-16T20:19:40Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1178,9 +1167,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 12,
-    "jeu": "North Pole Workshop",
-    "titre": "[GIVEAWAY] Les lutins de Noël bossent dur! #northpoleworkshop #keymailer",
+    "viewers": 9,
+    "jeu": "Petit Planet",
+    "titre": "On finit sur Petit Planet",
     "depuis": "2026-12-16T13:03:01Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1221,13 +1210,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-28",
-   "live": {
-    "viewers": 16,
-    "jeu": "Cyberpunk 2077",
-    "titre": "😈 PROJECT R - Session BETA TEST Cyberpunk RP 😈!projectr !rs !discord",
-    "depuis": "2026-12-16T19:50:36Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tata_gazouille-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-19",
    "succes": [
     {
@@ -1293,5 +1276,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T22:07:40.477Z"
+ "maj": "2026-12-16T23:07:42.195Z"
 }
