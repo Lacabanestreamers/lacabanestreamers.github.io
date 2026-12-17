@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2355,
+  "heuresLive30": 2360,
   "followsGagnes30": 625,
   "periode": {
    "du": "2026-11-17",
@@ -96,7 +96,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-03",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "theHunter: Call of the Wild",
+    "titre": "the hunter new map, LA SUITE ! vive le TEXAS pt21",
+    "depuis": "2026-12-17T10:00:48Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_angels_mch-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -290,13 +296,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 1,
-    "jeu": "Path of Exile 2",
-    "titre": "[Path of Exile 2] On tente le boss de fin de l'histoire !",
-    "depuis": "2026-12-17T07:56:24Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -497,7 +497,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-11",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "Cyberpunk 2077",
+    "titre": "🔞 Petit à petit... le V se fait une place à Night City 🦾👾  !commandes",
+    "depuis": "2026-12-17T09:29:53Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hagosan-440x248.jpg"
+   },
    "premierStream": "2023-07-10",
    "succes": [],
    "jeux": [
@@ -646,9 +652,9 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 56,
-    "jeu": "Petit Planet",
-    "titre": "🌙 DROP 🌟 | On continue notre aventure sur Petit Planet ! 🪐 | Farm, déco & exploration ✨ | !rs !discord",
+    "viewers": 45,
+    "jeu": "Aniimo",
+    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
     "depuis": "2026-12-17T06:55:20Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
    },
@@ -858,7 +864,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 7,
+    "viewers": 9,
     "jeu": "Stardew Valley",
     "titre": "Stardew Valley //Ne serait-ce pas la dragueuse folle de retour ??? ...  On fait les 190 follows pour fêter nowel ?   !discord !regles !don",
     "depuis": "2026-12-17T07:53:11Z",
@@ -1001,7 +1007,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 2,
     "jeu": "World of Warcraft",
     "titre": "Bonjour, petit live matinal !!!",
     "depuis": "2026-12-17T07:54:13Z",
@@ -1245,7 +1251,7 @@
    "staff": false,
    "depuis": "2026-11-07",
    "live": {
-    "viewers": 10,
+    "viewers": 13,
     "jeu": "Disney Dreamlight Valley",
     "titre": "⭐ NOUVELLE MAJ DDV #4 (VDE et quêtes) | !discord !lurk",
     "depuis": "2026-12-17T08:05:18Z",
@@ -1288,5 +1294,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-17T09:07:41.580Z"
+ "maj": "2026-12-17T10:07:46.868Z"
 }
