@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2372,
+  "heuresLive30": 2374,
   "followsGagnes30": 628,
   "periode": {
    "du": "2026-11-17",
@@ -96,13 +96,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-03",
-   "live": {
-    "viewers": 4,
-    "jeu": "theHunter: Call of the Wild",
-    "titre": "the hunter new map, LA SUITE ! vive le TEXAS pt21",
-    "depuis": "2026-12-17T10:00:48Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_angels_mch-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -497,13 +491,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-11",
-   "live": {
-    "viewers": 14,
-    "jeu": "Cyberpunk 2077",
-    "titre": "🔞 Petit à petit... le V se fait une place à Night City 🦾👾  !commandes",
-    "depuis": "2026-12-17T09:29:53Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hagosan-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-07-10",
    "succes": [],
    "jeux": [
@@ -1270,5 +1258,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-17T13:07:42.446Z"
+ "maj": "2026-12-17T14:07:48.686Z"
 }
