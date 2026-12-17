@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2369,
+  "heuresLive30": 2372,
   "followsGagnes30": 628,
   "periode": {
    "du": "2026-11-17",
@@ -498,7 +498,7 @@
    "staff": false,
    "depuis": "2026-10-11",
    "live": {
-    "viewers": 11,
+    "viewers": 14,
     "jeu": "Cyberpunk 2077",
     "titre": "🔞 Petit à petit... le V se fait une place à Night City 🦾👾  !commandes",
     "depuis": "2026-12-17T09:29:53Z",
@@ -651,13 +651,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": {
-    "viewers": 42,
-    "jeu": "Aniimo",
-    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
-    "depuis": "2026-12-17T06:55:20Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1276,5 +1270,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-17T12:07:45.828Z"
+ "maj": "2026-12-17T13:07:42.446Z"
 }
