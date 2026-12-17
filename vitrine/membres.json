@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2379,
+  "heuresLive30": 2383,
   "followsGagnes30": 631,
   "periode": {
    "du": "2026-11-17",
@@ -317,7 +317,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 4,
+    "viewers": 2,
     "jeu": "The Survivalists",
     "titre": "🏝The Survivalists ~ On continue la survie ! - !réseaux",
     "depuis": "2026-12-17T18:15:53Z",
@@ -779,7 +779,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Sons of the Forest",
+    "titre": "On va s'en sortir un jour de ces QQ ? Ft @sahaku__ !lurk !discord",
+    "depuis": "2026-12-17T19:30:06Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lylu_live-440x248.jpg"
+   },
    "premierStream": "2025-10-29",
    "succes": [],
    "jeux": [
@@ -959,7 +965,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 14,
+    "viewers": 15,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Nouvel événement, Dreamsnap, Festival Volant & VDE ❄️🎄 | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-17T17:01:34Z",
@@ -1065,7 +1071,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 5,
+    "viewers": 6,
     "jeu": "The Sims 4",
     "titre": "On se retrouve sur ma partie chill avec Romy et sa famille !",
     "depuis": "2026-12-17T18:44:25Z",
@@ -1075,7 +1081,8 @@
    "succes": [],
    "jeux": [
     "Disney Dreamlight Valley",
-    "World of Warcraft"
+    "World of Warcraft",
+    "The Sims 4"
    ],
    "clip": null
   },
@@ -1173,7 +1180,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 4,
+    "viewers": 11,
     "jeu": "Petit Planet",
     "titre": "Petit Planet avant l'OP multi à 22h",
     "depuis": "2026-12-17T18:49:52Z",
@@ -1282,5 +1289,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-17T19:07:43.507Z"
+ "maj": "2026-12-17T19:40:31.447Z"
 }
