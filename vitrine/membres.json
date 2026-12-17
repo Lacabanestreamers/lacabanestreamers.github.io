@@ -4,10 +4,10 @@
  "texte": "Une communauté d'entraide et de motivation entre streamers. Viens découvrir nos membres et passe leur dire bonjour en live !",
  "lienDiscord": "",
  "chiffres": {
-  "membres": 51,
-  "affilies": 47,
-  "nouveaux30": 7,
-  "heuresLive30": 2383,
+  "membres": 52,
+  "affilies": 48,
+  "nouveaux30": 8,
+  "heuresLive30": 2384,
   "followsGagnes30": 631,
   "periode": {
    "du": "2026-11-17",
@@ -524,7 +524,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Drunken Goddess Reflux",
+    "titre": "FR_VT-  On passe la soirée avec notre démone favorite !!!",
+    "depuis": "2026-12-17T19:40:48Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
+   },
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -780,7 +786,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 5,
+    "viewers": 3,
     "jeu": "Sons of the Forest",
     "titre": "On va s'en sortir un jour de ces QQ ? Ft @sahaku__ !lurk !discord",
     "depuis": "2026-12-17T19:30:06Z",
@@ -847,6 +853,20 @@
     "Planet Crafter",
     "Besiege"
    ],
+   "clip": null
+  },
+  {
+   "login": "melanisounours",
+   "nom": "Melanisounours",
+   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/52fa9491-92f0-462f-a05a-3c191178e140-profile_image-300x300.jpeg",
+   "bio": "COSY GAMING - Un bisounours en vadrouille. Je dirais même plus, un Pandarounours ! 🌈✨️💞Ici, c'est un safe space où t'as le droit de rêver et de dire n'importe quoi tant qu'on se marre bien ! 🤪Disney Dreamlight Valley, Coral Island, Palia, Fae Farm... Let's chill and have fun together ! 🤗✨️",
+   "type": "affiliate",
+   "staff": false,
+   "depuis": "2026-12-17",
+   "live": null,
+   "premierStream": null,
+   "succes": [],
+   "jeux": [],
    "clip": null
   },
   {
@@ -1071,7 +1091,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 6,
+    "viewers": 7,
     "jeu": "The Sims 4",
     "titre": "On se retrouve sur ma partie chill avec Romy et sa famille !",
     "depuis": "2026-12-17T18:44:25Z",
@@ -1180,7 +1200,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 11,
+    "viewers": 12,
     "jeu": "Petit Planet",
     "titre": "Petit Planet avant l'OP multi à 22h",
     "depuis": "2026-12-17T18:49:52Z",
@@ -1289,5 +1309,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-17T19:40:31.447Z"
+ "maj": "2026-12-17T19:42:44.364Z"
 }
