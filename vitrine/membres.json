@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2346,
+  "heuresLive30": 2347,
   "followsGagnes30": 615,
   "periode": {
    "du": "2026-11-17",
@@ -400,7 +400,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "R.E.P.O.",
     "titre": "insomnie donc REPO solo (encore :P). objectif atteindre niveau 6",
     "depuis": "2026-12-17T00:06:48Z",
@@ -1265,5 +1265,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-17T04:07:41.899Z"
+ "maj": "2026-12-17T05:07:42.790Z"
 }
