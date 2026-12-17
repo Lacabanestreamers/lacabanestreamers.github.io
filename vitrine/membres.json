@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2374,
+  "heuresLive30": 2376,
   "followsGagnes30": 628,
   "periode": {
    "du": "2026-11-17",
@@ -24,13 +24,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": {
-    "viewers": 1,
-    "jeu": "Rocket League",
-    "titre": "Rocket League/PS5",
-    "depuis": "2026-12-17T14:41:57Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -382,7 +376,7 @@
    "staff": false,
    "depuis": "2026-10-09",
    "live": {
-    "viewers": 3,
+    "viewers": 2,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] [DDV] Disney Dreamlight Valley",
     "depuis": "2026-12-17T14:52:10Z",
@@ -1270,5 +1264,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-17T15:07:42.071Z"
+ "maj": "2026-12-17T16:07:43.740Z"
 }
