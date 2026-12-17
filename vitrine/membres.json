@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2338,
+  "heuresLive30": 2341,
   "followsGagnes30": 615,
   "periode": {
    "du": "2026-11-17",
@@ -400,7 +400,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 0,
+    "viewers": 3,
     "jeu": "R.E.P.O.",
     "titre": "insomnie donc REPO solo (encore :P). objectif atteindre niveau 6",
     "depuis": "2026-12-17T00:06:48Z",
@@ -613,7 +613,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 6,
+    "viewers": 5,
     "jeu": "Grand Theft Auto VI",
     "titre": "🔴LIVE GTA 6 On va quoi aujourd'hui ?....",
     "depuis": "2026-12-16T16:46:54Z",
@@ -1161,7 +1161,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 10,
+    "viewers": 5,
     "jeu": "Petit Planet",
     "titre": "On finit sur Petit Planet",
     "depuis": "2026-12-16T13:03:01Z",
@@ -1270,5 +1270,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-17T00:07:40.445Z"
+ "maj": "2026-12-17T00:52:39.725Z"
 }
