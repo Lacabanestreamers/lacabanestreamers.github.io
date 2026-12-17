@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2350,
+  "heuresLive30": 2355,
   "followsGagnes30": 625,
   "periode": {
    "du": "2026-11-17",
@@ -309,8 +309,8 @@
     "Warframe",
     "FINAL FANTASY XIV ONLINE",
     "Overwatch",
-    "ARKNIGHTS: ENDFIELD",
-    "Path of Exile 2"
+    "Path of Exile 2",
+    "ARKNIGHTS: ENDFIELD"
    ],
    "clip": null
   },
@@ -646,7 +646,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 82,
+    "viewers": 56,
     "jeu": "Petit Planet",
     "titre": "🌙 DROP 🌟 | On continue notre aventure sur Petit Planet ! 🪐 | Farm, déco & exploration ✨ | !rs !discord",
     "depuis": "2026-12-17T06:55:20Z",
@@ -858,7 +858,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 5,
+    "viewers": 7,
     "jeu": "Stardew Valley",
     "titre": "Stardew Valley //Ne serait-ce pas la dragueuse folle de retour ??? ...  On fait les 190 follows pour fêter nowel ?   !discord !regles !don",
     "depuis": "2026-12-17T07:53:11Z",
@@ -1001,7 +1001,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 1,
+    "viewers": 3,
     "jeu": "World of Warcraft",
     "titre": "Bonjour, petit live matinal !!!",
     "depuis": "2026-12-17T07:54:13Z",
@@ -1245,7 +1245,7 @@
    "staff": false,
    "depuis": "2026-11-07",
    "live": {
-    "viewers": 2,
+    "viewers": 10,
     "jeu": "Disney Dreamlight Valley",
     "titre": "⭐ NOUVELLE MAJ DDV #4 (VDE et quêtes) | !discord !lurk",
     "depuis": "2026-12-17T08:05:18Z",
@@ -1288,5 +1288,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-17T08:07:46.888Z"
+ "maj": "2026-12-17T09:07:41.580Z"
 }
