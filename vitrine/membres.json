@@ -7,8 +7,8 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2378,
-  "followsGagnes30": 628,
+  "heuresLive30": 2379,
+  "followsGagnes30": 631,
   "periode": {
    "du": "2026-11-17",
    "au": "2026-12-17"
@@ -316,7 +316,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "The Survivalists",
+    "titre": "🏝The Survivalists ~ On continue la survie ! - !réseaux",
+    "depuis": "2026-12-17T18:15:53Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
+   },
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -953,7 +959,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 13,
+    "viewers": 14,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Nouvel événement, Dreamsnap, Festival Volant & VDE ❄️🎄 | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-17T17:01:34Z",
@@ -1058,7 +1064,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "The Sims 4",
+    "titre": "On se retrouve sur ma partie chill avec Romy et sa famille !",
+    "depuis": "2026-12-17T18:44:25Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_paygadream-440x248.jpg"
+   },
    "premierStream": "2026-05-02",
    "succes": [],
    "jeux": [
@@ -1160,7 +1172,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Petit Planet",
+    "titre": "Petit Planet avant l'OP multi à 22h",
+    "depuis": "2026-12-17T18:49:52Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1264,5 +1282,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-17T18:07:52.007Z"
+ "maj": "2026-12-17T19:07:43.507Z"
 }
