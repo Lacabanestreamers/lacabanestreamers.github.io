@@ -4,10 +4,10 @@
  "texte": "Une communauté d'entraide et de motivation entre streamers. Viens découvrir nos membres et passe leur dire bonjour en live !",
  "lienDiscord": "",
  "chiffres": {
-  "membres": 52,
-  "affilies": 48,
-  "nouveaux30": 8,
-  "heuresLive30": 2384,
+  "membres": 53,
+  "affilies": 49,
+  "nouveaux30": 9,
+  "heuresLive30": 2385,
   "followsGagnes30": 631,
   "periode": {
    "du": "2026-11-17",
@@ -395,6 +395,20 @@
     "Hogwarts Legacy",
     "Red Dead Redemption II"
    ],
+   "clip": null
+  },
+  {
+   "login": "ewillia_",
+   "nom": "Ewillia_",
+   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/54a4967e-4309-4769-85aa-d244c537f9cf-profile_image-300x300.png",
+   "bio": "Bienvenue dans mon petit coin cozy ! Ici, tout le monde peut profiter d'une ambiance conviviale, entre jeux chill, aventures palpitantes et moments de partage. Alors, prépare-toi une boisson chaude, installe-toi confortablement et viens te détendre avec moi !",
+   "type": "affiliate",
+   "staff": false,
+   "depuis": "2026-12-17",
+   "live": null,
+   "premierStream": null,
+   "succes": [],
+   "jeux": [],
    "clip": null
   },
   {
@@ -786,7 +800,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 3,
+    "viewers": 1,
     "jeu": "Sons of the Forest",
     "titre": "On va s'en sortir un jour de ces QQ ? Ft @sahaku__ !lurk !discord",
     "depuis": "2026-12-17T19:30:06Z",
@@ -985,7 +999,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 15,
+    "viewers": 14,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Nouvel événement, Dreamsnap, Festival Volant & VDE ❄️🎄 | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-17T17:01:34Z",
@@ -1091,7 +1105,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 7,
+    "viewers": 6,
     "jeu": "The Sims 4",
     "titre": "On se retrouve sur ma partie chill avec Romy et sa famille !",
     "depuis": "2026-12-17T18:44:25Z",
@@ -1200,7 +1214,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 12,
+    "viewers": 26,
     "jeu": "Petit Planet",
     "titre": "Petit Planet avant l'OP multi à 22h",
     "depuis": "2026-12-17T18:49:52Z",
@@ -1309,5 +1323,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-17T19:42:44.364Z"
+ "maj": "2026-12-17T19:45:33.085Z"
 }
