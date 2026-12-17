@@ -539,7 +539,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 1,
+    "viewers": 10,
     "jeu": "Drunken Goddess Reflux",
     "titre": "FR_VT-  On passe la soirée avec notre démone favorite !!!",
     "depuis": "2026-12-17T19:40:48Z",
@@ -800,7 +800,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 1,
+    "viewers": 4,
     "jeu": "Sons of the Forest",
     "titre": "On va s'en sortir un jour de ces QQ ? Ft @sahaku__ !lurk !discord",
     "depuis": "2026-12-17T19:30:06Z",
@@ -999,7 +999,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 14,
+    "viewers": 18,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Nouvel événement, Dreamsnap, Festival Volant & VDE ❄️🎄 | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-17T17:01:34Z",
@@ -1034,7 +1034,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "World of Warcraft",
+    "titre": "Bonsoir, petit retour sur retail  !!!",
+    "depuis": "2026-12-17T19:52:37Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1214,7 +1220,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 26,
+    "viewers": 20,
     "jeu": "Petit Planet",
     "titre": "Petit Planet avant l'OP multi à 22h",
     "depuis": "2026-12-17T18:49:52Z",
@@ -1323,5 +1329,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-17T19:45:33.085Z"
+ "maj": "2026-12-17T20:07:40.213Z"
 }
