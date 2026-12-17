@@ -7,7 +7,7 @@
   "membres": 53,
   "affilies": 49,
   "nouveaux30": 9,
-  "heuresLive30": 2393,
+  "heuresLive30": 2401,
   "followsGagnes30": 631,
   "periode": {
    "du": "2026-11-17",
@@ -45,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 15,
+    "viewers": 10,
     "jeu": "S.O.N.A.R.: Submarine Operators Not Actually Ready",
     "titre": "✨[OP LQ] On va rigoler et éviter de couler avec les Cops✨",
     "depuis": "2026-12-17T20:41:00Z",
@@ -545,7 +545,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
+    "viewers": 6,
     "jeu": "Drunken Goddess Reflux",
     "titre": "FR_VT-  On passe la soirée avec notre démone favorite !!!",
     "depuis": "2026-12-17T19:40:48Z",
@@ -646,7 +646,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 3,
+    "viewers": 8,
     "jeu": "The Evil Within 2",
     "titre": "🔴LIVE TEW 2 Première fois : horreur et survie!",
     "depuis": "2026-12-17T20:10:19Z",
@@ -812,7 +812,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 3,
+    "viewers": 1,
     "jeu": "Sons of the Forest",
     "titre": "On va s'en sortir un jour de ces QQ ? Ft @sahaku__ !lurk !discord",
     "depuis": "2026-12-17T19:30:06Z",
@@ -1040,13 +1040,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 2,
-    "jeu": "World of Warcraft",
-    "titre": "Bonsoir, petit retour sur retail  !!!",
-    "depuis": "2026-12-17T19:52:37Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1149,7 +1143,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
+    "viewers": 6,
     "jeu": "The Witcher 3: Wild Hunt Remastered",
     "titre": "Quelles histoires Géralt de Rives nous racontes ce soir ? !discord",
     "depuis": "2026-12-17T20:07:30Z",
@@ -1336,5 +1330,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-17T21:08:03.875Z"
+ "maj": "2026-12-17T22:07:42.883Z"
 }
