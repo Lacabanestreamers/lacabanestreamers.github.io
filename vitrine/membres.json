@@ -290,7 +290,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Path of Exile 2",
+    "titre": "[Path of Exile 2] On tente le boss de fin de l'histoire !",
+    "depuis": "2026-12-17T07:56:24Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -640,7 +646,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 14,
+    "viewers": 82,
     "jeu": "Petit Planet",
     "titre": "🌙 DROP 🌟 | On continue notre aventure sur Petit Planet ! 🪐 | Farm, déco & exploration ✨ | !rs !discord",
     "depuis": "2026-12-17T06:55:20Z",
@@ -851,7 +857,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-25",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Stardew Valley",
+    "titre": "Stardew Valley //Ne serait-ce pas la dragueuse folle de retour ??? ...  On fait les 190 follows pour fêter nowel ?   !discord !regles !don",
+    "depuis": "2026-12-17T07:53:11Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melpastelplay-440x248.jpg"
+   },
    "premierStream": "2026-03-26",
    "succes": [
     {
@@ -988,7 +1000,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "World of Warcraft",
+    "titre": "Bonjour, petit live matinal !!!",
+    "depuis": "2026-12-17T07:54:13Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1226,7 +1244,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-07",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "⭐ NOUVELLE MAJ DDV #4 (VDE et quêtes) | !discord !lurk",
+    "depuis": "2026-12-17T08:05:18Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_unoceandedouceur-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1264,5 +1288,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-17T07:07:43.069Z"
+ "maj": "2026-12-17T08:07:46.888Z"
 }
