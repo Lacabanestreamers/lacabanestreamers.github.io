@@ -7,7 +7,7 @@
   "membres": 51,
   "affilies": 47,
   "nouveaux30": 7,
-  "heuresLive30": 2334,
+  "heuresLive30": 2338,
   "followsGagnes30": 615,
   "periode": {
    "du": "2026-11-17",
@@ -44,13 +44,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 7,
-    "jeu": "Overwatch",
-    "titre": "✨Un peu OW avec les copain!!! Dans les rire et la bon humeur✨",
-    "depuis": "2026-12-16T18:55:00Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -170,13 +164,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 9,
-    "jeu": "Overwatch",
-    "titre": "On se fout sur la gueule avec les fous",
-    "depuis": "2026-12-16T10:00:30Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aulit42369-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-10-09",
    "succes": [
     {
@@ -411,7 +399,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": null,
+   "live": {
+    "viewers": 0,
+    "jeu": "R.E.P.O.",
+    "titre": "insomnie donc REPO solo (encore :P). objectif atteindre niveau 6",
+    "depuis": "2026-12-17T00:06:48Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -619,7 +613,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 7,
+    "viewers": 6,
     "jeu": "Grand Theft Auto VI",
     "titre": "🔴LIVE GTA 6 On va quoi aujourd'hui ?....",
     "depuis": "2026-12-16T16:46:54Z",
@@ -1167,7 +1161,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 9,
+    "viewers": 10,
     "jeu": "Petit Planet",
     "titre": "On finit sur Petit Planet",
     "depuis": "2026-12-16T13:03:01Z",
@@ -1190,7 +1184,7 @@
     "Special Events",
     "Grand Theft Auto VI",
     "Art",
-    "Potions Galore",
+    "Petit Planet",
     "Just Chatting"
    ],
    "clip": {
@@ -1276,5 +1270,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-16T23:07:42.195Z"
+ "maj": "2026-12-17T00:07:40.445Z"
 }
