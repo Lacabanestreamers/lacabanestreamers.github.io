@@ -7,7 +7,7 @@
   "membres": 53,
   "affilies": 49,
   "nouveaux30": 9,
-  "heuresLive30": 2385,
+  "heuresLive30": 2392,
   "followsGagnes30": 631,
   "periode": {
    "du": "2026-11-17",
@@ -800,7 +800,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "Sons of the Forest",
     "titre": "On va s'en sortir un jour de ces QQ ? Ft @sahaku__ !lurk !discord",
     "depuis": "2026-12-17T19:30:06Z",
@@ -999,7 +999,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 18,
+    "viewers": 15,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Nouvel événement, Dreamsnap, Festival Volant & VDE ❄️🎄 | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-17T17:01:34Z",
@@ -1111,7 +1111,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 6,
+    "viewers": 5,
     "jeu": "The Sims 4",
     "titre": "On se retrouve sur ma partie chill avec Romy et sa famille !",
     "depuis": "2026-12-17T18:44:25Z",
@@ -1148,7 +1148,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "The Witcher 3: Wild Hunt Remastered",
+    "titre": "Quelles histoires Géralt de Rives nous racontes ce soir ? !discord",
+    "depuis": "2026-12-17T20:07:30Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_r3skyo-440x248.jpg"
+   },
    "premierStream": "2023-03-23",
    "succes": [],
    "jeux": [
@@ -1220,7 +1226,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 20,
+    "viewers": 22,
     "jeu": "Petit Planet",
     "titre": "Petit Planet avant l'OP multi à 22h",
     "depuis": "2026-12-17T18:49:52Z",
@@ -1242,8 +1248,8 @@
    "jeux": [
     "Special Events",
     "Grand Theft Auto VI",
-    "Art",
     "Petit Planet",
+    "Art",
     "Just Chatting"
    ],
    "clip": {
@@ -1329,5 +1335,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-17T20:07:40.213Z"
+ "maj": "2026-12-17T20:10:39.784Z"
 }
