@@ -7,7 +7,7 @@
   "membres": 53,
   "affilies": 49,
   "nouveaux30": 9,
-  "heuresLive30": 2390,
+  "heuresLive30": 2399,
   "followsGagnes30": 657,
   "periode": {
    "du": "2026-11-18",
@@ -233,7 +233,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 7,
     "jeu": "R.E.P.O.",
     "titre": "💰 R.E.P.O. : On veut devenir riches, pas finir en miettes !",
     "depuis": "2026-12-18T19:57:48Z",
@@ -296,7 +296,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "Drunken Goddess Reflux",
     "titre": "Un bar dans l'Agence ?!",
     "depuis": "2026-12-18T19:27:03Z",
@@ -492,7 +492,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 12,
+    "viewers": 10,
     "jeu": "Special Events",
     "titre": "TTC  jour 1 : Destination Nulle Part : L'équipage de l'Impossible [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-18T18:54:36Z",
@@ -585,8 +585,8 @@
    "jeux": [
     "The Legend of Zelda: Ocarina of Time",
     "Moon Sweepers",
-    "Petit Planet",
     "R.E.P.O.",
+    "Petit Planet",
     "Fortnite"
    ],
    "clip": {
@@ -1234,7 +1234,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 16,
+    "viewers": 20,
     "jeu": "Petit Planet",
     "titre": "Petit planet pour finir? :)",
     "depuis": "2026-12-18T14:34:26Z",
@@ -1348,5 +1348,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T20:07:48.736Z"
+ "maj": "2026-12-18T20:08:58.992Z"
 }
