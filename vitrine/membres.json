@@ -7,7 +7,7 @@
   "membres": 53,
   "affilies": 49,
   "nouveaux30": 9,
-  "heuresLive30": 2349,
+  "heuresLive30": 2352,
   "followsGagnes30": 641,
   "periode": {
    "du": "2026-11-18",
@@ -104,7 +104,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 5,
+    "viewers": 6,
     "jeu": "theHunter: Call of the Wild",
     "titre": "the hunter un peut l'afrique et apres les quetes du TEXAS pt22",
     "depuis": "2026-12-18T09:37:57Z",
@@ -517,7 +517,7 @@
    "staff": false,
    "depuis": "2026-10-11",
    "live": {
-    "viewers": 6,
+    "viewers": 8,
     "jeu": "Dressmaker (2026)",
     "titre": "Matin difficile, attention à ne pas se coudre les doigts 👗🪡  !commandes !lurk",
     "depuis": "2026-12-18T09:42:01Z",
@@ -1026,7 +1026,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "World of Warcraft",
+    "titre": "Bonjour, je continue avec ma paladin  !!!",
+    "depuis": "2026-12-18T12:23:30Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1309,5 +1315,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T12:07:47.528Z"
+ "maj": "2026-12-18T13:07:47.403Z"
 }
