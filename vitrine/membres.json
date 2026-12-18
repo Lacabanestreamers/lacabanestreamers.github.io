@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2409,
+  "heuresLive30": 2416,
   "followsGagnes30": 657,
   "periode": {
    "du": "2026-11-18",
@@ -591,9 +591,9 @@
     }
    ],
    "jeux": [
+    "R.E.P.O.",
     "The Legend of Zelda: Ocarina of Time",
     "Moon Sweepers",
-    "R.E.P.O.",
     "Petit Planet",
     "Fortnite"
    ],
@@ -1192,8 +1192,8 @@
    "jeux": [
     "Skull and Bones",
     "Grand Theft Auto V",
-    "ROBLOX",
-    "Wrap House Simulator"
+    "Wrap House Simulator",
+    "ROBLOX"
    ],
    "clip": null
   },
@@ -1351,5 +1351,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T22:07:50.973Z"
+ "maj": "2026-12-18T22:08:45.394Z"
 }
