@@ -4,9 +4,9 @@
  "texte": "Une communauté d'entraide et de motivation entre streamers. Viens découvrir nos membres et passe leur dire bonjour en live !",
  "lienDiscord": "",
  "chiffres": {
-  "membres": 53,
-  "affilies": 49,
-  "nouveaux30": 9,
+  "membres": 54,
+  "affilies": 50,
+  "nouveaux30": 10,
   "heuresLive30": 2409,
   "followsGagnes30": 657,
   "periode": {
@@ -45,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 15,
+    "viewers": 11,
     "jeu": "Just Chatting",
     "titre": "🎄Live spécial Noel Partie 1❄️ Soirée pyjpyj⭐",
     "depuis": "2026-12-18T20:33:23Z",
@@ -238,13 +238,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 7,
-    "jeu": "R.E.P.O.",
-    "titre": "💰 R.E.P.O. : On veut devenir riches, pas finir en miettes !",
-    "depuis": "2026-12-18T19:57:48Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -425,6 +419,20 @@
    "clip": null
   },
   {
+   "login": "feyre_gin",
+   "nom": "Feyre_Gin",
+   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/44046f6a-38af-4a22-9c74-8a95fbcbfbde-profile_image-300x300.png",
+   "bio": "Passionnée par les jeux vidéos (Zelda, Animal Crossing, Elder Scroll... )et la lecture - et par mon chat aussi -, j'ai décidé de partager tout ça avec vous !",
+   "type": "affiliate",
+   "staff": false,
+   "depuis": "2026-12-18",
+   "live": null,
+   "premierStream": null,
+   "succes": [],
+   "jeux": [],
+   "clip": null
+  },
+  {
    "login": "foxylike14",
    "nom": "foxylike14",
    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/052e3e9d-a088-431a-b320-35859f7d7864-profile_image-300x300.png",
@@ -492,7 +500,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 12,
+    "viewers": 11,
     "jeu": "Special Events",
     "titre": "TTC  jour 1 : Petite Ascension sur Slay the Spire !  [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-18T18:54:36Z",
@@ -558,7 +566,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 20,
+    "viewers": 13,
     "jeu": "R.E.P.O.",
     "titre": "FR_VT-  ça fait longtemps !! Chill sur R.E.P.O ce soir",
     "depuis": "2026-12-18T19:41:32Z",
@@ -1173,7 +1181,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "Wrap House Simulator",
     "titre": "[PC]Soiree detente avec les amis de Nocturnal | / | !serveur | !discord",
     "depuis": "2026-12-18T20:34:18Z",
@@ -1184,7 +1192,8 @@
    "jeux": [
     "Skull and Bones",
     "Grand Theft Auto V",
-    "ROBLOX"
+    "ROBLOX",
+    "Wrap House Simulator"
    ],
    "clip": null
   },
@@ -1342,5 +1351,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T21:51:53.985Z"
+ "maj": "2026-12-18T22:07:50.973Z"
 }
