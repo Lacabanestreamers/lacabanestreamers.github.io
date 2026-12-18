@@ -7,7 +7,7 @@
   "membres": 53,
   "affilies": 49,
   "nouveaux30": 9,
-  "heuresLive30": 2399,
+  "heuresLive30": 2409,
   "followsGagnes30": 657,
   "periode": {
    "du": "2026-11-18",
@@ -45,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 12,
+    "viewers": 11,
     "jeu": "Just Chatting",
     "titre": "🎄Live spécial Noel Partie 1❄️ Soirée pyjpyj⭐",
     "depuis": "2026-12-18T20:33:23Z",
@@ -62,8 +62,8 @@
    "jeux": [
     "Disney Dreamlight Valley",
     "It Takes Two",
-    "7 Days to Die",
     "Just Chatting",
+    "7 Days to Die",
     "Overwatch"
    ],
    "clip": {
@@ -301,13 +301,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 3,
-    "jeu": "Drunken Goddess Reflux",
-    "titre": "Un bar dans l'Agence ?!",
-    "depuis": "2026-12-18T19:27:03Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -498,7 +492,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 12,
     "jeu": "Special Events",
     "titre": "TTC  jour 1 : Petite Ascension sur Slay the Spire !  [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-18T18:54:36Z",
@@ -564,7 +558,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 11,
+    "viewers": 13,
     "jeu": "R.E.P.O.",
     "titre": "FR_VT-  ça fait longtemps !! Chill sur R.E.P.O ce soir",
     "depuis": "2026-12-18T19:41:32Z",
@@ -824,13 +818,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 10,
-    "jeu": "Phasmophobia",
-    "titre": "Suis-je l'objet maudit ? PHASMOPHOBIA DROP !clip !lurk !discord",
-    "depuis": "2026-12-18T18:59:34Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lylu_live-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-10-29",
    "succes": [],
    "jeux": [
@@ -1060,7 +1048,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 5,
     "jeu": "World of Warcraft",
     "titre": "Bonsoir, je change de perso   !!!",
     "depuis": "2026-12-18T20:46:44Z",
@@ -1354,5 +1342,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T21:07:50.296Z"
+ "maj": "2026-12-18T21:30:23.700Z"
 }
