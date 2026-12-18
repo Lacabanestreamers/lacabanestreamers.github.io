@@ -7,7 +7,7 @@
   "membres": 53,
   "affilies": 49,
   "nouveaux30": 9,
-  "heuresLive30": 2352,
+  "heuresLive30": 2356,
   "followsGagnes30": 641,
   "periode": {
    "du": "2026-11-18",
@@ -83,7 +83,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": null,
+   "live": {
+    "viewers": 0,
+    "jeu": "The Witcher 3: Wild Hunt Remastered",
+    "titre": "The witcher 3 : Un sorceleur low cost ou pas ?",
+    "depuis": "2026-12-18T13:39:27Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -103,13 +109,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-03",
-   "live": {
-    "viewers": 6,
-    "jeu": "theHunter: Call of the Wild",
-    "titre": "the hunter un peut l'afrique et apres les quetes du TEXAS pt22",
-    "depuis": "2026-12-18T09:37:57Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_angels_mch-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -516,13 +516,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-11",
-   "live": {
-    "viewers": 8,
-    "jeu": "Dressmaker (2026)",
-    "titre": "Matin difficile, attention à ne pas se coudre les doigts 👗🪡  !commandes !lurk",
-    "depuis": "2026-12-18T09:42:01Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hagosan-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-07-10",
    "succes": [],
    "jeux": [
@@ -606,7 +600,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 0,
+    "jeu": "The Legend of Zelda: Tears of the Kingdom",
+    "titre": "✦ ZELDA TOTK ✦ LE RETOUR ! | SONDAGE : On rush le fin ou ça slowrun ? | #rushto500follows | !liens !boutique",
+    "depuis": "2026-12-18T14:06:40Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kristal_et_ses_ac-440x248.jpg"
+   },
    "premierStream": "2025-09-19",
    "succes": [],
    "jeux": [
@@ -1315,5 +1315,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T13:07:47.403Z"
+ "maj": "2026-12-18T14:07:46.307Z"
 }
