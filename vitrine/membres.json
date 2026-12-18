@@ -7,7 +7,7 @@
   "membres": 53,
   "affilies": 49,
   "nouveaux30": 9,
-  "heuresLive30": 2325,
+  "heuresLive30": 2327,
   "followsGagnes30": 618,
   "periode": {
    "du": "2026-11-18",
@@ -44,13 +44,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 5,
-    "jeu": "Overwatch",
-    "titre": "🌙 on fini la soirée en chill ou pas 💜",
-    "depuis": "2026-12-17T20:41:00Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -64,7 +58,7 @@
     "It Takes Two",
     "7 Days to Die",
     "Just Chatting",
-    "Crack"
+    "Overwatch"
    ],
    "clip": {
     "url": "https://www.twitch.tv/aly0806/clip/ObesePleasantHerdPJSalt-ycDWSjdAp9o1oSU2",
@@ -187,11 +181,11 @@
     "Pave the Universe"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/aulit42369/clip/ProductiveAthleticAlbatrossTheTarFu-EjLP5NaWfOvmsvT1",
-    "titre": "On teste Un petit jeu, puis ensuite valo",
-    "vues": 2,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f8dec3b1-6364-40c4-b048-9a5d4b09b8cb/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-10",
+    "url": "https://www.twitch.tv/aulit42369/clip/AcceptableCourteousMallardRitzMitz-5C4myVQ2w-1qXTDz",
+    "titre": "On aime pas les plantes et l'herbe, c'est TCHAOOOOO",
+    "vues": 3,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9b2d24f9-91f0-422c-a2e4-bbba1616b50e/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-16",
     "duree": 30
    }
   },
@@ -435,12 +429,12 @@
     "skribbl.io"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/foxylike14/clip/FrailWealthyWhaleGOWSkull-cVr6wa3urJCvzwon",
-    "titre": "chasseur surprise apres guet apens de gnome",
-    "vues": 2,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/065a0995-3c7f-4400-9ad5-2c2e6ba2d165/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-16",
-    "duree": 39
+    "url": "https://www.twitch.tv/foxylike14/clip/TardySplendidNigiriOptimizePrime-6ldyERTq7XmR5mfq",
+    "titre": "mon esquive la plus parfaitement echoué",
+    "vues": 13,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/723e3c26-30d9-418e-baa3-d50403cb218a/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-17",
+    "duree": 19
    }
   },
   {
@@ -464,7 +458,7 @@
    "clip": {
     "url": "https://www.twitch.tv/galaadours/clip/EntertainingThankfulPorcupineWow-BhdFXBspvYTG1eoO",
     "titre": "indi pete un boulon",
-    "vues": 3,
+    "vues": 6,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ac97abc8-4f1f-411d-9fbc-06c3ef37a3b7/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-15",
     "duree": 41
@@ -495,11 +489,11 @@
     "The Veil Express"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/galyssiane/clip/KawaiiLitigiousDaikonPunchTrees-EYqAT0x6RUyf1SpX",
-    "titre": "WzBot CLIP | PEAK, quatre cerveaux, zéro coordination et beaucoup trop de confiance: L' (by galyssia",
-    "vues": 6,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d984df23-8341-43a6-8724-90595fa1cccf/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-10",
+    "url": "https://www.twitch.tv/galyssiane/clip/OutstandingCredulousPeafowlSuperVinlin-b3mqzCGABsQ2i9fz",
+    "titre": "The veil Express : On réussit une fin !",
+    "vues": 5,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/87e483bd-ec53-43a9-8a55-b8766747ad03/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-13",
     "duree": 60
    }
   },
@@ -524,7 +518,7 @@
    "clip": {
     "url": "https://www.twitch.tv/hagosan/clip/SparklingProudGarbageSeemsGood-mPDjBOJ1u3W1Sa9x",
     "titre": "C'est bon vu l'efficacité de l'IA on est safe (by aulit42369)",
-    "vues": 4,
+    "vues": 5,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/23fb858d-ca73-4bed-852b-231f0472d815/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-11",
     "duree": 31
@@ -565,11 +559,11 @@
     "Fortnite"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/hyroshimaeu/clip/LitigiousPunchyArmadilloSoBayed-WHzk8wTo-XZxIIH6",
-    "titre": "FR_VT DROP-  On continu l'aventure Mignon",
+    "url": "https://www.twitch.tv/hyroshimaeu/clip/InspiringBeautifulCrabPJSalt-e5ivmSzyHlkhzYp-",
+    "titre": "FR_VT-  On passe la soirée avec notre démone favorite !!!",
     "vues": 4,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/03d9dc9d-8d9d-4d7c-8fed-8bc75a273631/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-16",
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8f06f030-a356-4083-86a1-a64790d903d8/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-17",
     "duree": 30
    }
   },
@@ -633,13 +627,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 6,
-    "jeu": "The Evil Within 2",
-    "titre": "🔴LIVE TEW 2 Première fois : horreur et survie!",
-    "depuis": "2026-12-17T20:10:19Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -809,12 +797,12 @@
     "PEAK"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/lylu_live/clip/MiniatureStupidEchidnaFloof-2SLIIzi73KOFIUMD",
-    "titre": "WzBot CLIP | La promenade de santé avec les qq ! Ft @sahaku__ !lurk !discord (by lylu_live)",
-    "vues": 6,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/68b307a8-b405-4590-912e-1c353b34b72b/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-10",
-    "duree": 60
+    "url": "https://www.twitch.tv/lylu_live/clip/ConcernedCautiousHumanFreakinStinkin-E7P3sgAJPYKlJGOG",
+    "titre": "la poupeooo",
+    "vues": 1,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0455e7ad-cca5-4848-9db0-d280ec5a52ef/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-17",
+    "duree": 30
    }
   },
   {
@@ -903,7 +891,7 @@
    "clip": {
     "url": "https://www.twitch.tv/melpastelplay/clip/GoodFancyPepperoniBibleThump-W38xdKqWaTpUl3FV",
     "titre": "bon anniversaire !!!!!",
-    "vues": 5,
+    "vues": 7,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/23b04671-1185-4db2-a3b9-0cd456a61981/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-12",
     "duree": 48
@@ -1300,5 +1288,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T01:07:45.362Z"
+ "maj": "2026-12-18T02:08:04.672Z"
 }
