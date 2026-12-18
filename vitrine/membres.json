@@ -8,10 +8,10 @@
   "affilies": 49,
   "nouveaux30": 9,
   "heuresLive30": 2327,
-  "followsGagnes30": 618,
+  "followsGagnes30": 633,
   "periode": {
    "du": "2026-11-18",
-   "au": "2026-12-17"
+   "au": "2026-12-18"
   }
  },
  "agenda": [],
@@ -118,7 +118,6 @@
    "jeux": [
     "PEAK",
     "Invokyr",
-    "Demonologist",
     "OVERDUE"
    ],
    "clip": {
@@ -202,8 +201,7 @@
    "succes": [],
    "jeux": [
     "Disney Dreamlight Valley",
-    "Pokémon Mystery Dungeon: Explorers of Sky",
-    "Dressmaker (2026)"
+    "Pokémon Mystery Dungeon: Explorers of Sky"
    ],
    "clip": null
   },
@@ -290,7 +288,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27) Café, farm et reliques !",
+    "depuis": "2026-12-18T07:59:03Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -472,7 +476,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 7,
+    "jeu": "Special Events",
+    "titre": "TTC  jour 1 : Picasso aurait porté plainte... - Gartic Phone [!ttc !asso !don !rulesttc ]",
+    "depuis": "2026-12-18T07:55:36Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
+   },
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -552,8 +562,8 @@
     }
    ],
    "jeux": [
-    "Moon Sweepers",
     "The Legend of Zelda: Ocarina of Time",
+    "Moon Sweepers",
     "Petit Planet",
     "R.E.P.O.",
     "Fortnite"
@@ -627,7 +637,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Games + Demos",
+    "titre": "🔴RED DEAD ONLINE 🕵🏿|DIRECTION LE FAR WEST , ÇA VA MAL FINIR ! 😂",
+    "depuis": "2026-12-18T07:40:02Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -760,8 +776,7 @@
    "jeux": [
     "Grand Theft Auto VI",
     "ROB RUN",
-    "Grand Theft Auto V",
-    "Rocket League"
+    "Grand Theft Auto V"
    ],
    "clip": null
   },
@@ -873,7 +888,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-25",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Stardew Valley",
+    "titre": "Stardew Valley / 5 ans après on fait enfin connaissance avec le voisinage.. Dernier live de la semaine, on donne tout! !discord !regles !don",
+    "depuis": "2026-12-18T07:42:14Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melpastelplay-440x248.jpg"
+   },
    "premierStream": "2026-03-26",
    "succes": [
     {
@@ -968,7 +989,7 @@
     "What Remains of Edith Finch",
     "Powder Park",
     "Kholat",
-    "Just Chatting"
+    "Cat Mail Co."
    ],
    "clip": null
   },
@@ -1189,6 +1210,11 @@
    "succes": [
     {
      "type": "palier",
+     "palier": 600,
+     "date": "2026-12-18"
+    },
+    {
+     "type": "palier",
      "palier": 550,
      "date": "2026-11-25"
     },
@@ -1288,5 +1314,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T02:08:04.672Z"
+ "maj": "2026-12-18T08:08:05.838Z"
 }
