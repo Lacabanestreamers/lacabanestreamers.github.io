@@ -7,10 +7,10 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2416,
-  "followsGagnes30": 657,
+  "heuresLive30": 2314,
+  "followsGagnes30": 628,
   "periode": {
-   "du": "2026-11-18",
+   "du": "2026-11-19",
    "au": "2026-12-18"
   }
  },
@@ -45,8 +45,8 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
-    "jeu": "Just Chatting",
+    "viewers": 10,
+    "jeu": "Petit Planet",
     "titre": "🎄Live spécial Noel Partie 1❄️ Soirée pyjpyj⭐",
     "depuis": "2026-12-18T20:33:23Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
@@ -322,7 +322,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 3,
+    "viewers": 2,
     "jeu": "Minecraft",
     "titre": "🏹MC Be ~ On continue la 🏕survie avec les coupings ! - !réseaux",
     "depuis": "2026-12-18T18:01:20Z",
@@ -500,9 +500,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 12,
     "jeu": "Special Events",
-    "titre": "TTC  jour 1 : Petite Ascension sur Slay the Spire !  [!ttc !asso !don !rulesttc !shop]",
+    "titre": "TTC  jour 1 : Petite Lecture du soir ! viens te poser chill et endors toi avec nous !  [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-18T18:54:36Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
    },
@@ -566,7 +566,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 13,
+    "viewers": 9,
     "jeu": "R.E.P.O.",
     "titre": "FR_VT-  ça fait longtemps !! Chill sur R.E.P.O ce soir",
     "depuis": "2026-12-18T19:41:32Z",
@@ -999,13 +999,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 3,
-    "jeu": "The Sims 4",
-    "titre": "[FR] ~ Sims 4 - Rénovation des Mondes - Sulani #20 ~",
-    "depuis": "2026-12-18T19:40:34Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mysti94-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-11",
    "succes": [],
    "jeux": [
@@ -1055,13 +1049,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 5,
-    "jeu": "World of Warcraft",
-    "titre": "Bonsoir, je change de perso   !!!",
-    "depuis": "2026-12-18T20:46:44Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1181,7 +1169,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "Wrap House Simulator",
     "titre": "[PC]Soiree detente avec les amis de Nocturnal | / | !serveur | !discord",
     "depuis": "2026-12-18T20:34:18Z",
@@ -1351,5 +1339,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T22:08:45.394Z"
+ "maj": "2026-12-18T23:07:52.481Z"
 }
