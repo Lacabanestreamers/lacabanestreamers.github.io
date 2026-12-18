@@ -77,13 +77,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": {
-    "viewers": 1,
-    "jeu": "FINAL FANTASY XIV ONLINE",
-    "titre": "FF XIV : On fait ce que l'on souhaite tranquillement",
-    "depuis": "2026-12-18T13:39:27Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -323,9 +317,9 @@
    "depuis": "2026-09-27",
    "live": {
     "viewers": 1,
-    "jeu": "Splatoon 3",
-    "titre": "🦑Splatoon 3 ~ MULTI ensemble ! - !CA !réseaux",
-    "depuis": "2026-12-18T15:00:20Z",
+    "jeu": "Minecraft",
+    "titre": "🏹MC Be ~ On continue la 🏕survie avec les coupings ! - !réseaux",
+    "depuis": "2026-12-18T18:01:20Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
    },
    "premierStream": "2024-08-12",
@@ -411,7 +405,7 @@
    "staff": false,
    "depuis": "2026-12-17",
    "live": {
-    "viewers": 13,
+    "viewers": 10,
     "jeu": "Norland",
     "titre": "Guerres, trahisons, dramas et catas, c'est maintenant !",
     "depuis": "2026-12-18T15:12:06Z",
@@ -1216,7 +1210,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 24,
+    "viewers": 19,
     "jeu": "DREADMOOR",
     "titre": "On pêche des trucs bizarre? Découverte de #DREADMOOR #keymailer",
     "depuis": "2026-12-18T14:34:26Z",
@@ -1330,5 +1324,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T17:39:24.883Z"
+ "maj": "2026-12-18T18:07:54.311Z"
 }
