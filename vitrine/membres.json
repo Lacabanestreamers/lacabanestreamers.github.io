@@ -45,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 15,
     "jeu": "Just Chatting",
     "titre": "🎄Live spécial Noel Partie 1❄️ Soirée pyjpyj⭐",
     "depuis": "2026-12-18T20:33:23Z",
@@ -328,7 +328,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 1,
+    "viewers": 3,
     "jeu": "Minecraft",
     "titre": "🏹MC Be ~ On continue la 🏕survie avec les coupings ! - !réseaux",
     "depuis": "2026-12-18T18:01:20Z",
@@ -558,7 +558,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 13,
+    "viewers": 20,
     "jeu": "R.E.P.O.",
     "titre": "FR_VT-  ça fait longtemps !! Chill sur R.E.P.O ce soir",
     "depuis": "2026-12-18T19:41:32Z",
@@ -992,7 +992,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "The Sims 4",
     "titre": "[FR] ~ Sims 4 - Rénovation des Mondes - Sulani #20 ~",
     "depuis": "2026-12-18T19:40:34Z",
@@ -1173,8 +1173,8 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 3,
-    "jeu": "ROBLOX",
+    "viewers": 4,
+    "jeu": "Wrap House Simulator",
     "titre": "[PC]Soiree detente avec les amis de Nocturnal | / | !serveur | !discord",
     "depuis": "2026-12-18T20:34:18Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
@@ -1342,5 +1342,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T21:30:23.700Z"
+ "maj": "2026-12-18T21:51:53.985Z"
 }
