@@ -7,7 +7,7 @@
   "membres": 53,
   "affilies": 49,
   "nouveaux30": 9,
-  "heuresLive30": 2336,
+  "heuresLive30": 2343,
   "followsGagnes30": 633,
   "periode": {
    "du": "2026-11-18",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 6,
+    "viewers": 3,
     "jeu": "Fortnite",
     "titre": "Fortnite/PS5",
     "depuis": "2026-12-18T08:52:35Z",
@@ -84,7 +84,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 0,
+    "viewers": 1,
     "jeu": "Windblown",
     "titre": "Windblown [FR] : Une nouvelle aventure dans un monde étrange",
     "depuis": "2026-12-18T09:20:42Z",
@@ -96,7 +96,8 @@
     "R.E.P.O.",
     "Among Us",
     "FINAL FANTASY XIV ONLINE",
-    "Marvel Rivals"
+    "Marvel Rivals",
+    "Windblown"
    ],
    "clip": null
   },
@@ -109,7 +110,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 2,
+    "viewers": 11,
     "jeu": "theHunter: Call of the Wild",
     "titre": "the hunter un peut l'afrique et apres les quetes du TEXAS pt22",
     "depuis": "2026-12-18T09:37:57Z",
@@ -307,7 +308,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 5,
+    "viewers": 8,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27) Café, farm et reliques !",
     "depuis": "2026-12-18T07:59:03Z",
@@ -494,13 +495,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 15,
-    "jeu": "Special Events",
-    "titre": "TTC  jour 1 : Picasso aurait porté plainte... - Gartic Phone [!ttc !asso !don !rulesttc ]",
-    "depuis": "2026-12-18T07:55:36Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -1332,5 +1327,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T10:07:48.688Z"
+ "maj": "2026-12-18T11:07:50.570Z"
 }
