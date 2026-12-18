@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "Fortnite",
     "titre": "Fortnite/PS5",
     "depuis": "2026-12-18T08:52:35Z",
@@ -83,13 +83,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": {
-    "viewers": 1,
-    "jeu": "Windblown",
-    "titre": "Windblown [FR] : Une nouvelle aventure dans un monde étrange",
-    "depuis": "2026-12-18T09:20:42Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -110,7 +104,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 11,
+    "viewers": 5,
     "jeu": "theHunter: Call of the Wild",
     "titre": "the hunter un peut l'afrique et apres les quetes du TEXAS pt22",
     "depuis": "2026-12-18T09:37:57Z",
@@ -307,13 +301,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 8,
-    "jeu": "Warframe",
-    "titre": "[Warframe](MR27) Café, farm et reliques !",
-    "depuis": "2026-12-18T07:59:03Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -529,7 +517,7 @@
    "staff": false,
    "depuis": "2026-10-11",
    "live": {
-    "viewers": 7,
+    "viewers": 6,
     "jeu": "Dressmaker (2026)",
     "titre": "Matin difficile, attention à ne pas se coudre les doigts 👗🪡  !commandes !lurk",
     "depuis": "2026-12-18T09:42:01Z",
@@ -901,13 +889,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-25",
-   "live": {
-    "viewers": 11,
-    "jeu": "Stardew Valley",
-    "titre": "Stardew Valley / 5 ans après on fait enfin connaissance avec le voisinage.. Dernier live de la semaine, on donne tout! !discord !regles !don",
-    "depuis": "2026-12-18T07:42:14Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melpastelplay-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-26",
    "succes": [
     {
@@ -1327,5 +1309,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T11:10:12.965Z"
+ "maj": "2026-12-18T12:07:47.528Z"
 }
