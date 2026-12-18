@@ -7,7 +7,7 @@
   "membres": 53,
   "affilies": 49,
   "nouveaux30": 9,
-  "heuresLive30": 2327,
+  "heuresLive30": 2331,
   "followsGagnes30": 633,
   "periode": {
    "du": "2026-11-18",
@@ -24,7 +24,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Fortnite",
+    "titre": "Fortnite/PS5",
+    "depuis": "2026-12-18T08:52:35Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -289,7 +295,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 2,
+    "viewers": 5,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27) Café, farm et reliques !",
     "depuis": "2026-12-18T07:59:03Z",
@@ -477,7 +483,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 7,
+    "viewers": 11,
     "jeu": "Special Events",
     "titre": "TTC  jour 1 : Picasso aurait porté plainte... - Gartic Phone [!ttc !asso !don !rulesttc ]",
     "depuis": "2026-12-18T07:55:36Z",
@@ -889,7 +895,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 4,
+    "viewers": 10,
     "jeu": "Stardew Valley",
     "titre": "Stardew Valley / 5 ans après on fait enfin connaissance avec le voisinage.. Dernier live de la semaine, on donne tout! !discord !regles !don",
     "depuis": "2026-12-18T07:42:14Z",
@@ -1314,5 +1320,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T08:08:05.838Z"
+ "maj": "2026-12-18T09:07:46.828Z"
 }
