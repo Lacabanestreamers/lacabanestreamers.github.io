@@ -7,8 +7,8 @@
   "membres": 53,
   "affilies": 49,
   "nouveaux30": 9,
-  "heuresLive30": 2379,
-  "followsGagnes30": 641,
+  "heuresLive30": 2384,
+  "followsGagnes30": 657,
   "periode": {
    "du": "2026-11-18",
    "au": "2026-12-18"
@@ -405,7 +405,7 @@
    "staff": false,
    "depuis": "2026-12-17",
    "live": {
-    "viewers": 10,
+    "viewers": 11,
     "jeu": "Norland",
     "titre": "Guerres, trahisons, dramas et catas, c'est maintenant !",
     "depuis": "2026-12-18T15:12:06Z",
@@ -485,7 +485,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 10,
+    "jeu": "Special Events",
+    "titre": "TTC  jour 1 :Destination Nulle Part – Journal de bord d'un équipage improbable - JDR SF  [!ttc !asso !don !rulesttc !shop]",
+    "depuis": "2026-12-18T18:54:36Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
+   },
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -602,13 +608,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 16,
-    "jeu": "The Legend of Zelda: Tears of the Kingdom",
-    "titre": "✦ ZELDA TOTK ✦ LE RETOUR ! | SONDAGE : On rush le fin ou ça slowrun ? | #rushto500follows | !liens !boutique",
-    "depuis": "2026-12-18T14:06:40Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kristal_et_ses_ac-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-19",
    "succes": [],
    "jeux": [
@@ -806,7 +806,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Phasmophobia",
+    "titre": "Suis-je l'objet maudit ? PHASMOPHOBIA DROP !clip !lurk !discord",
+    "depuis": "2026-12-18T18:59:34Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lylu_live-440x248.jpg"
+   },
    "premierStream": "2025-10-29",
    "succes": [],
    "jeux": [
@@ -1000,7 +1006,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 10,
+    "viewers": 19,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Farming & Papotage ☕⛏️ | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-18T17:00:18Z",
@@ -1210,7 +1216,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 19,
+    "viewers": 16,
     "jeu": "DREADMOOR",
     "titre": "On pêche des trucs bizarre? Découverte de #DREADMOOR #keymailer",
     "depuis": "2026-12-18T14:34:26Z",
@@ -1324,5 +1330,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T18:07:54.311Z"
+ "maj": "2026-12-18T19:07:50.186Z"
 }
