@@ -7,7 +7,7 @@
   "membres": 53,
   "affilies": 49,
   "nouveaux30": 9,
-  "heuresLive30": 2356,
+  "heuresLive30": 2360,
   "followsGagnes30": 641,
   "periode": {
    "du": "2026-11-18",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "Fortnite",
     "titre": "Fortnite/PS5",
     "depuis": "2026-12-18T08:52:35Z",
@@ -327,7 +327,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Splatoon 3",
+    "titre": "🦑Splatoon 3 ~ MULTI ensemble ! - !CA !réseaux",
+    "depuis": "2026-12-18T15:00:20Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
+   },
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -483,7 +489,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Special Events",
+    "titre": "TTC  jour 1 : La sécurité au travail ? Jamais entendu parler. Lethal Company moddé en experts [!ttc !asso !don !rulesttc !shop]",
+    "depuis": "2026-12-18T14:09:03Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
+   },
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -601,7 +613,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 0,
+    "viewers": 17,
     "jeu": "The Legend of Zelda: Tears of the Kingdom",
     "titre": "✦ ZELDA TOTK ✦ LE RETOUR ! | SONDAGE : On rush le fin ou ça slowrun ? | #rushto500follows | !liens !boutique",
     "depuis": "2026-12-18T14:06:40Z",
@@ -613,7 +625,8 @@
     "Art",
     "Miniatures & Models",
     "BOMBANANA!",
-    "A Little to the Left"
+    "A Little to the Left",
+    "The Legend of Zelda: Tears of the Kingdom"
    ],
    "clip": null
   },
@@ -1026,13 +1039,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 3,
-    "jeu": "World of Warcraft",
-    "titre": "Bonjour, je continue avec ma paladin  !!!",
-    "depuis": "2026-12-18T12:23:30Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1206,7 +1213,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "DREADMOOR",
+    "titre": "On pêche des trucs bizarre? Découverte de #DREADMOOR #keymailer",
+    "depuis": "2026-12-18T14:34:26Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1315,5 +1328,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T14:07:46.307Z"
+ "maj": "2026-12-18T15:07:47.911Z"
 }
