@@ -44,7 +44,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 12,
+    "jeu": "Just Chatting",
+    "titre": "🎄Live spécial Noel Partie 1❄️ Soirée pyjpyj⭐",
+    "depuis": "2026-12-18T20:33:23Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
+   },
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -296,7 +302,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 5,
+    "viewers": 3,
     "jeu": "Drunken Goddess Reflux",
     "titre": "Un bar dans l'Agence ?!",
     "depuis": "2026-12-18T19:27:03Z",
@@ -494,7 +500,7 @@
    "live": {
     "viewers": 10,
     "jeu": "Special Events",
-    "titre": "TTC  jour 1 : Destination Nulle Part : L'équipage de l'Impossible [!ttc !asso !don !rulesttc !shop]",
+    "titre": "TTC  jour 1 : Petite Ascension sur Slay the Spire !  [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-18T18:54:36Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
    },
@@ -558,7 +564,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
+    "viewers": 11,
     "jeu": "R.E.P.O.",
     "titre": "FR_VT-  ça fait longtemps !! Chill sur R.E.P.O ce soir",
     "depuis": "2026-12-18T19:41:32Z",
@@ -819,7 +825,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 6,
+    "viewers": 10,
     "jeu": "Phasmophobia",
     "titre": "Suis-je l'objet maudit ? PHASMOPHOBIA DROP !clip !lurk !discord",
     "depuis": "2026-12-18T18:59:34Z",
@@ -998,7 +1004,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 4,
     "jeu": "The Sims 4",
     "titre": "[FR] ~ Sims 4 - Rénovation des Mondes - Sulani #20 ~",
     "depuis": "2026-12-18T19:40:34Z",
@@ -1054,10 +1060,10 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "World of Warcraft",
     "titre": "Bonsoir, je change de perso   !!!",
-    "depuis": "2026-12-18T19:55:39Z",
+    "depuis": "2026-12-18T20:46:44Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
    },
    "premierStream": "2025-08-17",
@@ -1178,7 +1184,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "ROBLOX",
+    "titre": "[PC]Soiree detente avec les amis de Nocturnal | / | !serveur | !discord",
+    "depuis": "2026-12-18T20:34:18Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1233,13 +1245,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 20,
-    "jeu": "Petit Planet",
-    "titre": "Petit planet pour finir? :)",
-    "depuis": "2026-12-18T14:34:26Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1348,5 +1354,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T20:08:58.992Z"
+ "maj": "2026-12-18T21:07:50.296Z"
 }
