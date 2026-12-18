@@ -7,7 +7,7 @@
   "membres": 53,
   "affilies": 49,
   "nouveaux30": 9,
-  "heuresLive30": 2331,
+  "heuresLive30": 2336,
   "followsGagnes30": 633,
   "periode": {
    "du": "2026-11-18",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 4,
+    "viewers": 6,
     "jeu": "Fortnite",
     "titre": "Fortnite/PS5",
     "depuis": "2026-12-18T08:52:35Z",
@@ -83,7 +83,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": null,
+   "live": {
+    "viewers": 0,
+    "jeu": "Windblown",
+    "titre": "Windblown [FR] : Une nouvelle aventure dans un monde étrange",
+    "depuis": "2026-12-18T09:20:42Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -102,7 +108,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-03",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "theHunter: Call of the Wild",
+    "titre": "the hunter un peut l'afrique et apres les quetes du TEXAS pt22",
+    "depuis": "2026-12-18T09:37:57Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_angels_mch-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -483,7 +495,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 15,
     "jeu": "Special Events",
     "titre": "TTC  jour 1 : Picasso aurait porté plainte... - Gartic Phone [!ttc !asso !don !rulesttc ]",
     "depuis": "2026-12-18T07:55:36Z",
@@ -521,7 +533,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-11",
-   "live": null,
+   "live": {
+    "viewers": 7,
+    "jeu": "Dressmaker (2026)",
+    "titre": "Matin difficile, attention à ne pas se coudre les doigts 👗🪡  !commandes !lurk",
+    "depuis": "2026-12-18T09:42:01Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hagosan-440x248.jpg"
+   },
    "premierStream": "2023-07-10",
    "succes": [],
    "jeux": [
@@ -643,13 +661,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 3,
-    "jeu": "Games + Demos",
-    "titre": "🔴RED DEAD ONLINE 🕵🏿|DIRECTION LE FAR WEST , ÇA VA MAL FINIR ! 😂",
-    "depuis": "2026-12-18T07:40:02Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -895,7 +907,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 10,
+    "viewers": 11,
     "jeu": "Stardew Valley",
     "titre": "Stardew Valley / 5 ans après on fait enfin connaissance avec le voisinage.. Dernier live de la semaine, on donne tout! !discord !regles !don",
     "depuis": "2026-12-18T07:42:14Z",
@@ -1320,5 +1332,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-18T09:07:46.828Z"
+ "maj": "2026-12-18T10:07:48.688Z"
 }
