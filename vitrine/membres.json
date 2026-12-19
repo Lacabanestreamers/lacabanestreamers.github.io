@@ -7,8 +7,8 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2331,
-  "followsGagnes30": 642,
+  "heuresLive30": 2332,
+  "followsGagnes30": 641,
   "periode": {
    "du": "2026-11-19",
    "au": "2026-12-19"
@@ -233,7 +233,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
+    "viewers": 8,
     "jeu": "Petit Planet",
     "titre": "🪐 J'ai une planète entière à aménager… ET RIEN N'EST PRÊT ! 😂🌸",
     "depuis": "2026-12-19T10:40:39Z",
@@ -1038,7 +1038,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Euro Truck Simulator 2",
+    "titre": "Bonjour,on prend la route pour une nouvelle aventure sur ETS2 ! Ambiance cosy, paysages hivernaux et bonne humeur !!!!",
+    "depuis": "2026-12-19T11:16:08Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1329,5 +1335,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T11:07:54.142Z"
+ "maj": "2026-12-19T12:07:49.718Z"
 }
