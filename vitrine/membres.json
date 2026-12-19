@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2332,
+  "heuresLive30": 2334,
   "followsGagnes30": 641,
   "periode": {
    "du": "2026-11-19",
@@ -44,7 +44,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Just Chatting",
+    "titre": "🎄Live spécial Noel Partie 2❄️ Aprem chill⭐",
+    "depuis": "2026-12-19T13:00:07Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
+   },
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -232,13 +238,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 8,
-    "jeu": "Petit Planet",
-    "titre": "🪐 J'ai une planète entière à aménager… ET RIEN N'EST PRÊT ! 😂🌸",
-    "depuis": "2026-12-19T10:40:39Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -500,7 +500,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 11,
+    "jeu": "Special Events",
+    "titre": "TTC  jour 2 :Un loup, deux loups… beaucoup trop de loups ! Lycans 2  [!ttc !asso !don !rulesttc !shop]",
+    "depuis": "2026-12-19T12:49:33Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
+   },
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -1008,7 +1014,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Art",
+    "titre": "[FR] Après-midi COLO & Chill | Coloriage Mystère | !discord !commandes",
+    "depuis": "2026-12-19T13:00:09Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
+   },
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1335,5 +1347,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T12:07:49.718Z"
+ "maj": "2026-12-19T13:07:50.900Z"
 }
