@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2338,
+  "heuresLive30": 2344,
   "followsGagnes30": 641,
   "periode": {
    "du": "2026-11-19",
@@ -45,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 13,
     "jeu": "Supermarket Chaos",
     "titre": "🎄Live spécial Noel Partie 2❄️ Aprem chill⭐",
     "depuis": "2026-12-19T13:00:07Z",
@@ -501,7 +501,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 7,
     "jeu": "Special Events",
     "titre": "TTC  jour 2 :Un loup, deux loups… beaucoup trop de loups ! Lycans 2  [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-19T12:49:33Z",
@@ -715,7 +715,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 1,
+    "viewers": 4,
     "jeu": "Disney Dreamlight Valley",
     "titre": "🐰Retour chez mickey et ses amis",
     "depuis": "2026-12-19T13:30:06Z",
@@ -732,8 +732,8 @@
    "jeux": [
     "We Were Here Tomorrow",
     "Little Nightmares III",
-    "Dead Space 3",
     "Disney Dreamlight Valley",
+    "Dead Space 3",
     "Games + Demos"
    ],
    "clip": null
@@ -1057,7 +1057,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "Euro Truck Simulator 2",
     "titre": "Bonjour,on prend la route pour une nouvelle aventure sur ETS2 ! Ambiance cosy, paysages hivernaux et bonne humeur !!!!",
     "depuis": "2026-12-19T11:16:08Z",
@@ -1245,7 +1245,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 6,
+    "viewers": 9,
     "jeu": "Night Crew",
     "titre": "Gérer un mall de nuit? LE REVE? Ou pas! Découverte #NightCrewGame #keymailer",
     "depuis": "2026-12-19T13:47:47Z",
@@ -1359,5 +1359,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T14:01:06.641Z"
+ "maj": "2026-12-19T14:07:53.088Z"
 }
