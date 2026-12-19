@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2328,
+  "heuresLive30": 2329,
   "followsGagnes30": 628,
   "periode": {
    "du": "2026-11-19",
@@ -435,13 +435,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": {
-    "viewers": 7,
-    "jeu": "R.E.P.O.",
-    "titre": "REPO solo. objectif atteindre niveau 6",
-    "depuis": "2026-12-18T23:23:47Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1329,5 +1323,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T04:07:53.217Z"
+ "maj": "2026-12-19T05:07:49.300Z"
 }
