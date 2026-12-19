@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2374,
+  "heuresLive30": 2379,
   "followsGagnes30": 650,
   "periode": {
    "du": "2026-11-19",
@@ -45,8 +45,8 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
-    "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
+    "viewers": 10,
+    "jeu": "Ink Watch",
     "titre": "🎄Live spécial Noel Partie 2❄️ Aprem chill⭐",
     "depuis": "2026-12-19T13:00:07Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
@@ -170,7 +170,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Ink Watch",
+    "titre": "Patit cache cache entre amis",
+    "depuis": "2026-12-19T19:58:05Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aulit42369-440x248.jpg"
+   },
    "premierStream": "2025-10-09",
    "succes": [
     {
@@ -361,8 +367,8 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 25,
-    "jeu": "Disney Dreamlight Valley",
+    "viewers": 15,
+    "jeu": "Ink Watch",
     "titre": "✨ GROS LIVE 💛 | Fun & Chill 💖",
     "depuis": "2026-12-19T15:18:44Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
@@ -515,7 +521,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Special Events",
+    "titre": "TTC  jour 2: Un peu de jeux de société dans ce monde de brute! C'est ici !  [!ttc !asso !don !rulesttc !shop]",
+    "depuis": "2026-12-19T19:21:54Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
+   },
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -630,7 +642,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 10,
+    "jeu": "PEAK",
+    "titre": "1✦ PEAK ✦ Ivres, ils tentent l'ascension du sommet ! avec @le_chat_n0ir_ , @kitsym__  et @lenfileur2perles | #rushto500follows",
+    "depuis": "2026-12-19T19:23:04Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kristal_et_ses_ac-440x248.jpg"
+   },
    "premierStream": "2025-09-19",
    "succes": [],
    "jeux": [
@@ -677,7 +695,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "Path of Exile 2",
     "titre": "🔴POE 2 L`OMBRE ET LA MAGIE NOIR .... LE DUO ET LANCER",
     "depuis": "2026-12-19T14:40:04Z",
@@ -1064,7 +1082,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Euro Truck Simulator 2",
+    "titre": "Bonsoir,on prend la route  pour une nouvelle aventure  ! Ambiance cosy et bonne humeur !!!!",
+    "depuis": "2026-12-19T19:27:09Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1247,7 +1271,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 24,
+    "viewers": 21,
     "jeu": "Undusted: Letters from the Past",
     "titre": "On fait le poussière des souvenirs <3 #UndustedLettersfromthePast #keymailer",
     "depuis": "2026-12-19T13:47:47Z",
@@ -1361,5 +1385,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T19:07:54.300Z"
+ "maj": "2026-12-19T20:07:48.923Z"
 }
