@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2323,
+  "heuresLive30": 2326,
   "followsGagnes30": 628,
   "periode": {
    "du": "2026-11-19",
@@ -45,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 12,
     "jeu": "Disney Dreamlight Valley",
     "titre": "🎄Live spécial Noel Partie 1❄️ Soirée pyjpyj⭐",
     "depuis": "2026-12-18T20:33:23Z",
@@ -1157,7 +1157,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "Wrap House Simulator",
     "titre": "[PC]Soiree detente avec les amis de Nocturnal | / | !serveur | !discord",
     "depuis": "2026-12-18T20:34:18Z",
@@ -1327,5 +1327,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T01:07:51.184Z"
+ "maj": "2026-12-19T01:11:12.748Z"
 }
