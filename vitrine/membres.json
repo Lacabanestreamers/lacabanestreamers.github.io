@@ -171,7 +171,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 7,
     "jeu": "Ink Watch",
     "titre": "Patit cache cache entre amis",
     "depuis": "2026-12-19T19:58:05Z",
@@ -328,7 +328,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "Animal Crossing: New Horizons",
     "titre": "🏝ACNH ~ On catalogues les collections spéciales !réseaux",
     "depuis": "2026-12-19T20:41:39Z",
@@ -367,7 +367,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 10,
     "jeu": "Ink Watch",
     "titre": "✨ GROS LIVE 💛 | Fun & Chill 💖",
     "depuis": "2026-12-19T15:18:44Z",
@@ -1373,5 +1373,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T22:00:32.051Z"
+ "maj": "2026-12-19T22:07:51.138Z"
 }
