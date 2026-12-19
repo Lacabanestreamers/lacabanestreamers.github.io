@@ -44,13 +44,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 12,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "🎄Live spécial Noel Partie 1❄️ Soirée pyjpyj⭐",
-    "depuis": "2026-12-18T20:33:23Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -69,7 +63,7 @@
    "clip": {
     "url": "https://www.twitch.tv/aly0806/clip/ObesePleasantHerdPJSalt-ycDWSjdAp9o1oSU2",
     "titre": "WzBot CLIP | ✨Aprem des streameur de la Cabane!!! Dans les rire et la bon humeur✨ (by nanoubananou)",
-    "vues": 10,
+    "vues": 14,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e0e2cfdd-de87-4001-85fb-13878595a5e6/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-12",
     "duree": 60
@@ -189,7 +183,7 @@
    "clip": {
     "url": "https://www.twitch.tv/aulit42369/clip/AcceptableCourteousMallardRitzMitz-5C4myVQ2w-1qXTDz",
     "titre": "On aime pas les plantes et l'herbe, c'est TCHAOOOOO",
-    "vues": 3,
+    "vues": 4,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9b2d24f9-91f0-422c-a2e4-bbba1616b50e/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-16",
     "duree": 30
@@ -267,7 +261,7 @@
    "clip": {
     "url": "https://www.twitch.tv/chezelodie/clip/AcceptableKitschyToothCoolCat-WWhP79Jec8U03fSD",
     "titre": "WzBot CLIP | 🔪 L'imposteur est parmi nous... et c'est sûrement pas moi 😇 (by calo_vt)",
-    "vues": 11,
+    "vues": 13,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c4674054-42dc-434c-8ecb-9c126ccaaee0/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-12",
     "duree": 60
@@ -337,7 +331,14 @@
     "Pokémon Quest",
     "Tomodachi Life: Living the Dream"
    ],
-   "clip": null
+   "clip": {
+    "url": "https://www.twitch.tv/elegaming__/clip/SavageDifferentTubersNerfRedBlaster-XvAjGOqaazX0YCyB",
+    "titre": "on a grave gagné de ouf",
+    "vues": 1,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5edd3a08-e53b-457f-ab09-a6de48ad8b57/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-18",
+    "duree": 50
+   }
   },
   {
    "login": "emmamarmotte",
@@ -366,7 +367,7 @@
    "clip": {
     "url": "https://www.twitch.tv/emmamarmotte/clip/TawdryCautiousMacaroniOSfrog-ZPiNUiylxOsrgl3u",
     "titre": "✨2eme jour avec les amis streamers ! 💛 | Fun & Friends💖",
-    "vues": 3,
+    "vues": 4,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a2bcec15-279b-4726-9101-f6d018eefa98/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-12",
     "duree": 30
@@ -435,7 +436,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 3,
+    "viewers": 8,
     "jeu": "R.E.P.O.",
     "titre": "REPO solo. objectif atteindre niveau 6",
     "depuis": "2026-12-18T23:23:47Z",
@@ -458,7 +459,7 @@
    "clip": {
     "url": "https://www.twitch.tv/foxylike14/clip/TardySplendidNigiriOptimizePrime-6ldyERTq7XmR5mfq",
     "titre": "mon esquive la plus parfaitement echoué",
-    "vues": 13,
+    "vues": 16,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/723e3c26-30d9-418e-baa3-d50403cb218a/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-17",
     "duree": 19
@@ -516,11 +517,11 @@
     "The Veil Express"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/galyssiane/clip/OutstandingCredulousPeafowlSuperVinlin-b3mqzCGABsQ2i9fz",
-    "titre": "The veil Express : On réussit une fin !",
-    "vues": 5,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/87e483bd-ec53-43a9-8a55-b8766747ad03/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-13",
+    "url": "https://www.twitch.tv/galyssiane/clip/AbnegateEmpathicEchidnaAMPEnergyCherry-bOyIiMktdTeRDpdX",
+    "titre": "WzBot CLIP | Début de la TTC : Petits meurtres entre streamers ! - Among us [!ttc !asso (by galyssia",
+    "vues": 11,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b7d6c074-1b65-4813-8747-48cdeeb518fd/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-18",
     "duree": 60
    }
   },
@@ -542,14 +543,7 @@
     "StarRupture",
     "Mini Monuments"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/hagosan/clip/SparklingProudGarbageSeemsGood-mPDjBOJ1u3W1Sa9x",
-    "titre": "C'est bon vu l'efficacité de l'IA on est safe (by aulit42369)",
-    "vues": 5,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/23fb858d-ca73-4bed-852b-231f0472d815/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-11",
-    "duree": 31
-   }
+   "clip": null
   },
   {
    "login": "hyroshimaeu",
@@ -588,7 +582,7 @@
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/InspiringBeautifulCrabPJSalt-e5ivmSzyHlkhzYp-",
     "titre": "FR_VT-  On passe la soirée avec notre démone favorite !!!",
-    "vues": 4,
+    "vues": 6,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8f06f030-a356-4083-86a1-a64790d903d8/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-17",
     "duree": 30
@@ -626,7 +620,14 @@
     "BOMBANANA!",
     "A Little to the Left"
    ],
-   "clip": null
+   "clip": {
+    "url": "https://www.twitch.tv/kristal_et_ses_ac/clip/AbstemiousAltruisticPrariedogDxCat-QMUFteLPHk3md89n",
+    "titre": "WzBot CLIP | ✦ ZELDA TOTK ✦ LE RETOUR ! | SONDAGE : On rush le fin ou ça slowrun ?  (by baka_saske)",
+    "vues": 3,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a946a4d6-6831-499d-ab00-102f2945136f/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-18",
+    "duree": 60
+   }
   },
   {
    "login": "laelya_",
@@ -824,12 +825,12 @@
     "PEAK"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/lylu_live/clip/ConcernedCautiousHumanFreakinStinkin-E7P3sgAJPYKlJGOG",
-    "titre": "la poupeooo",
-    "vues": 1,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0455e7ad-cca5-4848-9db0-d280ec5a52ef/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-17",
-    "duree": 30
+    "url": "https://www.twitch.tv/lylu_live/clip/TardyFantasticVanillaSquadGoals-tB8PMmTmEcaZxlqy",
+    "titre": "WzBot CLIP | Suis-je l'objet maudit ? PHASMOPHOBIA DROP !clip !lurk !discord (by lylu_live)",
+    "vues": 5,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/749c59a2-1fa4-479d-ac9f-af16ac483e3b/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-18",
+    "duree": 60
    }
   },
   {
@@ -1021,12 +1022,12 @@
     "Art"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/nabelle_/clip/AmusedGoodWalrusMcaT-loXIkyozVEzRlWB4",
-    "titre": "Le coin coin de Vanille !",
-    "vues": 25,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0266f8c6-aeb1-4fb5-be20-19ffc4498a29/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-11",
-    "duree": 55
+    "url": "https://www.twitch.tv/nabelle_/clip/IronicGiftedGooseTooSpicy-szqJCPekXGWlll7J",
+    "titre": "WAZOOOOO",
+    "vues": 7,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/be23ea15-5e27-44d7-b6c2-4eec15c4a7ba/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-15",
+    "duree": 30
    }
   },
   {
@@ -1071,7 +1072,14 @@
     "CRACK",
     "Scentkeeper: Tidy Up the Perfume Archive!"
    ],
-   "clip": null
+   "clip": {
+    "url": "https://www.twitch.tv/oko_san_/clip/BoxyBloodySoymilkCoolCat-GZGBZGymBVOzcVRl",
+    "titre": "jeteuse de sort en fait",
+    "vues": 1,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/05a134f6-ac97-4168-80e2-5c1eea458c15/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-18",
+    "duree": 23
+   }
   },
   {
    "login": "p_xline_",
@@ -1156,13 +1164,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": {
-    "viewers": 5,
-    "jeu": "Wrap House Simulator",
-    "titre": "[PC]Soiree detente avec les amis de Nocturnal | / | !serveur | !discord",
-    "depuis": "2026-12-18T20:34:18Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1298,12 +1300,12 @@
     "Just Chatting"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/unoceandedouceur/clip/CreativeSweetEagleTBCheesePull--o-BNcGRxioHHaAr",
-    "titre": "Océ découvre LA fonctionnalité avec les quêtes VDE 😎",
-    "vues": 21,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1bd71a7d-95d4-4b2d-bf05-759af8e28d51/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-11",
-    "duree": 21
+    "url": "https://www.twitch.tv/unoceandedouceur/clip/OddLuckyCoyoteKAPOW-Sf8Kv49XpbtgKLeL",
+    "titre": "\"Bonne soirée avec toi\"",
+    "vues": 3,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/cf46de46-765e-4857-b7b9-cc6234c98262/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-15",
+    "duree": 40
    }
   },
   {
@@ -1327,5 +1329,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T01:11:12.748Z"
+ "maj": "2026-12-19T02:08:12.280Z"
 }
