@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2379,
+  "heuresLive30": 2388,
   "followsGagnes30": 650,
   "periode": {
    "du": "2026-11-19",
@@ -45,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 8,
     "jeu": "Ink Watch",
     "titre": "🎄Live spécial Noel Partie 2❄️ Aprem chill⭐",
     "depuis": "2026-12-19T13:00:07Z",
@@ -171,7 +171,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
+    "viewers": 6,
     "jeu": "Ink Watch",
     "titre": "Patit cache cache entre amis",
     "depuis": "2026-12-19T19:58:05Z",
@@ -329,9 +329,9 @@
    "depuis": "2026-09-27",
    "live": {
     "viewers": 1,
-    "jeu": "Minecraft",
-    "titre": "🏹MC Be ~ On continue la 🏕survie avec les coupings ! - !réseaux",
-    "depuis": "2026-12-19T18:13:47Z",
+    "jeu": "Animal Crossing: New Horizons",
+    "titre": "🏝ACNH ~ On catalogues les collections spéciales !réseaux",
+    "depuis": "2026-12-19T20:41:39Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
    },
    "premierStream": "2024-08-12",
@@ -367,7 +367,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 15,
+    "viewers": 10,
     "jeu": "Ink Watch",
     "titre": "✨ GROS LIVE 💛 | Fun & Chill 💖",
     "depuis": "2026-12-19T15:18:44Z",
@@ -524,7 +524,7 @@
    "live": {
     "viewers": 3,
     "jeu": "Special Events",
-    "titre": "TTC  jour 2: Un peu de jeux de société dans ce monde de brute! C'est ici !  [!ttc !asso !don !rulesttc !shop]",
+    "titre": "TTC  jour 2: Un peu de jeux de société dans ce monde de brute! Forêt Mixte !  [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-19T19:21:54Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
    },
@@ -643,7 +643,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 10,
+    "viewers": 8,
     "jeu": "PEAK",
     "titre": "1✦ PEAK ✦ Ivres, ils tentent l'ascension du sommet ! avec @le_chat_n0ir_ , @kitsym__  et @lenfileur2perles | #rushto500follows",
     "depuis": "2026-12-19T19:23:04Z",
@@ -695,7 +695,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 4,
+    "viewers": 2,
     "jeu": "Path of Exile 2",
     "titre": "🔴POE 2 L`OMBRE ET LA MAGIE NOIR .... LE DUO ET LANCER",
     "depuis": "2026-12-19T14:40:04Z",
@@ -1385,5 +1385,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T20:07:48.923Z"
+ "maj": "2026-12-19T21:07:51.789Z"
 }
