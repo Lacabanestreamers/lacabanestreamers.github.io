@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2351,
+  "heuresLive30": 2359,
   "followsGagnes30": 641,
   "periode": {
    "du": "2026-11-19",
@@ -46,7 +46,7 @@
    "depuis": "2026-09-20",
    "live": {
     "viewers": 14,
-    "jeu": "Supermarket Chaos",
+    "jeu": "Dressmaker (2026)",
     "titre": "🎄Live spécial Noel Partie 2❄️ Aprem chill⭐",
     "depuis": "2026-12-19T13:00:07Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
@@ -361,7 +361,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 12,
     "jeu": "Art",
     "titre": "✨ GROS LIVE 💛 | Fun & Chill 💖",
     "depuis": "2026-12-19T15:18:44Z",
@@ -433,7 +433,8 @@
    "premierStream": null,
    "succes": [],
    "jeux": [
-    "Norland"
+    "Norland",
+    "Phasmophobia"
    ],
    "clip": null
   },
@@ -446,7 +447,7 @@
    "staff": false,
    "depuis": "2026-12-18",
    "live": {
-    "viewers": 1,
+    "viewers": 3,
     "jeu": "Pokémon Pokopia",
     "titre": "[ Pokopia ] Un peu de construction par ici !!!!! Le Minecraft pokemon c'est par ici <3",
     "depuis": "2026-12-19T15:26:00Z",
@@ -454,7 +455,9 @@
    },
    "premierStream": null,
    "succes": [],
-   "jeux": [],
+   "jeux": [
+    "Pokémon Pokopia"
+   ],
    "clip": null
   },
   {
@@ -525,7 +528,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 15,
     "jeu": "Special Events",
     "titre": "TTC  jour 2: Lecture à plusieurs voix  Besoin d'un boost de tranquilité? C'est ici !  [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-19T12:49:33Z",
@@ -1257,7 +1260,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 15,
+    "viewers": 20,
     "jeu": "Night Crew",
     "titre": "Gérer un mall de nuit? LE REVE? Ou pas! Découverte #NightCrewGame #keymailer",
     "depuis": "2026-12-19T13:47:47Z",
@@ -1371,5 +1374,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T16:07:49.739Z"
+ "maj": "2026-12-19T17:07:52.994Z"
 }
