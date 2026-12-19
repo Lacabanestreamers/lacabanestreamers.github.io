@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2329,
+  "heuresLive30": 2330,
   "followsGagnes30": 642,
   "periode": {
    "du": "2026-11-19",
@@ -703,7 +703,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
+    "viewers": 6,
     "jeu": "Disney Dreamlight Valley",
     "titre": "🐰Retour chez mickey et ses amis",
     "depuis": "2026-12-19T08:29:40Z",
@@ -721,8 +721,8 @@
     "We Were Here Tomorrow",
     "Little Nightmares III",
     "Dead Space 3",
-    "Games + Demos",
-    "Disney Dreamlight Valley"
+    "Disney Dreamlight Valley",
+    "Games + Demos"
    ],
    "clip": null
   },
@@ -1329,5 +1329,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T09:07:58.729Z"
+ "maj": "2026-12-19T10:08:00.218Z"
 }
