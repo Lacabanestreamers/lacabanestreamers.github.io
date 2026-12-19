@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2327,
+  "heuresLive30": 2328,
   "followsGagnes30": 628,
   "periode": {
    "du": "2026-11-19",
@@ -436,7 +436,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 9,
+    "viewers": 7,
     "jeu": "R.E.P.O.",
     "titre": "REPO solo. objectif atteindre niveau 6",
     "depuis": "2026-12-18T23:23:47Z",
@@ -1329,5 +1329,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T03:07:59.309Z"
+ "maj": "2026-12-19T04:07:53.217Z"
 }
