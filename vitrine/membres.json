@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2388,
+  "heuresLive30": 2397,
   "followsGagnes30": 650,
   "periode": {
    "du": "2026-11-19",
@@ -45,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
+    "viewers": 10,
     "jeu": "Ink Watch",
     "titre": "🎄Live spécial Noel Partie 2❄️ Aprem chill⭐",
     "depuis": "2026-12-19T13:00:07Z",
@@ -328,7 +328,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 1,
+    "viewers": 4,
     "jeu": "Animal Crossing: New Horizons",
     "titre": "🏝ACNH ~ On catalogues les collections spéciales !réseaux",
     "depuis": "2026-12-19T20:41:39Z",
@@ -367,7 +367,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 8,
     "jeu": "Ink Watch",
     "titre": "✨ GROS LIVE 💛 | Fun & Chill 💖",
     "depuis": "2026-12-19T15:18:44Z",
@@ -521,13 +521,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 3,
-    "jeu": "Special Events",
-    "titre": "TTC  jour 2: Un peu de jeux de société dans ce monde de brute! Forêt Mixte !  [!ttc !asso !don !rulesttc !shop]",
-    "depuis": "2026-12-19T19:21:54Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -656,7 +650,7 @@
     "Miniatures & Models",
     "The Legend of Zelda: Tears of the Kingdom",
     "BOMBANANA!",
-    "A Little to the Left"
+    "PEAK"
    ],
    "clip": {
     "url": "https://www.twitch.tv/kristal_et_ses_ac/clip/AbstemiousAltruisticPrariedogDxCat-QMUFteLPHk3md89n",
@@ -695,7 +689,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "Path of Exile 2",
     "titre": "🔴POE 2 L`OMBRE ET LA MAGIE NOIR .... LE DUO ET LANCER",
     "depuis": "2026-12-19T14:40:04Z",
@@ -1083,7 +1077,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 1,
     "jeu": "Euro Truck Simulator 2",
     "titre": "Bonsoir,on prend la route  pour une nouvelle aventure  ! Ambiance cosy et bonne humeur !!!!",
     "depuis": "2026-12-19T19:27:09Z",
@@ -1270,13 +1264,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 21,
-    "jeu": "Undusted: Letters from the Past",
-    "titre": "On fait le poussière des souvenirs <3 #UndustedLettersfromthePast #keymailer",
-    "depuis": "2026-12-19T13:47:47Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1385,5 +1373,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T21:07:51.789Z"
+ "maj": "2026-12-19T22:00:32.051Z"
 }
