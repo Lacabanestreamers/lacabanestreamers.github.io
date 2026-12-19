@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2344,
+  "heuresLive30": 2351,
   "followsGagnes30": 641,
   "periode": {
    "du": "2026-11-19",
@@ -321,7 +321,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Splatoon 3",
+    "titre": "🦑Splatoon 3 ~ MULTI ensemble ! - !CA !réseaux",
+    "depuis": "2026-12-19T15:15:55Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
+   },
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -354,7 +360,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 10,
+    "jeu": "Art",
+    "titre": "✨ GROS LIVE 💛 | Fun & Chill 💖",
+    "depuis": "2026-12-19T15:18:44Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
+   },
    "premierStream": "2025-05-25",
    "succes": [
     {
@@ -411,7 +423,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-17",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "Phasmophobia",
+    "titre": "Les bracasses se mettent en chasse !",
+    "depuis": "2026-12-19T15:09:44Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ewillia_-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -427,7 +445,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-18",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Pokémon Pokopia",
+    "titre": "[ Pokopia ] Un peu de construction par ici !!!!! Le Minecraft pokemon c'est par ici <3",
+    "depuis": "2026-12-19T15:26:00Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [],
@@ -501,9 +525,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 15,
+    "viewers": 11,
     "jeu": "Special Events",
-    "titre": "TTC  jour 2 :Un loup, deux loups… beaucoup trop de loups ! josiane pichet a votre service!  Lycans 2  [!ttc !asso !don !rulesttc !shop]",
+    "titre": "TTC  jour 2: Lecture à plusieurs voix  Besoin d'un boost de tranquilité? C'est ici !  [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-19T12:49:33Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
    },
@@ -663,7 +687,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 2,
+    "viewers": 4,
     "jeu": "Path of Exile 2",
     "titre": "🔴POE 2 L`OMBRE ET LA MAGIE NOIR .... LE DUO ET LANCER",
     "depuis": "2026-12-19T14:40:04Z",
@@ -720,13 +744,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 4,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "🐰Retour chez mickey et ses amis",
-    "depuis": "2026-12-19T13:30:06Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_liiapin-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2022-04-19",
    "succes": [
     {
@@ -737,8 +755,8 @@
    ],
    "jeux": [
     "We Were Here Tomorrow",
-    "Little Nightmares III",
     "Disney Dreamlight Valley",
+    "Little Nightmares III",
     "Dead Space 3",
     "Games + Demos"
    ],
@@ -1026,13 +1044,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 9,
-    "jeu": "Art",
-    "titre": "[FR] Après-midi COLO & Chill | Coloriage Mystère | !discord !commandes",
-    "depuis": "2026-12-19T13:00:09Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1062,13 +1074,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 1,
-    "jeu": "World of Warcraft",
-    "titre": "Bonjour,on prend le chemin de kalimdor pour une nouvelle aventure  ! Ambiance cosy et bonne humeur !!!!",
-    "depuis": "2026-12-19T11:16:08Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1251,7 +1257,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 11,
+    "viewers": 15,
     "jeu": "Night Crew",
     "titre": "Gérer un mall de nuit? LE REVE? Ou pas! Découverte #NightCrewGame #keymailer",
     "depuis": "2026-12-19T13:47:47Z",
@@ -1365,5 +1371,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T15:07:52.526Z"
+ "maj": "2026-12-19T16:07:49.739Z"
 }
