@@ -7,8 +7,8 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2367,
-  "followsGagnes30": 641,
+  "heuresLive30": 2373,
+  "followsGagnes30": 650,
   "periode": {
    "du": "2026-11-19",
    "au": "2026-12-19"
@@ -45,8 +45,8 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 15,
-    "jeu": "Dressmaker (2026)",
+    "viewers": 13,
+    "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
     "titre": "🎄Live spécial Noel Partie 2❄️ Aprem chill⭐",
     "depuis": "2026-12-19T13:00:07Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
@@ -63,8 +63,8 @@
     "Disney Dreamlight Valley",
     "It Takes Two",
     "Just Chatting",
-    "7 Days to Die",
-    "Overwatch"
+    "Dressmaker (2026)",
+    "7 Days to Die"
    ],
    "clip": {
     "url": "https://www.twitch.tv/aly0806/clip/ObesePleasantHerdPJSalt-ycDWSjdAp9o1oSU2",
@@ -321,7 +321,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 0,
+    "jeu": "Minecraft",
+    "titre": "🏹MC Be ~ On continue la 🏕survie avec les coupings ! - !réseaux",
+    "depuis": "2026-12-19T18:13:47Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
+   },
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -355,7 +361,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 17,
+    "viewers": 21,
     "jeu": "Art",
     "titre": "✨ GROS LIVE 💛 | Fun & Chill 💖",
     "depuis": "2026-12-19T15:18:44Z",
@@ -516,7 +522,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
+    "viewers": 14,
     "jeu": "Special Events",
     "titre": "TTC  jour 2: Lecture à plusieurs voix  Besoin d'un boost de tranquilité? C'est ici !  [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-19T12:49:33Z",
@@ -524,6 +530,11 @@
    },
    "premierStream": "2024-06-17",
    "succes": [
+    {
+     "type": "palier",
+     "palier": 850,
+     "date": "2026-12-19"
+    },
     {
      "type": "palier",
      "palier": 800,
@@ -678,7 +689,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "Path of Exile 2",
     "titre": "🔴POE 2 L`OMBRE ET LA MAGIE NOIR .... LE DUO ET LANCER",
     "depuis": "2026-12-19T14:40:04Z",
@@ -1248,7 +1259,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 18,
+    "viewers": 17,
     "jeu": "Night Crew",
     "titre": "Gérer un mall de nuit? LE REVE? Ou pas! Découverte #NightCrewGame #keymailer",
     "depuis": "2026-12-19T13:47:47Z",
@@ -1362,5 +1373,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T18:07:55.020Z"
+ "maj": "2026-12-19T18:16:01.094Z"
 }
