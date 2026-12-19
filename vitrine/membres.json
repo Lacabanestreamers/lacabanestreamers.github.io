@@ -45,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
+    "viewers": 14,
     "jeu": "Supermarket Chaos",
     "titre": "🎄Live spécial Noel Partie 2❄️ Aprem chill⭐",
     "depuis": "2026-12-19T13:00:07Z",
@@ -501,9 +501,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 7,
+    "viewers": 15,
     "jeu": "Special Events",
-    "titre": "TTC  jour 2 :Un loup, deux loups… beaucoup trop de loups ! Lycans 2  [!ttc !asso !don !rulesttc !shop]",
+    "titre": "TTC  jour 2 :Un loup, deux loups… beaucoup trop de loups ! josiane pichet a votre service!  Lycans 2  [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-19T12:49:33Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
    },
@@ -662,7 +662,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Path of Exile 2",
+    "titre": "🔴POE 2 L`OMBRE ET LA MAGIE NOIR .... LE DUO ET LANCER",
+    "depuis": "2026-12-19T14:40:04Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -1021,7 +1027,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 8,
+    "viewers": 9,
     "jeu": "Art",
     "titre": "[FR] Après-midi COLO & Chill | Coloriage Mystère | !discord !commandes",
     "depuis": "2026-12-19T13:00:09Z",
@@ -1057,9 +1063,9 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
-    "jeu": "Euro Truck Simulator 2",
-    "titre": "Bonjour,on prend la route pour une nouvelle aventure sur ETS2 ! Ambiance cosy, paysages hivernaux et bonne humeur !!!!",
+    "viewers": 1,
+    "jeu": "World of Warcraft",
+    "titre": "Bonjour,on prend le chemin de kalimdor pour une nouvelle aventure  ! Ambiance cosy et bonne humeur !!!!",
     "depuis": "2026-12-19T11:16:08Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
    },
@@ -1245,7 +1251,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 9,
+    "viewers": 11,
     "jeu": "Night Crew",
     "titre": "Gérer un mall de nuit? LE REVE? Ou pas! Découverte #NightCrewGame #keymailer",
     "depuis": "2026-12-19T13:47:47Z",
@@ -1359,5 +1365,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T14:07:53.088Z"
+ "maj": "2026-12-19T15:07:52.526Z"
 }
