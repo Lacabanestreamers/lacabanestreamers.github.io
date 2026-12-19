@@ -8,10 +8,10 @@
   "affilies": 50,
   "nouveaux30": 10,
   "heuresLive30": 2329,
-  "followsGagnes30": 628,
+  "followsGagnes30": 642,
   "periode": {
    "du": "2026-11-19",
-   "au": "2026-12-18"
+   "au": "2026-12-19"
   }
  },
  "agenda": [],
@@ -254,9 +254,9 @@
    "jeux": [
     "Disney Dreamlight Valley",
     "Petit Planet",
-    "Planet Zoo 2",
     "Invokyr",
-    "The Sims 4"
+    "The Sims 4",
+    "Planet Zoo 2"
    ],
    "clip": {
     "url": "https://www.twitch.tv/chezelodie/clip/AcceptableKitschyToothCoolCat-WWhP79Jec8U03fSD",
@@ -391,8 +391,8 @@
     }
    ],
    "jeux": [
-    "Disney Dreamlight Valley",
     "Hogwarts Legacy",
+    "Disney Dreamlight Valley",
     "Red Dead Redemption II"
    ],
    "clip": null
@@ -1094,10 +1094,10 @@
    ],
    "jeux": [
     "The Sims 4",
-    "Phasmophobia",
     "Jurassic Architect",
     "Waterpark Simulator",
-    "Petit Planet"
+    "Petit Planet",
+    "Phasmophobia"
    ],
    "clip": null
   },
@@ -1183,8 +1183,8 @@
    "jeux": [
     "Among Us",
     "Cat Chaos Tidy Up",
-    "TV Archive: Tidy Up Together",
     "R.E.P.O.",
+    "TV Archive: Tidy Up Together",
     "Tidy Bakery"
    ],
    "clip": null
@@ -1323,5 +1323,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T05:07:49.300Z"
+ "maj": "2026-12-19T07:45:10.753Z"
 }
