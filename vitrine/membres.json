@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2319,
+  "heuresLive30": 2323,
   "followsGagnes30": 628,
   "periode": {
    "du": "2026-11-19",
@@ -45,7 +45,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 12,
+    "viewers": 11,
     "jeu": "Disney Dreamlight Valley",
     "titre": "🎄Live spécial Noel Partie 1❄️ Soirée pyjpyj⭐",
     "depuis": "2026-12-18T20:33:23Z",
@@ -499,13 +499,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 15,
-    "jeu": "Special Events",
-    "titre": "TTC  jour 1 : Petite Lecture du soir ! viens te poser chill et endors toi avec nous !  [!ttc !asso !don !rulesttc !shop]",
-    "depuis": "2026-12-18T18:54:36Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -1163,7 +1157,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "Wrap House Simulator",
     "titre": "[PC]Soiree detente avec les amis de Nocturnal | / | !serveur | !discord",
     "depuis": "2026-12-18T20:34:18Z",
@@ -1333,5 +1327,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T00:07:50.981Z"
+ "maj": "2026-12-19T01:07:51.184Z"
 }
