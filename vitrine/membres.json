@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2370,
+  "heuresLive30": 2373,
   "followsGagnes30": 655,
   "periode": {
    "du": "2026-11-20",
@@ -409,7 +409,7 @@
    "staff": false,
    "depuis": "2026-12-18",
    "live": {
-    "viewers": 1,
+    "viewers": 2,
     "jeu": "Pokémon Pokopia",
     "titre": "[ Pokopia ] Un peu de construction par ici !!!!! Le Minecraft pokemon c'est par ici <3",
     "depuis": "2026-12-20T16:34:56Z",
@@ -489,7 +489,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 25,
+    "viewers": 27,
     "jeu": "Special Events",
     "titre": "TTC JOUR 3: LEGO TIME! [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-20T11:02:42Z",
@@ -1339,5 +1339,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-20T17:08:04.131Z"
+ "maj": "2026-12-20T17:11:54.142Z"
 }
