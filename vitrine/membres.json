@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2334,
+  "heuresLive30": 2335,
   "followsGagnes30": 632,
   "periode": {
    "du": "2026-11-20",
@@ -644,13 +644,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 3,
-    "jeu": "Path of Exile 2",
-    "titre": "🔴POE 2 L`OMBRE ET LA MAGIE NOIR .... LE DUO ET LANCER",
-    "depuis": "2026-12-19T14:40:04Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -1323,5 +1317,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-20T02:08:15.276Z"
+ "maj": "2026-12-20T03:07:52.587Z"
 }
