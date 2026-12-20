@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2327,
+  "heuresLive30": 2331,
   "followsGagnes30": 632,
   "periode": {
    "du": "2026-11-20",
@@ -44,13 +44,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 12,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "🎄Live spécial Noel Partie 2❄️ Soirée chill⭐",
-    "depuis": "2026-12-19T13:00:07Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -322,7 +316,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 4,
+    "viewers": 2,
     "jeu": "Animal Crossing: New Horizons",
     "titre": "🏝ACNH ~ On catalogues les collections spéciales !réseaux",
     "depuis": "2026-12-19T20:41:39Z",
@@ -379,8 +373,8 @@
     "Disney Dreamlight Valley",
     "Art",
     "Among Us",
-    "R.E.P.O.",
-    "Ink Watch"
+    "Petit Planet",
+    "R.E.P.O."
    ],
    "clip": {
     "url": "https://www.twitch.tv/emmamarmotte/clip/TawdryCautiousMacaroniOSfrog-ZPiNUiylxOsrgl3u",
@@ -1355,5 +1349,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-20T00:07:55.084Z"
+ "maj": "2026-12-20T00:46:31.900Z"
 }
