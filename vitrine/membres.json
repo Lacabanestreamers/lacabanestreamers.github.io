@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2331,
+  "heuresLive30": 2334,
   "followsGagnes30": 632,
   "periode": {
    "du": "2026-11-20",
@@ -60,14 +60,7 @@
     "7 Days to Die",
     "Overwatch"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/aly0806/clip/ObesePleasantHerdPJSalt-ycDWSjdAp9o1oSU2",
-    "titre": "WzBot CLIP | ✨Aprem des streameur de la Cabane!!! Dans les rire et la bon humeur✨ (by nanoubananou)",
-    "vues": 14,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e0e2cfdd-de87-4001-85fb-13878595a5e6/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-12",
-    "duree": 60
-   }
+   "clip": null
   },
   {
    "login": "ameflech",
@@ -124,7 +117,7 @@
    "clip": {
     "url": "https://www.twitch.tv/asakha/clip/SmallModernTurtleBibleThump-2_SYN2ZVbi8ZHv_G",
     "titre": "🎲 Mardi c'est Survie ! | La taverne organise une soirée jeux. Mauvaise idée w/ M'dame @Galyssiane \ud83d",
-    "vues": 3,
+    "vues": 5,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/72524488-24f1-41ef-9341-12d13c0f86a7/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-15",
     "duree": 30
@@ -258,14 +251,7 @@
     "The Sims 4",
     "Planet Zoo 2"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/chezelodie/clip/AcceptableKitschyToothCoolCat-WWhP79Jec8U03fSD",
-    "titre": "WzBot CLIP | 🔪 L'imposteur est parmi nous... et c'est sûrement pas moi 😇 (by calo_vt)",
-    "vues": 13,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c4674054-42dc-434c-8ecb-9c126ccaaee0/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-12",
-    "duree": 60
-   }
+   "clip": null
   },
   {
    "login": "cosy_loutte",
@@ -315,13 +301,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 3,
-    "jeu": "Animal Crossing: New Horizons",
-    "titre": "🏝ACNH ~ On catalogues les collections spéciales !réseaux",
-    "depuis": "2026-12-19T20:41:39Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -335,12 +315,12 @@
     "Splatoon 3",
     "The Survivalists",
     "Pokémon Quest",
-    "Tomodachi Life: Living the Dream"
+    "Animal Crossing: New Horizons"
    ],
    "clip": {
     "url": "https://www.twitch.tv/elegaming__/clip/SavageDifferentTubersNerfRedBlaster-XvAjGOqaazX0YCyB",
     "titre": "on a grave gagné de ouf",
-    "vues": 1,
+    "vues": 3,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5edd3a08-e53b-457f-ab09-a6de48ad8b57/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-18",
     "duree": 50
@@ -354,13 +334,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 7,
-    "jeu": "Petit Planet",
-    "titre": "✨ GROS LIVE 💛 | Fun & Chill 💖",
-    "depuis": "2026-12-19T15:18:44Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-05-25",
    "succes": [
     {
@@ -377,11 +351,11 @@
     "R.E.P.O."
    ],
    "clip": {
-    "url": "https://www.twitch.tv/emmamarmotte/clip/TawdryCautiousMacaroniOSfrog-ZPiNUiylxOsrgl3u",
-    "titre": "✨2eme jour avec les amis streamers ! 💛 | Fun & Friends💖",
-    "vues": 4,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a2bcec15-279b-4726-9101-f6d018eefa98/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-12",
+    "url": "https://www.twitch.tv/emmamarmotte/clip/RacyApatheticKangarooDoubleRainbow-KEKVMfW5xs4abzqv",
+    "titre": "✨ GROS LIVE 💛 | Fun & Chill 💖",
+    "vues": 1,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c46afbb1-d7a8-4d8f-a115-6f8957af2d2e/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-19",
     "duree": 30
    }
   },
@@ -495,7 +469,7 @@
    "clip": {
     "url": "https://www.twitch.tv/galaadours/clip/EntertainingThankfulPorcupineWow-BhdFXBspvYTG1eoO",
     "titre": "indi pete un boulon",
-    "vues": 6,
+    "vues": 9,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ac97abc8-4f1f-411d-9fbc-06c3ef37a3b7/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-15",
     "duree": 41
@@ -531,10 +505,10 @@
     "The Veil Express"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/galyssiane/clip/AbnegateEmpathicEchidnaAMPEnergyCherry-bOyIiMktdTeRDpdX",
-    "titre": "WzBot CLIP | Début de la TTC : Petits meurtres entre streamers ! - Among us [!ttc !asso (by galyssia",
-    "vues": 11,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b7d6c074-1b65-4813-8747-48cdeeb518fd/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "url": "https://www.twitch.tv/galyssiane/clip/SeductiveCalmArugulaFailFish-0KgpovYBcwKSReKS",
+    "titre": "WzBot CLIP | TTC  jour 1 : La sécurité au travail ? Jamais entendu parler. Lethal Comp (by yukaho_35",
+    "vues": 14,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c95d80bf-84ef-4e28-a5dd-ff24eba4afde/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-18",
     "duree": 60
    }
@@ -596,7 +570,7 @@
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/InspiringBeautifulCrabPJSalt-e5ivmSzyHlkhzYp-",
     "titre": "FR_VT-  On passe la soirée avec notre démone favorite !!!",
-    "vues": 6,
+    "vues": 9,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8f06f030-a356-4083-86a1-a64790d903d8/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-17",
     "duree": 30
@@ -637,7 +611,7 @@
    "clip": {
     "url": "https://www.twitch.tv/kristal_et_ses_ac/clip/AbstemiousAltruisticPrariedogDxCat-QMUFteLPHk3md89n",
     "titre": "WzBot CLIP | ✦ ZELDA TOTK ✦ LE RETOUR ! | SONDAGE : On rush le fin ou ça slowrun ?  (by baka_saske)",
-    "vues": 3,
+    "vues": 6,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a946a4d6-6831-499d-ab00-102f2945136f/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-18",
     "duree": 60
@@ -671,7 +645,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 5,
+    "viewers": 3,
     "jeu": "Path of Exile 2",
     "titre": "🔴POE 2 L`OMBRE ET LA MAGIE NOIR .... LE DUO ET LANCER",
     "depuis": "2026-12-19T14:40:04Z",
@@ -781,10 +755,10 @@
     "Just Chatting"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/lilyth_minerva/clip/KindDeliciousPhoneANELE-hjbNSPKcoMXPdnQS",
-    "titre": "WzBot CLIP | 🔞mets tes baskets et vient te promener avec nous 🥾/ !discord !clip !k (by nanoubanano",
-    "vues": 9,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a5602090-0636-47e9-a186-647af8b8b76c/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "url": "https://www.twitch.tv/lilyth_minerva/clip/FaintPoliteAlpacaArgieB8-Ce67OUkw92zep-sc",
+    "titre": "WzBot CLIP | 🔞mets tes baskets et vient te promener avec nous 🥾/ !discord !clip !k (by nezukochan9",
+    "vues": 12,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e257124b-71c3-4eaa-8f71-fc672cb01be1/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-15",
     "duree": 60
    }
@@ -847,7 +821,7 @@
    "clip": {
     "url": "https://www.twitch.tv/lylu_live/clip/TardyFantasticVanillaSquadGoals-tB8PMmTmEcaZxlqy",
     "titre": "WzBot CLIP | Suis-je l'objet maudit ? PHASMOPHOBIA DROP !clip !lurk !discord (by lylu_live)",
-    "vues": 5,
+    "vues": 6,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/749c59a2-1fa4-479d-ac9f-af16ac483e3b/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-18",
     "duree": 60
@@ -937,12 +911,12 @@
     "MECCHA CHAMELEON"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/melpastelplay/clip/GoodFancyPepperoniBibleThump-W38xdKqWaTpUl3FV",
-    "titre": "bon anniversaire !!!!!",
-    "vues": 7,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/23b04671-1185-4db2-a3b9-0cd456a61981/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-12",
-    "duree": 48
+    "url": "https://www.twitch.tv/melpastelplay/clip/HardHardBeeTBTacoRight-aj2ocuYXl0tXIyYp",
+    "titre": "vivement les 200 follows .. jpp 🤣",
+    "vues": 5,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c7b93803-0c31-4751-a221-f0d132e69f3f/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-18",
+    "duree": 60
    }
   },
   {
@@ -1044,7 +1018,7 @@
    "clip": {
     "url": "https://www.twitch.tv/nabelle_/clip/IronicGiftedGooseTooSpicy-szqJCPekXGWlll7J",
     "titre": "WAZOOOOO",
-    "vues": 7,
+    "vues": 11,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/be23ea15-5e27-44d7-b6c2-4eec15c4a7ba/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-15",
     "duree": 30
@@ -1269,7 +1243,7 @@
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/SourResourcefulPlumberChocolateRain-YSoOCPHaGepJf840",
     "titre": "Session test multi! #Overdue #keymailer",
-    "vues": 8,
+    "vues": 9,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ab4883c6-0467-4292-a1b7-65eba5c1eea1/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-14",
     "duree": 30
@@ -1322,7 +1296,7 @@
    "clip": {
     "url": "https://www.twitch.tv/unoceandedouceur/clip/OddLuckyCoyoteKAPOW-Sf8Kv49XpbtgKLeL",
     "titre": "\"Bonne soirée avec toi\"",
-    "vues": 3,
+    "vues": 4,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/cf46de46-765e-4857-b7b9-cc6234c98262/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-15",
     "duree": 40
@@ -1349,5 +1323,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-20T01:07:49.939Z"
+ "maj": "2026-12-20T02:08:15.276Z"
 }
