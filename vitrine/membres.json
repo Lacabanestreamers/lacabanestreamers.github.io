@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2377,
+  "heuresLive30": 2379,
   "followsGagnes30": 657,
   "periode": {
    "du": "2026-11-20",
@@ -483,7 +483,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 25,
+    "viewers": 22,
     "jeu": "Special Events",
     "titre": "TTC JOUR 3:On veille sur la forêt, ensemble contre le cancer 🔥❤️[!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-20T11:02:42Z",
@@ -1162,7 +1162,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "AION 2",
+    "titre": "[PC] de retour sur aion 2 | / | !serveur | !discord",
+    "depuis": "2026-12-20T20:07:31Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
+   },
    "premierStream": "2023-01-17",
    "succes": [],
    "jeux": [
@@ -1219,9 +1225,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 16,
-    "jeu": "Tidy Backpack",
-    "titre": "On range notre sac à dos! #tidybackpack_itfl #keymailer",
+    "viewers": 13,
+    "jeu": "Petit Planet",
+    "titre": "On finit sur Petit planet!",
     "depuis": "2026-12-20T14:15:29Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1333,5 +1339,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-20T20:07:52.104Z"
+ "maj": "2026-12-20T21:07:54.896Z"
 }
