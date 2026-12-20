@@ -7,8 +7,8 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2342,
-  "followsGagnes30": 653,
+  "heuresLive30": 2348,
+  "followsGagnes30": 655,
   "periode": {
    "du": "2026-11-20",
    "au": "2026-12-20"
@@ -91,7 +91,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 7,
+    "viewers": 10,
     "jeu": "theHunter: Call of the Wild",
     "titre": "the hunter on chasse le gold !! quete TEXAS pt23",
     "depuis": "2026-12-20T09:32:35Z",
@@ -463,7 +463,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 12,
+    "viewers": 11,
     "jeu": "World of Warcraft",
     "titre": "On va continuer notre pexing de druide ^^",
     "depuis": "2026-12-20T10:14:24Z",
@@ -495,7 +495,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 17,
+    "viewers": 18,
     "jeu": "Special Events",
     "titre": "TTC JOUR 3: Un peu de Lego pour commencer la journée ?  [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-20T11:02:42Z",
@@ -872,7 +872,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 2,
+    "viewers": 4,
     "jeu": "Curious Expedition",
     "titre": "Concours d'égo avec Arca",
     "depuis": "2026-12-20T09:09:44Z",
@@ -950,7 +950,7 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 16,
+    "viewers": 14,
     "jeu": "Dead by Daylight",
     "titre": "En route vers la sortie !",
     "depuis": "2026-12-20T08:13:13Z",
@@ -1357,5 +1357,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-20T12:00:35.044Z"
+ "maj": "2026-12-20T12:07:49.802Z"
 }
