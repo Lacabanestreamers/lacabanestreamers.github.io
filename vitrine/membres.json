@@ -483,7 +483,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 20,
+    "viewers": 18,
     "jeu": "Special Events",
     "titre": "TTC JOUR 3:On veille sur la forêt, ensemble contre le cancer 🔥❤️[!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-20T11:02:42Z",
@@ -1163,9 +1163,9 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 6,
-    "jeu": "AION 2",
-    "titre": "[PC] de retour sur aion 2 | / | !serveur | !discord",
+    "viewers": 7,
+    "jeu": "ROBLOX",
+    "titre": "[PC] roblox avec la team | / | !serveur | !discord",
     "depuis": "2026-12-20T20:07:31Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
    },
@@ -1340,5 +1340,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-20T21:27:47.302Z"
+ "maj": "2026-12-20T22:07:50.539Z"
 }
