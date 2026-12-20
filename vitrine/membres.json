@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2358,
+  "heuresLive30": 2362,
   "followsGagnes30": 655,
   "periode": {
    "du": "2026-11-20",
@@ -483,9 +483,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 21,
+    "viewers": 19,
     "jeu": "Special Events",
-    "titre": "TTC JOUR 3: DES PATATES CONTRE LE CANCER !  Party Animals : on se cogne pour la bonne cause! [!ttc !asso !don !rulesttc !shop]",
+    "titre": "TTC JOUR 3: LEGO TIME! [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-20T11:02:42Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
    },
@@ -547,7 +547,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 15,
+    "viewers": 14,
     "jeu": "Sea of Thieves",
     "titre": "FR_VT-  On joue au pirates aujourd'hui avec @evoly_shiny",
     "depuis": "2026-12-20T12:55:33Z",
@@ -865,13 +865,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 4,
-    "jeu": "Curious Expedition",
-    "titre": "Concours d'égo avec Arca",
-    "depuis": "2026-12-20T12:30:00Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-08",
    "succes": [
     {
@@ -881,9 +875,9 @@
     }
    ],
    "jeux": [
+    "Curious Expedition",
     "Slime Rancher 2",
     "Dungeon of the Endless",
-    "Curious Expedition",
     "Planet Crafter",
     "Besiege"
    ],
@@ -1049,7 +1043,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "World of Warcraft",
     "titre": "Bonjour, les Foxys, préparez vos armes et vos potions ! 🦊 On repart à l’aventure en Azeroth pour un moment de détente.Pour la Horde !",
     "depuis": "2026-12-20T10:17:50Z",
@@ -1236,7 +1230,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 14,
+    "jeu": "Tom the Postgirl",
+    "titre": "RP La poste en tout pipou (ou pas?) #tomthepostgirl #keymailer",
+    "depuis": "2026-12-20T14:15:29Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1345,5 +1345,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-20T14:07:53.614Z"
+ "maj": "2026-12-20T15:07:58.124Z"
 }
