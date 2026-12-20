@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2366,
+  "heuresLive30": 2370,
   "followsGagnes30": 655,
   "periode": {
    "du": "2026-11-20",
@@ -408,7 +408,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-18",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Pokémon Pokopia",
+    "titre": "[ Pokopia ] Un peu de construction par ici !!!!! Le Minecraft pokemon c'est par ici <3",
+    "depuis": "2026-12-20T16:34:56Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -425,7 +431,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": null,
-   "premierStream": null,
+   "premierStream": "2026-06-01",
    "succes": [
     {
      "type": "palier",
@@ -483,7 +489,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 22,
+    "viewers": 25,
     "jeu": "Special Events",
     "titre": "TTC JOUR 3: LEGO TIME! [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-20T11:02:42Z",
@@ -546,13 +552,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 15,
-    "jeu": "Sea of Thieves",
-    "titre": "FR_VT-  On joue au pirates aujourd'hui avec @evoly_shiny",
-    "depuis": "2026-12-20T12:55:33Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -956,7 +956,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": null,
-   "premierStream": null,
+   "premierStream": "2025-03-21",
    "succes": [],
    "jeux": [
     "Fortnite",
@@ -1042,13 +1042,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 3,
-    "jeu": "World of Warcraft",
-    "titre": "Bonjour, les Foxys, préparez vos armes et vos potions ! 🦊 On repart à l’aventure en Azeroth pour un moment de détente.Pour la Horde !",
-    "depuis": "2026-12-20T10:17:50Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1175,7 +1169,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": null,
-   "premierStream": null,
+   "premierStream": "2023-01-17",
    "succes": [],
    "jeux": [
     "Skull and Bones",
@@ -1231,9 +1225,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 16,
-    "jeu": "Tom the Postgirl",
-    "titre": "RP La poste en tout pipou (ou pas?) #tomthepostgirl #keymailer",
+    "viewers": 18,
+    "jeu": "Feathered Fortune",
+    "titre": "(démo) On gère une poste médiévale à pigeons! #featheredfortuneprologue #keymailer",
     "depuis": "2026-12-20T14:15:29Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1345,5 +1339,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-20T16:07:49.696Z"
+ "maj": "2026-12-20T17:08:04.131Z"
 }
