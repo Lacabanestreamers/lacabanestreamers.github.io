@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2322,
+  "heuresLive30": 2327,
   "followsGagnes30": 632,
   "periode": {
    "du": "2026-11-20",
@@ -45,9 +45,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 8,
-    "jeu": "Ink Watch",
-    "titre": "🎄Live spécial Noel Partie 2❄️ Aprem chill⭐",
+    "viewers": 12,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "🎄Live spécial Noel Partie 2❄️ Soirée chill⭐",
     "depuis": "2026-12-19T13:00:07Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
    },
@@ -170,13 +170,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 6,
-    "jeu": "Ink Watch",
-    "titre": "Patit cache cache entre amis",
-    "depuis": "2026-12-19T19:58:05Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aulit42369-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-10-09",
    "succes": [
     {
@@ -344,8 +338,8 @@
    ],
    "jeux": [
     "Minecraft",
-    "The Survivalists",
     "Splatoon 3",
+    "The Survivalists",
     "Pokémon Quest",
     "Tomodachi Life: Living the Dream"
    ],
@@ -367,8 +361,8 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
-    "jeu": "Ink Watch",
+    "viewers": 5,
+    "jeu": "Petit Planet",
     "titre": "✨ GROS LIVE 💛 | Fun & Chill 💖",
     "depuis": "2026-12-19T15:18:44Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_emmamarmotte-440x248.jpg"
@@ -386,7 +380,7 @@
     "Art",
     "Among Us",
     "R.E.P.O.",
-    "Petit Planet"
+    "Ink Watch"
    ],
    "clip": {
     "url": "https://www.twitch.tv/emmamarmotte/clip/TawdryCautiousMacaroniOSfrog-ZPiNUiylxOsrgl3u",
@@ -683,7 +677,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "Path of Exile 2",
     "titre": "🔴POE 2 L`OMBRE ET LA MAGIE NOIR .... LE DUO ET LANCER",
     "depuis": "2026-12-19T14:40:04Z",
@@ -701,8 +695,8 @@
     "Grand Theft Auto VI",
     "VALORANT",
     "Games + Demos",
-    "God of War Ragnarök",
-    "Atlas Fallen"
+    "Path of Exile 2",
+    "God of War Ragnarök"
    ],
    "clip": null
   },
@@ -1361,5 +1355,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-19T23:07:55.296Z"
+ "maj": "2026-12-20T00:07:55.084Z"
 }
