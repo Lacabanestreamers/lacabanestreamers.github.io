@@ -8,10 +8,10 @@
   "affilies": 50,
   "nouveaux30": 10,
   "heuresLive30": 2335,
-  "followsGagnes30": 632,
+  "followsGagnes30": 653,
   "periode": {
    "du": "2026-11-20",
-   "au": "2026-12-19"
+   "au": "2026-12-20"
   }
  },
  "agenda": [],
@@ -28,10 +28,10 @@
    "premierStream": null,
    "succes": [],
    "jeux": [
-    "Rocket League",
     "Games + Demos",
-    "God of War III: Remastered",
+    "Rocket League",
     "Fortnite",
+    "God of War III: Remastered",
     "Uncharted: Drake's Fortune"
    ],
    "clip": null
@@ -194,8 +194,8 @@
    "premierStream": "2025-10-04",
    "succes": [],
    "jeux": [
-    "Disney Dreamlight Valley",
-    "Pokémon Mystery Dungeon: Explorers of Sky"
+    "Pokémon Mystery Dungeon: Explorers of Sky",
+    "Disney Dreamlight Valley"
    ],
    "clip": null
   },
@@ -462,7 +462,6 @@
    "jeux": [
     "World of Warcraft",
     "Hela: Of Mice & Magic",
-    "Just Chatting",
     "Two & Two: Agents",
     "Koshmar: The Last Reverie"
    ],
@@ -528,8 +527,8 @@
     "Cyberpunk 2077",
     "Dressmaker (2026)",
     "Tailor Simulator",
-    "StarRupture",
-    "Mini Monuments"
+    "Mini Monuments",
+    "Gently Packed"
    ],
    "clip": null
   },
@@ -600,7 +599,13 @@
    "depuis": "2026-10-15",
    "live": null,
    "premierStream": "2025-09-19",
-   "succes": [],
+   "succes": [
+    {
+     "type": "palier",
+     "palier": 450,
+     "date": "2026-12-20"
+    }
+   ],
    "jeux": [
     "Art",
     "Miniatures & Models",
@@ -746,7 +751,7 @@
     "Overwatch",
     "FINAL FANTASY XIV ONLINE",
     "It Takes Two",
-    "Just Chatting"
+    "Dead by Daylight"
    ],
    "clip": {
     "url": "https://www.twitch.tv/lilyth_minerva/clip/FaintPoliteAlpacaArgieB8-Ce67OUkw92zep-sc",
@@ -775,9 +780,8 @@
     }
    ],
    "jeux": [
-    "Grand Theft Auto VI",
     "ROB RUN",
-    "Grand Theft Auto V"
+    "Grand Theft Auto VI"
    ],
    "clip": null
   },
@@ -1229,9 +1233,9 @@
    ],
    "jeux": [
     "Special Events",
-    "Grand Theft Auto VI",
     "Petit Planet",
     "Art",
+    "Grand Theft Auto VI",
     "Just Chatting"
    ],
    "clip": {
@@ -1317,5 +1321,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-20T04:07:50.474Z"
+ "maj": "2026-12-20T08:07:50.281Z"
 }
