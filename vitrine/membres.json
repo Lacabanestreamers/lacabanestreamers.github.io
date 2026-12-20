@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2362,
+  "heuresLive30": 2366,
   "followsGagnes30": 655,
   "periode": {
    "du": "2026-11-20",
@@ -483,7 +483,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 19,
+    "viewers": 22,
     "jeu": "Special Events",
     "titre": "TTC JOUR 3: LEGO TIME! [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-20T11:02:42Z",
@@ -547,7 +547,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 14,
+    "viewers": 15,
     "jeu": "Sea of Thieves",
     "titre": "FR_VT-  On joue au pirates aujourd'hui avec @evoly_shiny",
     "depuis": "2026-12-20T12:55:33Z",
@@ -1231,7 +1231,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 14,
+    "viewers": 16,
     "jeu": "Tom the Postgirl",
     "titre": "RP La poste en tout pipou (ou pas?) #tomthepostgirl #keymailer",
     "depuis": "2026-12-20T14:15:29Z",
@@ -1345,5 +1345,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-20T15:07:58.124Z"
+ "maj": "2026-12-20T16:07:49.696Z"
 }
