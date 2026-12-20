@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2348,
+  "heuresLive30": 2354,
   "followsGagnes30": 655,
   "periode": {
    "du": "2026-11-20",
@@ -90,13 +90,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-03",
-   "live": {
-    "viewers": 10,
-    "jeu": "theHunter: Call of the Wild",
-    "titre": "the hunter on chasse le gold !! quete TEXAS pt23",
-    "depuis": "2026-12-20T09:32:35Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_angels_mch-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -462,13 +456,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 11,
-    "jeu": "World of Warcraft",
-    "titre": "On va continuer notre pexing de druide ^^",
-    "depuis": "2026-12-20T10:14:24Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galaadours-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-06-06",
    "succes": [],
    "jeux": [
@@ -495,9 +483,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 18,
+    "viewers": 19,
     "jeu": "Special Events",
-    "titre": "TTC JOUR 3: Un peu de Lego pour commencer la journée ?  [!ttc !asso !don !rulesttc !shop]",
+    "titre": "TTC JOUR 3: DES PATATES CONTRE LE CANCER !  Party Animals : on se cogne pour la bonne cause! [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-20T11:02:42Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
    },
@@ -558,7 +546,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 15,
+    "jeu": "Sea of Thieves",
+    "titre": "FR_VT-  On joue au pirates aujourd'hui avec @evoly_shiny",
+    "depuis": "2026-12-20T12:55:33Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
+   },
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -872,10 +866,10 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "Curious Expedition",
     "titre": "Concours d'égo avec Arca",
-    "depuis": "2026-12-20T09:09:44Z",
+    "depuis": "2026-12-20T12:30:00Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
    },
    "premierStream": "2025-01-08",
@@ -949,13 +943,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": {
-    "viewers": 14,
-    "jeu": "Dead by Daylight",
-    "titre": "En route vers la sortie !",
-    "depuis": "2026-12-20T08:13:13Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1061,7 +1049,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "World of Warcraft",
     "titre": "Bonjour, les Foxys, préparez vos armes et vos potions ! 🦊 On repart à l’aventure en Azeroth pour un moment de détente.Pour la Horde !",
     "depuis": "2026-12-20T10:17:50Z",
@@ -1357,5 +1345,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-20T12:07:49.802Z"
+ "maj": "2026-12-20T13:07:51.766Z"
 }
