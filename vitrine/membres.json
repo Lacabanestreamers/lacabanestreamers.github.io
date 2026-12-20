@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2335,
+  "heuresLive30": 2337,
   "followsGagnes30": 653,
   "periode": {
    "du": "2026-11-20",
@@ -90,7 +90,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-03",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "theHunter: Call of the Wild",
+    "titre": "the hunter on chasse le gold !! quete TEXAS pt23",
+    "depuis": "2026-12-20T09:32:35Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_angels_mch-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -456,7 +462,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "World of Warcraft",
+    "titre": "On va continuer notre pexing de druide ^^",
+    "depuis": "2026-12-20T09:07:50Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galaadours-440x248.jpg"
+   },
    "premierStream": "2023-06-06",
    "succes": [],
    "jeux": [
@@ -702,7 +714,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "Disney Dreamlight Valley",
     "titre": "🐰Retour chez mickey et ses amis",
     "depuis": "2026-12-20T08:35:51Z",
@@ -859,7 +871,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Curious Expedition",
+    "titre": "Concours d'égo avec Arca",
+    "depuis": "2026-12-20T09:09:44Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
+   },
    "premierStream": "2025-01-08",
    "succes": [
     {
@@ -932,7 +950,7 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 5,
+    "viewers": 6,
     "jeu": "Dead by Daylight",
     "titre": "En route vers la sortie !",
     "depuis": "2026-12-20T08:13:13Z",
@@ -1333,5 +1351,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-20T09:07:48.985Z"
+ "maj": "2026-12-20T10:07:58.652Z"
 }
