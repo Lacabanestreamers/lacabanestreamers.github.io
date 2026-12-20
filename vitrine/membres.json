@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2337,
+  "heuresLive30": 2342,
   "followsGagnes30": 653,
   "periode": {
    "du": "2026-11-20",
@@ -91,7 +91,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 2,
+    "viewers": 7,
     "jeu": "theHunter: Call of the Wild",
     "titre": "the hunter on chasse le gold !! quete TEXAS pt23",
     "depuis": "2026-12-20T09:32:35Z",
@@ -463,10 +463,10 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
+    "viewers": 12,
     "jeu": "World of Warcraft",
     "titre": "On va continuer notre pexing de druide ^^",
-    "depuis": "2026-12-20T09:07:50Z",
+    "depuis": "2026-12-20T10:14:24Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galaadours-440x248.jpg"
    },
    "premierStream": "2023-06-06",
@@ -494,7 +494,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 17,
+    "jeu": "Special Events",
+    "titre": "TTC JOUR 3: Un peu de Lego pour commencer la journée ?  [!ttc !asso !don !rulesttc !shop]",
+    "depuis": "2026-12-20T11:02:42Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_galyssiane-440x248.jpg"
+   },
    "premierStream": "2024-06-17",
    "succes": [
     {
@@ -713,13 +719,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 3,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "🐰Retour chez mickey et ses amis",
-    "depuis": "2026-12-20T08:35:51Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_liiapin-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2022-04-19",
    "succes": [
     {
@@ -729,8 +729,8 @@
     }
    ],
    "jeux": [
-    "We Were Here Tomorrow",
     "Disney Dreamlight Valley",
+    "We Were Here Tomorrow",
     "Little Nightmares III",
     "Dead Space 3",
     "Games + Demos"
@@ -950,7 +950,7 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 6,
+    "viewers": 16,
     "jeu": "Dead by Daylight",
     "titre": "En route vers la sortie !",
     "depuis": "2026-12-20T08:13:13Z",
@@ -1060,7 +1060,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "World of Warcraft",
+    "titre": "Bonjour, les Foxys, préparez vos armes et vos potions ! 🦊 On repart à l’aventure en Azeroth pour un moment de détente.Pour la Horde !",
+    "depuis": "2026-12-20T10:17:50Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1351,5 +1357,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-20T10:07:58.652Z"
+ "maj": "2026-12-20T12:00:35.044Z"
 }
