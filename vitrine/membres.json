@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2354,
+  "heuresLive30": 2358,
   "followsGagnes30": 655,
   "periode": {
    "du": "2026-11-20",
@@ -483,7 +483,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 19,
+    "viewers": 21,
     "jeu": "Special Events",
     "titre": "TTC JOUR 3: DES PATATES CONTRE LE CANCER !  Party Animals : on se cogne pour la bonne cause! [!ttc !asso !don !rulesttc !shop]",
     "depuis": "2026-12-20T11:02:42Z",
@@ -866,7 +866,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "Curious Expedition",
     "titre": "Concours d'égo avec Arca",
     "depuis": "2026-12-20T12:30:00Z",
@@ -1049,7 +1049,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "World of Warcraft",
     "titre": "Bonjour, les Foxys, préparez vos armes et vos potions ! 🦊 On repart à l’aventure en Azeroth pour un moment de détente.Pour la Horde !",
     "depuis": "2026-12-20T10:17:50Z",
@@ -1345,5 +1345,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-20T13:07:51.766Z"
+ "maj": "2026-12-20T14:07:53.614Z"
 }
