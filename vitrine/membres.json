@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2322,
+  "heuresLive30": 2327,
   "followsGagnes30": 648,
   "periode": {
    "du": "2026-11-21",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 9,
+    "viewers": 5,
     "jeu": "Rocket League",
     "titre": "Rocket League/PS5",
     "depuis": "2026-12-21T14:24:54Z",
@@ -34,8 +34,8 @@
    "premierStream": null,
    "succes": [],
    "jeux": [
-    "Games + Demos",
     "Rocket League",
+    "Games + Demos",
     "Fortnite",
     "God of War III: Remastered",
     "Uncharted: Drake's Fortune"
@@ -83,7 +83,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 1,
+    "viewers": 3,
     "jeu": "Windblown",
     "titre": "Windblown : La voltige sans fin",
     "depuis": "2026-12-21T13:02:53Z",
@@ -700,7 +700,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": null,
+   "live": {
+    "viewers": 16,
+    "jeu": "Aniimo",
+    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
+    "depuis": "2026-12-21T15:24:11Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -753,7 +759,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 14,
     "jeu": "It Takes Two",
     "titre": "🔞[⛄Badge de noël⛄] On continue l'aventure avec la reine des panda @aly0806 Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-21T13:55:58Z",
@@ -1227,7 +1233,7 @@
    "staff": false,
    "depuis": "2026-10-16",
    "live": {
-    "viewers": 8,
+    "viewers": 5,
     "jeu": "Species: Unknown",
     "titre": "Rinka la mercenaire du futur part à la chasse aux specimen :3",
     "depuis": "2026-12-21T12:58:25Z",
@@ -1359,5 +1365,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-21T15:07:54.281Z"
+ "maj": "2026-12-21T16:07:57.098Z"
 }
