@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2302,
+  "heuresLive30": 2303,
   "followsGagnes30": 632,
   "periode": {
    "du": "2026-11-21",
@@ -1214,7 +1214,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 16,
+    "viewers": 11,
     "jeu": "Petit Planet",
     "titre": "On finit sur Petit planet!",
     "depuis": "2026-12-20T14:15:29Z",
@@ -1328,5 +1328,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-21T00:07:52.907Z"
+ "maj": "2026-12-21T01:07:51.459Z"
 }
