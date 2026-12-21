@@ -7,10 +7,10 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2351,
-  "followsGagnes30": 651,
+  "heuresLive30": 2276,
+  "followsGagnes30": 630,
   "periode": {
-   "du": "2026-11-21",
+   "du": "2026-11-22",
    "au": "2026-12-21"
   }
  },
@@ -24,7 +24,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Games + Demos",
+    "titre": "Uncharted collection/PS5",
+    "depuis": "2026-12-21T22:10:34Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -548,7 +554,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 13,
+    "viewers": 8,
     "jeu": "Tidy Up Christmas Shop",
     "titre": "FR_VT-  On fait les décoration de Noel",
     "depuis": "2026-12-21T20:42:03Z",
@@ -820,18 +826,12 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 4,
-    "jeu": "Sons of the Forest",
-    "titre": "It'ts Tiiiiime ! @sahaku__ !clip !lurk !discord",
-    "depuis": "2026-12-21T20:03:36Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lylu_live-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-10-29",
    "succes": [],
    "jeux": [
-    "Phasmophobia",
     "Sons of the Forest",
+    "Phasmophobia",
     "Minecraft"
    ],
    "clip": {
@@ -1232,13 +1232,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 15,
-    "jeu": "Gone Digging",
-    "titre": "Gone digging en duo! :) #gonedigging #keymailer",
-    "depuis": "2026-12-21T20:26:59Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1347,5 +1341,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-21T22:07:48.788Z"
+ "maj": "2026-12-21T23:07:50.259Z"
 }
