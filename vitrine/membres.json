@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2318,
+  "heuresLive30": 2322,
   "followsGagnes30": 648,
   "periode": {
    "du": "2026-11-21",
@@ -24,7 +24,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "Rocket League",
+    "titre": "Rocket League/PS5",
+    "depuis": "2026-12-21T14:24:54Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -45,7 +51,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
+    "viewers": 11,
     "jeu": "It Takes Two",
     "titre": "🎄Aprem chill avec la Reine des Kitsunes⭐",
     "depuis": "2026-12-21T13:59:06Z",
@@ -78,8 +84,8 @@
    "depuis": "2026-11-22",
    "live": {
     "viewers": 1,
-    "jeu": "R.E.P.O.",
-    "titre": "Repo : Les Nano-Robot-dingos sont de sortis",
+    "jeu": "Windblown",
+    "titre": "Windblown : La voltige sans fin",
     "depuis": "2026-12-21T13:02:53Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
    },
@@ -747,7 +753,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 12,
+    "viewers": 10,
     "jeu": "It Takes Two",
     "titre": "🔞[⛄Badge de noël⛄] On continue l'aventure avec la reine des panda @aly0806 Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-21T13:55:58Z",
@@ -1221,7 +1227,7 @@
    "staff": false,
    "depuis": "2026-10-16",
    "live": {
-    "viewers": 5,
+    "viewers": 8,
     "jeu": "Species: Unknown",
     "titre": "Rinka la mercenaire du futur part à la chasse aux specimen :3",
     "depuis": "2026-12-21T12:58:25Z",
@@ -1353,5 +1359,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-21T14:07:50.611Z"
+ "maj": "2026-12-21T15:07:54.281Z"
 }
