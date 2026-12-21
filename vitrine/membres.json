@@ -70,7 +70,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": null,
+   "live": {
+    "viewers": 0,
+    "jeu": "Windblown",
+    "titre": "Windblown : Les choses ce corse, les difficulté augmentent !",
+    "depuis": "2026-12-21T13:02:53Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1202,7 +1208,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-16",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Species: Unknown",
+    "titre": "Rinka la mercenaire du futur part à la chasse aux specimen :3",
+    "depuis": "2026-12-21T12:58:25Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinka_henbyou-440x248.jpg"
+   },
    "premierStream": "2025-06-23",
    "succes": [],
    "jeux": [
@@ -1328,5 +1340,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-21T12:08:01.840Z"
+ "maj": "2026-12-21T13:07:55.922Z"
 }
