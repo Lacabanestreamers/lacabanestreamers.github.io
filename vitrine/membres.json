@@ -283,7 +283,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 7,
+    "viewers": 11,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)On debute la semaine !",
     "depuis": "2026-12-21T07:53:42Z",
@@ -938,7 +938,7 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 9,
+    "viewers": 6,
     "jeu": "Fortnite",
     "titre": "En route vers la victoire !",
     "depuis": "2026-12-21T08:02:03Z",
@@ -1100,7 +1100,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 10,
+    "viewers": 15,
     "jeu": "The Sims 4",
     "titre": "THE SIMS 4 [FR] | Live constru : On décors et transforme une maison en vacances de rêve d'hiver & ouverture cadeau de KNeline🏠| !discord",
     "depuis": "2026-12-21T07:45:22Z",
@@ -1346,5 +1346,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-21T08:44:51.395Z"
+ "maj": "2026-12-21T09:07:51.690Z"
 }
