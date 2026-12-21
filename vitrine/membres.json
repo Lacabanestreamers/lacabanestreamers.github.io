@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2333,
+  "heuresLive30": 2338,
   "followsGagnes30": 648,
   "periode": {
    "du": "2026-11-21",
@@ -24,13 +24,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": {
-    "viewers": 5,
-    "jeu": "Rocket League",
-    "titre": "Rocket League/PS5",
-    "depuis": "2026-12-21T14:24:54Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -321,10 +315,10 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 1,
-    "jeu": "My Hero Ultra Rumble",
-    "titre": "🦸🏻‍♂️MHA Ultra Rumble ~ Multi ensemble ! !CA !réseaux",
-    "depuis": "2026-12-21T16:09:32Z",
+    "viewers": 5,
+    "jeu": "Animal Crossing: New Horizons",
+    "titre": "🏝ACNH ~ On catalogues les collections spéciales !réseaux",
+    "depuis": "2026-12-21T17:41:53Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
    },
    "premierStream": "2024-08-12",
@@ -701,9 +695,9 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 26,
+    "viewers": 20,
     "jeu": "Aniimo",
-    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
+    "titre": "🌙 DROP 🌟 | On continue notre aventure sur Petit Planet ! 🪐 | Farm, déco & exploration ✨ | !rs !discord",
     "depuis": "2026-12-21T15:24:11Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
    },
@@ -759,7 +753,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 12,
+    "viewers": 11,
     "jeu": "It Takes Two",
     "titre": "🔞[⛄Badge de noël⛄] On continue l'aventure avec la reine des panda @aly0806 Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-21T13:55:58Z",
@@ -1359,5 +1353,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-21T17:07:56.400Z"
+ "maj": "2026-12-21T18:07:57.192Z"
 }
