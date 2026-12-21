@@ -8,10 +8,10 @@
   "affilies": 50,
   "nouveaux30": 10,
   "heuresLive30": 2304,
-  "followsGagnes30": 632,
+  "followsGagnes30": 640,
   "periode": {
    "du": "2026-11-21",
-   "au": "2026-12-20"
+   "au": "2026-12-21"
   }
  },
  "agenda": [],
@@ -175,8 +175,8 @@
    ],
    "jeux": [
     "VALORANT",
-    "Once Human",
     "Mithril",
+    "Once Human",
     "7 Days to Die",
     "Pave the Universe"
    ],
@@ -252,11 +252,11 @@
     }
    ],
    "jeux": [
-    "Disney Dreamlight Valley",
     "Petit Planet",
-    "Invokyr",
+    "Disney Dreamlight Valley",
     "The Sims 4",
-    "Planet Zoo 2"
+    "Planet Zoo 2",
+    "Invokyr"
    ],
    "clip": null
   },
@@ -282,7 +282,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27)On debute la semaine !",
+    "depuis": "2026-12-21T07:53:42Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -293,10 +299,10 @@
    ],
    "jeux": [
     "Warframe",
-    "FINAL FANTASY XIV ONLINE",
     "Overwatch",
     "Path of Exile 2",
-    "ARKNIGHTS: ENDFIELD"
+    "ARKNIGHTS: ENDFIELD",
+    "FINAL FANTASY XIV ONLINE"
    ],
    "clip": null
   },
@@ -506,9 +512,9 @@
    "jeux": [
     "Special Events",
     "Tavern Talk",
-    "Writing & Reading",
     "PEAK",
-    "The Veil Express"
+    "The Veil Express",
+    "Writing & Reading"
    ],
    "clip": {
     "url": "https://www.twitch.tv/galyssiane/clip/SeductiveCalmArugulaFailFish-0KgpovYBcwKSReKS",
@@ -567,10 +573,10 @@
     }
    ],
    "jeux": [
-    "R.E.P.O.",
     "The Legend of Zelda: Ocarina of Time",
     "Moon Sweepers",
     "Petit Planet",
+    "R.E.P.O.",
     "Fortnite"
    ],
    "clip": {
@@ -820,8 +826,7 @@
    "jeux": [
     "Phasmophobia",
     "Sons of the Forest",
-    "Minecraft",
-    "PEAK"
+    "Minecraft"
    ],
    "clip": {
     "url": "https://www.twitch.tv/lylu_live/clip/TardyFantasticVanillaSquadGoals-tB8PMmTmEcaZxlqy",
@@ -932,7 +937,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Fortnite",
+    "titre": "En route vers la victoire !",
+    "depuis": "2026-12-21T08:02:03Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1066,10 +1077,10 @@
    ],
    "jeux": [
     "The Legend of Zelda: Ocarina of Time",
-    "Invokyr",
     "Art",
     "CRACK",
-    "Scentkeeper: Tidy Up the Perfume Archive!"
+    "Scentkeeper: Tidy Up the Perfume Archive!",
+    "Invokyr"
    ],
    "clip": {
     "url": "https://www.twitch.tv/oko_san_/clip/BoxyBloodySoymilkCoolCat-GZGBZGymBVOzcVRl",
@@ -1088,7 +1099,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": null,
+   "live": {
+    "viewers": 7,
+    "jeu": "The Sims 4",
+    "titre": "THE SIMS 4 [FR] | Live constru : On décors et transforme une maison en vacances de rêve d'hiver & ouverture cadeau de KNeline🏠| !discord",
+    "depuis": "2026-12-21T07:45:22Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
+   },
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1329,5 +1346,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-21T02:08:14.855Z"
+ "maj": "2026-12-21T08:07:53.590Z"
 }
