@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2307,
+  "heuresLive30": 2310,
   "followsGagnes30": 640,
   "periode": {
    "du": "2026-11-21",
@@ -70,7 +70,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Windblown",
+    "titre": "Windblown : Les choses ce corse, les difficulté augmentent !",
+    "depuis": "2026-12-21T09:32:05Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -865,7 +871,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Curious Expedition",
+    "titre": "Concours d'égo avec Arca encore XD",
+    "depuis": "2026-12-21T09:55:22Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
+   },
    "premierStream": "2025-01-08",
    "succes": [
     {
@@ -937,13 +949,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": {
-    "viewers": 6,
-    "jeu": "Fortnite",
-    "titre": "En route vers la victoire !",
-    "depuis": "2026-12-21T08:02:03Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1100,7 +1106,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 15,
+    "viewers": 12,
     "jeu": "The Sims 4",
     "titre": "THE SIMS 4 [FR] | Live constru : On décors et transforme une maison en vacances de rêve d'hiver & ouverture cadeau de KNeline🏠| !discord",
     "depuis": "2026-12-21T07:45:22Z",
@@ -1346,5 +1352,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-21T09:07:51.690Z"
+ "maj": "2026-12-21T10:07:55.000Z"
 }
