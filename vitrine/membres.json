@@ -7,8 +7,8 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2338,
-  "followsGagnes30": 648,
+  "heuresLive30": 2342,
+  "followsGagnes30": 651,
   "periode": {
    "du": "2026-11-21",
    "au": "2026-12-21"
@@ -44,13 +44,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 9,
-    "jeu": "It Takes Two",
-    "titre": "🎄Aprem chill avec la Reine des Kitsunes⭐",
-    "depuis": "2026-12-21T13:59:06Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -97,7 +91,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": null,
-   "premierStream": null,
+   "premierStream": "2018-03-27",
    "succes": [],
    "jeux": [
     "theHunter: Call of the Wild"
@@ -315,7 +309,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 5,
+    "viewers": 3,
     "jeu": "Animal Crossing: New Horizons",
     "titre": "🏝ACNH ~ On catalogues les collections spéciales !réseaux",
     "depuis": "2026-12-21T17:41:53Z",
@@ -411,7 +405,7 @@
    "staff": false,
    "depuis": "2026-12-17",
    "live": null,
-   "premierStream": null,
+   "premierStream": "2025-05-03",
    "succes": [],
    "jeux": [
     "Norland",
@@ -428,7 +422,7 @@
    "staff": false,
    "depuis": "2026-12-18",
    "live": null,
-   "premierStream": null,
+   "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
     "Pokémon Pokopia"
@@ -694,14 +688,8 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": {
-    "viewers": 20,
-    "jeu": "Aniimo",
-    "titre": "🌙 DROP 🌟 | On continue notre aventure sur Petit Planet ! 🪐 | Farm, déco & exploration ✨ | !rs !discord",
-    "depuis": "2026-12-21T15:24:11Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
-   },
-   "premierStream": null,
+   "live": null,
+   "premierStream": "2026-02-12",
    "succes": [
     {
      "type": "palier",
@@ -752,13 +740,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 11,
-    "jeu": "It Takes Two",
-    "titre": "🔞[⛄Badge de noël⛄] On continue l'aventure avec la reine des panda @aly0806 Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-21T13:55:58Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1316,7 +1298,7 @@
    "staff": false,
    "depuis": "2026-11-07",
    "live": null,
-   "premierStream": null,
+   "premierStream": "2026-09-29",
    "succes": [],
    "jeux": [
     "Disney Dreamlight Valley",
@@ -1353,5 +1335,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-21T18:07:57.192Z"
+ "maj": "2026-12-21T18:51:05.227Z"
 }
