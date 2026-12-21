@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2327,
+  "heuresLive30": 2333,
   "followsGagnes30": 648,
   "periode": {
    "du": "2026-11-21",
@@ -51,7 +51,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 9,
     "jeu": "It Takes Two",
     "titre": "🎄Aprem chill avec la Reine des Kitsunes⭐",
     "depuis": "2026-12-21T13:59:06Z",
@@ -82,20 +82,14 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": {
-    "viewers": 3,
-    "jeu": "Windblown",
-    "titre": "Windblown : La voltige sans fin",
-    "depuis": "2026-12-21T13:02:53Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
     "R.E.P.O.",
     "Among Us",
-    "FINAL FANTASY XIV ONLINE",
     "Windblown",
+    "FINAL FANTASY XIV ONLINE",
     "Marvel Rivals"
    ],
    "clip": null
@@ -326,7 +320,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "My Hero Ultra Rumble",
+    "titre": "🦸🏻‍♂️MHA Ultra Rumble ~ Multi ensemble ! !CA !réseaux",
+    "depuis": "2026-12-21T16:09:32Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
+   },
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -701,7 +701,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 16,
+    "viewers": 26,
     "jeu": "Aniimo",
     "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
     "depuis": "2026-12-21T15:24:11Z",
@@ -759,7 +759,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 14,
+    "viewers": 12,
     "jeu": "It Takes Two",
     "titre": "🔞[⛄Badge de noël⛄] On continue l'aventure avec la reine des panda @aly0806 Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-21T13:55:58Z",
@@ -1232,19 +1232,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-16",
-   "live": {
-    "viewers": 5,
-    "jeu": "Species: Unknown",
-    "titre": "Rinka la mercenaire du futur part à la chasse aux specimen :3",
-    "depuis": "2026-12-21T12:58:25Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinka_henbyou-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-06-23",
    "succes": [],
    "jeux": [
+    "Species: Unknown",
     "GRAIN ROT",
-    "R.E.P.O.",
-    "Species: Unknown"
+    "R.E.P.O."
    ],
    "clip": null
   },
@@ -1365,5 +1359,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-21T16:07:57.098Z"
+ "maj": "2026-12-21T17:07:56.400Z"
 }
