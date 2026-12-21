@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2342,
+  "heuresLive30": 2343,
   "followsGagnes30": 651,
   "periode": {
    "du": "2026-11-21",
@@ -309,7 +309,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 0,
+    "viewers": 3,
     "jeu": "Pokémon Quest",
     "titre": "◻️Pokemon Quest ~ On continue l'aventure ! !réseaux",
     "depuis": "2026-12-21T19:06:26Z",
@@ -820,7 +820,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Sons of the Forest",
+    "titre": "It'ts Tiiiiime ! @sahaku__ !clip !lurk !discord",
+    "depuis": "2026-12-21T20:03:36Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lylu_live-440x248.jpg"
+   },
    "premierStream": "2025-10-29",
    "succes": [],
    "jeux": [
@@ -1042,7 +1048,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "World of Warcraft",
+    "titre": "Bonjour, les Foxys, préparez vos armes et vos potions ! 🦊 On repart à l’aventure en Azeroth avec @paygadream.Pour la Horde !",
+    "depuis": "2026-12-21T19:22:30Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1119,7 +1131,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "World of Warcraft",
+    "titre": "On continue les quêtes avec ma démo toujours en compagnie de @nyxenfox",
+    "depuis": "2026-12-21T19:20:54Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_paygadream-440x248.jpg"
+   },
    "premierStream": "2026-05-02",
    "succes": [],
    "jeux": [
@@ -1335,5 +1353,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-21T19:07:48.906Z"
+ "maj": "2026-12-21T20:07:45.450Z"
 }
