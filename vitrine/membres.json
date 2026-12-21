@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2347,
+  "heuresLive30": 2351,
   "followsGagnes30": 651,
   "periode": {
    "du": "2026-11-21",
@@ -308,13 +308,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 2,
-    "jeu": "Pokémon Quest",
-    "titre": "◻️Pokemon Quest ~ On continue l'aventure ! !réseaux",
-    "depuis": "2026-12-21T19:06:26Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -554,7 +548,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 11,
+    "viewers": 13,
     "jeu": "Tidy Up Christmas Shop",
     "titre": "FR_VT-  On fait les décoration de Noel",
     "depuis": "2026-12-21T20:42:03Z",
@@ -827,7 +821,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 6,
+    "viewers": 4,
     "jeu": "Sons of the Forest",
     "titre": "It'ts Tiiiiime ! @sahaku__ !clip !lurk !discord",
     "depuis": "2026-12-21T20:03:36Z",
@@ -1239,7 +1233,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 11,
+    "viewers": 15,
     "jeu": "Gone Digging",
     "titre": "Gone digging en duo! :) #gonedigging #keymailer",
     "depuis": "2026-12-21T20:26:59Z",
@@ -1353,5 +1347,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-21T21:07:47.662Z"
+ "maj": "2026-12-21T22:07:48.788Z"
 }
