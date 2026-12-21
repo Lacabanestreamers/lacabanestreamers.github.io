@@ -7,8 +7,8 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2314,
-  "followsGagnes30": 640,
+  "heuresLive30": 2316,
+  "followsGagnes30": 648,
   "periode": {
    "du": "2026-11-21",
    "au": "2026-12-21"
@@ -70,13 +70,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": {
-    "viewers": 1,
-    "jeu": "Windblown",
-    "titre": "Windblown : Les choses ce corse, les difficulté augmentent !",
-    "depuis": "2026-12-21T09:32:05Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -865,13 +859,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 2,
-    "jeu": "Curious Expedition",
-    "titre": "Concours d'égo avec Arca encore XD",
-    "depuis": "2026-12-21T10:18:02Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-08",
    "succes": [
     {
@@ -1340,5 +1328,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-21T11:07:57.544Z"
+ "maj": "2026-12-21T12:08:01.840Z"
 }
