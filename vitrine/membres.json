@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2310,
+  "heuresLive30": 2314,
   "followsGagnes30": 640,
   "periode": {
    "du": "2026-11-21",
@@ -83,8 +83,8 @@
     "R.E.P.O.",
     "Among Us",
     "FINAL FANTASY XIV ONLINE",
-    "Marvel Rivals",
-    "Windblown"
+    "Windblown",
+    "Marvel Rivals"
    ],
    "clip": null
   },
@@ -288,13 +288,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 11,
-    "jeu": "Warframe",
-    "titre": "[Warframe](MR27)On debute la semaine !",
-    "depuis": "2026-12-21T07:53:42Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -875,7 +869,7 @@
     "viewers": 2,
     "jeu": "Curious Expedition",
     "titre": "Concours d'égo avec Arca encore XD",
-    "depuis": "2026-12-21T09:55:22Z",
+    "depuis": "2026-12-21T10:18:02Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
    },
    "premierStream": "2025-01-08",
@@ -1105,13 +1099,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 12,
-    "jeu": "The Sims 4",
-    "titre": "THE SIMS 4 [FR] | Live constru : On décors et transforme une maison en vacances de rêve d'hiver & ouverture cadeau de KNeline🏠| !discord",
-    "depuis": "2026-12-21T07:45:22Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1352,5 +1340,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-21T10:07:55.000Z"
+ "maj": "2026-12-21T11:07:57.544Z"
 }
