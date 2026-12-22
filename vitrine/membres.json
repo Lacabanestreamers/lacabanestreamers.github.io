@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2325,
+  "heuresLive30": 2331,
   "followsGagnes30": 638,
   "periode": {
    "du": "2026-11-22",
@@ -312,13 +312,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 1,
-    "jeu": "Animal Crossing: New Horizons",
-    "titre": "🏝ACNH ~ On catalogues les collections spéciales ! !réseaux",
-    "depuis": "2026-12-22T15:02:05Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -330,8 +324,8 @@
    "jeux": [
     "Minecraft",
     "The Survivalists",
-    "Splatoon 3",
     "Animal Crossing: New Horizons",
+    "Splatoon 3",
     "Pokémon Quest"
    ],
    "clip": {
@@ -409,7 +403,7 @@
    "staff": false,
    "depuis": "2026-12-17",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "Phasmophobia",
     "titre": "Les bracasses se mettent en chasse ! avec @schinkiro @pika_yuko et @lawh5762",
     "depuis": "2026-12-22T20:30:30Z",
@@ -564,7 +558,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 11,
+    "viewers": 9,
     "jeu": "Moon Sweepers",
     "titre": "FR_VT-  On continue l'avancer de la lune !!!",
     "depuis": "2026-12-22T19:34:44Z",
@@ -589,8 +583,8 @@
     }
    ],
    "jeux": [
-    "The Legend of Zelda: Ocarina of Time",
     "Moon Sweepers",
+    "The Legend of Zelda: Ocarina of Time",
     "Petit Planet",
     "Fortnite",
     "Drunken Goddess Reflux"
@@ -1058,7 +1052,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 2,
     "jeu": "World of Warcraft",
     "titre": "Bonjour, les Foxys, préparez vos armes et vos potions ! 🦊 On repart à l’aventure en kamlindor.Pour la Horde !",
     "depuis": "2026-12-22T19:54:57Z",
@@ -1197,7 +1191,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 10,
+    "viewers": 9,
     "jeu": "Overwatch",
     "titre": "[PC] overwatch avec les fou du bus | / | !serveur | !discord",
     "depuis": "2026-12-22T19:47:31Z",
@@ -1260,13 +1254,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 17,
-    "jeu": "Petit Planet",
-    "titre": "Alors ces planètes ça avance?",
-    "depuis": "2026-12-22T13:02:14Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1375,5 +1363,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-22T21:08:06.465Z"
+ "maj": "2026-12-22T21:52:25.830Z"
 }
