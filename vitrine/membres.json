@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2308,
+  "heuresLive30": 2313,
   "followsGagnes30": 634,
   "periode": {
    "du": "2026-11-22",
@@ -24,13 +24,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": {
-    "viewers": 8,
-    "jeu": "Outer Wilds",
-    "titre": "Outer Wild/PS5",
-    "depuis": "2026-12-22T14:53:23Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -50,13 +44,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 11,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "🎄Dernier live avant les vacances ⭐",
-    "depuis": "2026-12-22T14:22:48Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -677,7 +665,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "VALORANT",
+    "titre": "🎯 VALORANT | Quelques games chill, on se prend pas la tête !",
+    "depuis": "2026-12-22T17:09:34Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -1028,7 +1022,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 6,
+    "viewers": 8,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Farm du 100% ☕🎄 | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-22T17:00:21Z",
@@ -1255,9 +1249,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 17,
-    "jeu": "Tavern Clicker",
-    "titre": "ça clique dans la taverne! #tavernclicker #keymailer",
+    "viewers": 16,
+    "jeu": "Just Chatting",
+    "titre": "Petit planet?",
     "depuis": "2026-12-22T13:02:14Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1369,5 +1363,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-22T17:07:49.347Z"
+ "maj": "2026-12-22T18:07:55.181Z"
 }
