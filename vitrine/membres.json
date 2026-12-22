@@ -403,7 +403,7 @@
    "staff": false,
    "depuis": "2026-12-17",
    "live": {
-    "viewers": 5,
+    "viewers": 9,
     "jeu": "Phasmophobia",
     "titre": "Les bracasses se mettent en chasse ! avec @schinkiro @pika_yuko et @lawh5762",
     "depuis": "2026-12-22T20:30:30Z",
@@ -558,9 +558,9 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
-    "jeu": "Moon Sweepers",
-    "titre": "FR_VT-  On continue l'avancer de la lune !!!",
+    "viewers": 6,
+    "jeu": "Tidy Up Christmas Shop",
+    "titre": "FR_VT-  Go déco de Noel",
     "depuis": "2026-12-22T19:34:44Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
    },
@@ -1191,7 +1191,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 9,
+    "viewers": 7,
     "jeu": "Overwatch",
     "titre": "[PC] overwatch avec les fou du bus | / | !serveur | !discord",
     "depuis": "2026-12-22T19:47:31Z",
@@ -1363,5 +1363,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-22T21:52:25.830Z"
+ "maj": "2026-12-22T22:07:47.071Z"
 }
