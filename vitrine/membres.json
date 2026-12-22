@@ -282,7 +282,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 4,
+    "viewers": 9,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)Du café, du farm et des reliques !",
     "depuis": "2026-12-22T07:55:44Z",
@@ -532,7 +532,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-11",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "Art",
+    "titre": "On gribouille, on s'échauffe et on avance les projets 🎨✏️  !commandes !lurk",
+    "depuis": "2026-12-22T08:48:23Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hagosan-440x248.jpg"
+   },
    "premierStream": "2023-07-10",
    "succes": [],
    "jeux": [
@@ -610,7 +616,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 15,
+    "viewers": 18,
     "jeu": "The Legend of Zelda: Tears of the Kingdom",
     "titre": "✦ ZELDA TOTK ✦ Mémé Krikri sauve Hyrule ! (ou pas...) | 450 FOLLOWS. WOW. MERCI ! ✨🙏 | #rushto500follows | !liens !boutique",
     "depuis": "2026-12-22T06:44:45Z",
@@ -1104,7 +1110,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 13,
+    "viewers": 10,
     "jeu": "The Sims 4",
     "titre": "THE SIMS 4 [FR] | Episode 24 : Agathe accouche, aménagement de la chambre de bébé et enfin on ce mari ! 🏠| !perfectlife !agathe",
     "depuis": "2026-12-22T07:58:08Z",
@@ -1358,5 +1364,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-22T08:44:05.542Z"
+ "maj": "2026-12-22T09:07:50.017Z"
 }
