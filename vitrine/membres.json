@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2298,
+  "heuresLive30": 2299,
   "followsGagnes30": 634,
   "periode": {
    "du": "2026-11-22",
@@ -1231,7 +1231,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 4,
+    "viewers": 12,
     "jeu": "Coffee Talk",
     "titre": "Découverte: RDV au café. #cofffeetalk #keymailer",
     "depuis": "2026-12-22T13:02:14Z",
@@ -1345,5 +1345,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-22T13:07:52.629Z"
+ "maj": "2026-12-22T14:07:50.171Z"
 }
