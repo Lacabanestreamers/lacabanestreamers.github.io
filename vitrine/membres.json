@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2286,
+  "heuresLive30": 2291,
   "followsGagnes30": 632,
   "periode": {
    "du": "2026-11-22",
@@ -282,7 +282,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 9,
+    "viewers": 10,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)Du café, du farm et des reliques !",
     "depuis": "2026-12-22T07:55:44Z",
@@ -533,7 +533,7 @@
    "staff": false,
    "depuis": "2026-10-11",
    "live": {
-    "viewers": 8,
+    "viewers": 9,
     "jeu": "Art",
     "titre": "On gribouille, on s'échauffe et on avance les projets 🎨✏️  !commandes !lurk",
     "depuis": "2026-12-22T08:48:23Z",
@@ -947,13 +947,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": {
-    "viewers": 7,
-    "jeu": "Fortnite",
-    "titre": "ON VISE LE TOP 1",
-    "depuis": "2026-12-22T08:00:04Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1110,7 +1104,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 10,
+    "viewers": 11,
     "jeu": "The Sims 4",
     "titre": "THE SIMS 4 [FR] | Episode 24 : Agathe accouche, aménagement de la chambre de bébé et enfin on ce mari ! 🏠| !perfectlife !agathe",
     "depuis": "2026-12-22T07:58:08Z",
@@ -1364,5 +1358,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-22T09:07:50.017Z"
+ "maj": "2026-12-22T10:07:46.951Z"
 }
