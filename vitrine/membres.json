@@ -7,8 +7,8 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2295,
-  "followsGagnes30": 632,
+  "heuresLive30": 2298,
+  "followsGagnes30": 634,
   "periode": {
    "du": "2026-11-22",
    "au": "2026-12-22"
@@ -281,15 +281,14 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 11,
-    "jeu": "Warframe",
-    "titre": "[Warframe](MR27)Du café, du farm et des reliques !",
-    "depuis": "2026-12-22T07:55:44Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
+    {
+     "type": "palier",
+     "palier": 150,
+     "date": "2026-12-22"
+    },
     {
      "type": "palier",
      "palier": 100,
@@ -532,21 +531,15 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-11",
-   "live": {
-    "viewers": 12,
-    "jeu": "Art",
-    "titre": "On gribouille, on s'échauffe et on avance les projets 🎨✏️  !commandes !lurk",
-    "depuis": "2026-12-22T08:48:23Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hagosan-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-07-10",
    "succes": [],
    "jeux": [
     "Cyberpunk 2077",
     "Dressmaker (2026)",
     "Tailor Simulator",
-    "Mini Monuments",
-    "Art"
+    "Art",
+    "Mini Monuments"
    ],
    "clip": null
   },
@@ -693,7 +686,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": null,
-   "premierStream": "2026-02-12",
+   "premierStream": "2025-05-12",
    "succes": [
     {
      "type": "palier",
@@ -1097,13 +1090,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 16,
-    "jeu": "The Sims 4",
-    "titre": "THE SIMS 4 [FR] | Episode 24 : Agathe accouche, aménagement de la chambre de bébé et enfin on ce mari ! 🏠| !perfectlife !agathe",
-    "depuis": "2026-12-22T07:58:08Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1352,5 +1339,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-22T11:07:56.625Z"
+ "maj": "2026-12-22T12:07:50.701Z"
 }
