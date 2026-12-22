@@ -7,11 +7,11 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2281,
-  "followsGagnes30": 630,
+  "heuresLive30": 2282,
+  "followsGagnes30": 632,
   "periode": {
    "du": "2026-11-22",
-   "au": "2026-12-21"
+   "au": "2026-12-22"
   }
  },
  "agenda": [],
@@ -54,11 +54,11 @@
     }
    ],
    "jeux": [
-    "Disney Dreamlight Valley",
     "It Takes Two",
+    "Disney Dreamlight Valley",
     "Just Chatting",
-    "7 Days to Die",
-    "Overwatch"
+    "Overwatch",
+    "Crack"
    ],
    "clip": null
   },
@@ -177,8 +177,8 @@
     "VALORANT",
     "Mithril",
     "Once Human",
-    "7 Days to Die",
-    "Pave the Universe"
+    "Pave the Universe",
+    "7 Days to Die"
    ],
    "clip": {
     "url": "https://www.twitch.tv/aulit42369/clip/AcceptableCourteousMallardRitzMitz-5C4myVQ2w-1qXTDz",
@@ -219,7 +219,6 @@
    "succes": [],
    "jeux": [
     "Among Us",
-    "Disney Dreamlight Valley",
     "Just Chatting"
    ],
    "clip": null
@@ -255,8 +254,8 @@
     "Petit Planet",
     "Disney Dreamlight Valley",
     "The Sims 4",
-    "Planet Zoo 2",
-    "Invokyr"
+    "Invokyr",
+    "Scentkeeper: Tidy Up the Perfume Archive!"
    ],
    "clip": null
   },
@@ -282,7 +281,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27)Du café, du farm et des reliques !",
+    "depuis": "2026-12-22T07:55:44Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -319,8 +324,8 @@
    ],
    "jeux": [
     "Minecraft",
-    "Splatoon 3",
     "The Survivalists",
+    "Splatoon 3",
     "Pokémon Quest",
     "Animal Crossing: New Horizons"
    ],
@@ -605,7 +610,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 6,
+    "viewers": 13,
     "jeu": "The Legend of Zelda: Tears of the Kingdom",
     "titre": "✦ ZELDA TOTK ✦ Mémé Krikri sauve Hyrule ! (ou pas...) | 450 FOLLOWS. WOW. MERCI ! ✨🙏 | #rushto500follows | !liens !boutique",
     "depuis": "2026-12-22T06:44:45Z",
@@ -648,9 +653,8 @@
    "succes": [],
    "jeux": [
     "Just Chatting",
-    "Dungeons & Dynasties",
-    "After the Wane",
-    "Fall Guys"
+    "Fall Guys",
+    "After the Wane"
    ],
    "clip": null
   },
@@ -725,8 +729,8 @@
    ],
    "jeux": [
     "Disney Dreamlight Valley",
-    "We Were Here Tomorrow",
     "Little Nightmares III",
+    "We Were Here Tomorrow",
     "Dead Space 3",
     "Games + Demos"
    ],
@@ -937,7 +941,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Fortnite",
+    "titre": "ON VISE LE TOP 1",
+    "depuis": "2026-12-22T08:00:04Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1093,7 +1103,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "The Sims 4",
+    "titre": "THE SIMS 4 [FR] | Episode 24 : Agathe accouche, aménagement de la chambre de bébé et enfin on ce mari ! 🏠| !perfectlife !agathe",
+    "depuis": "2026-12-22T07:58:08Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
+   },
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1342,5 +1358,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-22T07:07:52.313Z"
+ "maj": "2026-12-22T08:07:45.016Z"
 }
