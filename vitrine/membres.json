@@ -604,7 +604,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "The Legend of Zelda: Tears of the Kingdom",
+    "titre": "✦ ZELDA TOTK ✦ Mémé Krikri sauve Hyrule ! (ou pas...) | 450 FOLLOWS. WOW. MERCI ! ✨🙏 | #rushto500follows | !liens !boutique",
+    "depuis": "2026-12-22T06:44:45Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kristal_et_ses_ac-440x248.jpg"
+   },
    "premierStream": "2025-09-19",
    "succes": [
     {
@@ -1336,5 +1342,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-22T03:07:48.410Z"
+ "maj": "2026-12-22T07:07:52.313Z"
 }
