@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2282,
+  "heuresLive30": 2286,
   "followsGagnes30": 632,
   "periode": {
    "du": "2026-11-22",
@@ -282,7 +282,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)Du café, du farm et des reliques !",
     "depuis": "2026-12-22T07:55:44Z",
@@ -610,7 +610,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 13,
+    "viewers": 15,
     "jeu": "The Legend of Zelda: Tears of the Kingdom",
     "titre": "✦ ZELDA TOTK ✦ Mémé Krikri sauve Hyrule ! (ou pas...) | 450 FOLLOWS. WOW. MERCI ! ✨🙏 | #rushto500follows | !liens !boutique",
     "depuis": "2026-12-22T06:44:45Z",
@@ -942,7 +942,7 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 3,
+    "viewers": 7,
     "jeu": "Fortnite",
     "titre": "ON VISE LE TOP 1",
     "depuis": "2026-12-22T08:00:04Z",
@@ -1104,7 +1104,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 9,
+    "viewers": 13,
     "jeu": "The Sims 4",
     "titre": "THE SIMS 4 [FR] | Episode 24 : Agathe accouche, aménagement de la chambre de bébé et enfin on ce mari ! 🏠| !perfectlife !agathe",
     "depuis": "2026-12-22T07:58:08Z",
@@ -1358,5 +1358,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-22T08:07:45.016Z"
+ "maj": "2026-12-22T08:44:05.542Z"
 }
