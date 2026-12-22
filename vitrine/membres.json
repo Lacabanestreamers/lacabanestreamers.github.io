@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2278,
+  "heuresLive30": 2280,
   "followsGagnes30": 630,
   "periode": {
    "du": "2026-11-22",
@@ -24,13 +24,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": {
-    "viewers": 5,
-    "jeu": "Games + Demos",
-    "titre": "Uncharted collection/PS5",
-    "depuis": "2026-12-21T22:10:34Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -553,13 +547,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 10,
-    "jeu": "Tidy Up Christmas Shop",
-    "titre": "FR_VT-  On fait les décoration de Noel",
-    "depuis": "2026-12-21T20:42:03Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -1341,5 +1329,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-22T00:07:48.403Z"
+ "maj": "2026-12-22T01:07:48.071Z"
 }
