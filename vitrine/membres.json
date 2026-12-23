@@ -7,8 +7,8 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2286,
-  "followsGagnes30": 616,
+  "heuresLive30": 2289,
+  "followsGagnes30": 621,
   "periode": {
    "du": "2026-11-23",
    "au": "2026-12-23"
@@ -304,13 +304,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 5,
-    "jeu": "Splatoon 3",
-    "titre": "🦑Splatoon 3 ~ MULTI ensemble ! - !CA !réseaux",
-    "depuis": "2026-12-23T15:40:34Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -321,8 +315,8 @@
    ],
    "jeux": [
     "Minecraft",
-    "The Survivalists",
     "Splatoon 3",
+    "The Survivalists",
     "Animal Crossing: New Horizons",
     "Pokémon Quest"
    ],
@@ -1008,7 +1002,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
+    "viewers": 7,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Dernier live avant Noël : Dreamsnap - VDE - Evénements 🎄🎁 | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-23T17:00:32Z",
@@ -1235,7 +1229,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 17,
+    "viewers": 13,
     "jeu": "Petit Planet",
     "titre": "Un peu de Petit Planet!",
     "depuis": "2026-12-23T15:32:36Z",
@@ -1342,5 +1336,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-23T18:07:50.168Z"
+ "maj": "2026-12-23T19:07:46.095Z"
 }
