@@ -536,7 +536,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 7,
+    "jeu": "R.E.P.O.",
+    "titre": "FR_VT-  Quel niveau va-t'on atteindre aujourd'hui ?",
+    "depuis": "2026-12-23T12:55:37Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
+   },
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -1322,5 +1328,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-23T12:07:45.822Z"
+ "maj": "2026-12-23T13:07:48.185Z"
 }
