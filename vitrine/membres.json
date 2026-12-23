@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2271,
+  "heuresLive30": 2272,
   "followsGagnes30": 616,
   "periode": {
    "du": "2026-11-23",
@@ -537,7 +537,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 7,
+    "viewers": 9,
     "jeu": "R.E.P.O.",
     "titre": "FR_VT-  Quel niveau va-t'on atteindre aujourd'hui ?",
     "depuis": "2026-12-23T12:55:37Z",
@@ -884,7 +884,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-17",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "✨Dreamsnaps minute et lettre de Ratchet au Chacha Noël 😻🎄🎁✨",
+    "depuis": "2026-12-23T13:13:41Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melanisounours-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [],
@@ -1328,5 +1334,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-23T13:07:48.185Z"
+ "maj": "2026-12-23T14:07:46.682Z"
 }
