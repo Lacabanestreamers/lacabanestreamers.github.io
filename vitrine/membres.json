@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2270,
+  "heuresLive30": 2271,
   "followsGagnes30": 615,
   "periode": {
    "du": "2026-11-23",
@@ -273,13 +273,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 8,
-    "jeu": "Warframe",
-    "titre": "[Warframe](MR27)On finit la reput de Fornax ?",
-    "depuis": "2026-12-23T07:57:37Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -1328,5 +1322,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-23T10:07:44.920Z"
+ "maj": "2026-12-23T11:07:49.846Z"
 }
