@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2265,
+  "heuresLive30": 2267,
   "followsGagnes30": 610,
   "periode": {
    "du": "2026-11-23",
@@ -403,7 +403,7 @@
    "staff": false,
    "depuis": "2026-12-17",
    "live": {
-    "viewers": 18,
+    "viewers": 17,
     "jeu": "Phasmophobia",
     "titre": "Les bracasses se mettent en chasse ! avec @schinkiro @pika_yuko et @lawh5762",
     "depuis": "2026-12-22T20:30:30Z",
@@ -557,13 +557,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 6,
-    "jeu": "Tidy Up Christmas Shop",
-    "titre": "FR_VT-  Go déco de Noel",
-    "depuis": "2026-12-22T19:34:44Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -1351,5 +1345,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-23T00:07:48.681Z"
+ "maj": "2026-12-23T01:07:48.125Z"
 }
