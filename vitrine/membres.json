@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2272,
+  "heuresLive30": 2274,
   "followsGagnes30": 616,
   "periode": {
    "du": "2026-11-23",
@@ -427,7 +427,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Overwatch",
+    "titre": "game overwatch tranquil",
+    "depuis": "2026-12-23T14:53:24Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
+   },
    "premierStream": "2026-06-01",
    "succes": [
     {
@@ -537,7 +543,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
+    "viewers": 14,
     "jeu": "R.E.P.O.",
     "titre": "FR_VT-  Quel niveau va-t'on atteindre aujourd'hui ?",
     "depuis": "2026-12-23T12:55:37Z",
@@ -566,7 +572,7 @@
     "The Legend of Zelda: Ocarina of Time",
     "Petit Planet",
     "Fortnite",
-    "Drunken Goddess Reflux"
+    "R.E.P.O."
    ],
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/InspiringBeautifulCrabPJSalt-e5ivmSzyHlkhzYp-",
@@ -885,7 +891,7 @@
    "staff": false,
    "depuis": "2026-12-17",
    "live": {
-    "viewers": 9,
+    "viewers": 16,
     "jeu": "Disney Dreamlight Valley",
     "titre": "✨Dreamsnaps minute et lettre de Ratchet au Chacha Noël 😻🎄🎁✨",
     "depuis": "2026-12-23T13:13:41Z",
@@ -893,7 +899,9 @@
    },
    "premierStream": null,
    "succes": [],
-   "jeux": [],
+   "jeux": [
+    "Disney Dreamlight Valley"
+   ],
    "clip": null
   },
   {
@@ -1334,5 +1342,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-23T14:07:46.682Z"
+ "maj": "2026-12-23T15:07:53.439Z"
 }
