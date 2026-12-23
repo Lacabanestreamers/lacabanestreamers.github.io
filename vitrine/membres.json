@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2277,
+  "heuresLive30": 2281,
   "followsGagnes30": 616,
   "periode": {
    "du": "2026-11-23",
@@ -305,7 +305,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 4,
+    "viewers": 2,
     "jeu": "Splatoon 3",
     "titre": "🦑Splatoon 3 ~ MULTI ensemble ! - !CA !réseaux",
     "depuis": "2026-12-23T15:40:34Z",
@@ -322,8 +322,8 @@
    "jeux": [
     "Minecraft",
     "The Survivalists",
-    "Animal Crossing: New Horizons",
     "Splatoon 3",
+    "Animal Crossing: New Horizons",
     "Pokémon Quest"
    ],
    "clip": {
@@ -549,7 +549,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 17,
+    "viewers": 14,
     "jeu": "R.E.P.O.",
     "titre": "FR_VT-  Quel niveau va-t'on atteindre aujourd'hui ?",
     "depuis": "2026-12-23T12:55:37Z",
@@ -577,8 +577,8 @@
     "Moon Sweepers",
     "The Legend of Zelda: Ocarina of Time",
     "Petit Planet",
-    "Fortnite",
-    "R.E.P.O."
+    "R.E.P.O.",
+    "Fortnite"
    ],
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/InspiringBeautifulCrabPJSalt-e5ivmSzyHlkhzYp-",
@@ -1019,7 +1019,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "[FR] Dernier live avant Noël : Dreamsnap - VDE - Evénements 🎄🎁 | Disney Dreamlight Valley | !discord !commandes",
+    "depuis": "2026-12-23T17:00:32Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
+   },
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1241,7 +1247,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 10,
+    "viewers": 13,
     "jeu": "Coffee Talk",
     "titre": "Coffee talk partie 2! #cofffeetalk #keymailer",
     "depuis": "2026-12-23T15:32:36Z",
@@ -1348,5 +1354,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-23T16:07:47.593Z"
+ "maj": "2026-12-23T17:07:44.934Z"
 }
