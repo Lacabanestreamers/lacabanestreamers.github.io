@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2289,
+  "heuresLive30": 2291,
   "followsGagnes30": 621,
   "periode": {
    "du": "2026-11-23",
@@ -427,7 +427,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "R.E.P.O.",
+    "titre": "REPO, objectif niveau 6",
+    "depuis": "2026-12-23T19:55:06Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
+   },
    "premierStream": "2026-06-01",
    "succes": [
     {
@@ -1002,7 +1008,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 7,
+    "viewers": 8,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Dernier live avant Noël : Dreamsnap - VDE - Evénements 🎄🎁 | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-23T17:00:32Z",
@@ -1336,5 +1342,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-23T19:07:46.095Z"
+ "maj": "2026-12-23T20:07:50.085Z"
 }
