@@ -8,10 +8,10 @@
   "affilies": 50,
   "nouveaux30": 9,
   "heuresLive30": 2268,
-  "followsGagnes30": 610,
+  "followsGagnes30": 615,
   "periode": {
    "du": "2026-11-23",
-   "au": "2026-12-22"
+   "au": "2026-12-23"
   }
  },
  "agenda": [],
@@ -194,7 +194,6 @@
    "premierStream": "2025-10-04",
    "succes": [],
    "jeux": [
-    "Pokémon Mystery Dungeon: Explorers of Sky",
     "Disney Dreamlight Valley"
    ],
    "clip": null
@@ -274,7 +273,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27)On finit la reput de Fornax ?",
+    "depuis": "2026-12-23T07:57:37Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -632,8 +637,7 @@
    "succes": [],
    "jeux": [
     "Just Chatting",
-    "Fall Guys",
-    "After the Wane"
+    "Fall Guys"
    ],
    "clip": null
   },
@@ -715,7 +719,6 @@
    ],
    "jeux": [
     "Disney Dreamlight Valley",
-    "Little Nightmares III",
     "We Were Here Tomorrow",
     "Dead Space 3",
     "Games + Demos"
@@ -866,8 +869,8 @@
    ],
    "jeux": [
     "Curious Expedition",
-    "Slime Rancher 2",
     "Dungeon of the Endless",
+    "Slime Rancher 2",
     "Planet Crafter",
     "Besiege"
    ],
@@ -1192,8 +1195,8 @@
     "Among Us",
     "Cat Chaos Tidy Up",
     "R.E.P.O.",
-    "TV Archive: Tidy Up Together",
-    "Tidy Bakery"
+    "Tidy Bakery",
+    "Aquatic Store Simulator"
    ],
    "clip": null
   },
@@ -1247,7 +1250,7 @@
     "Petit Planet",
     "Art",
     "Just Chatting",
-    "Milki Delivery"
+    "Just Place It: Tidy Up the Cozy House"
    ],
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/DependableFairScorpionBigBrother-OEwinTFNyyXeLAef",
@@ -1325,5 +1328,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-23T02:08:12.036Z"
+ "maj": "2026-12-23T08:07:50.134Z"
 }
