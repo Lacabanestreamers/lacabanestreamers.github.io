@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2247,
+  "heuresLive30": 2248,
   "followsGagnes30": 598,
   "periode": {
    "du": "2026-11-24",
@@ -265,7 +265,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 5,
+    "viewers": 12,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)Du loot gold pour Noel ?",
     "depuis": "2026-12-24T07:51:58Z",
@@ -513,7 +513,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-11",
-   "live": null,
+   "live": {
+    "viewers": 7,
+    "jeu": "World of Warcraft",
+    "titre": "̶L̶a̶ ̶f̶é̶e̶ le gobelin du logis, c'est moi ! Quêtes, balade et déco 🎄🦌  !commandes !lurk",
+    "depuis": "2026-12-24T08:24:46Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hagosan-440x248.jpg"
+   },
    "premierStream": "2023-07-10",
    "succes": [],
    "jeux": [
@@ -1319,5 +1325,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-24T08:07:46.926Z"
+ "maj": "2026-12-24T09:07:50.524Z"
 }
