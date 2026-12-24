@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2248,
+  "heuresLive30": 2250,
   "followsGagnes30": 598,
   "periode": {
    "du": "2026-11-24",
@@ -265,7 +265,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 12,
+    "viewers": 13,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)Du loot gold pour Noel ?",
     "depuis": "2026-12-24T07:51:58Z",
@@ -514,7 +514,7 @@
    "staff": false,
    "depuis": "2026-10-11",
    "live": {
-    "viewers": 7,
+    "viewers": 10,
     "jeu": "World of Warcraft",
     "titre": "̶L̶a̶ ̶f̶é̶e̶ le gobelin du logis, c'est moi ! Quêtes, balade et déco 🎄🦌  !commandes !lurk",
     "depuis": "2026-12-24T08:24:46Z",
@@ -1325,5 +1325,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-24T09:07:50.524Z"
+ "maj": "2026-12-24T10:08:00.193Z"
 }
