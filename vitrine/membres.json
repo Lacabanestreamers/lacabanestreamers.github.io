@@ -8,10 +8,10 @@
   "affilies": 50,
   "nouveaux30": 9,
   "heuresLive30": 2247,
-  "followsGagnes30": 591,
+  "followsGagnes30": 598,
   "periode": {
    "du": "2026-11-24",
-   "au": "2026-12-23"
+   "au": "2026-12-24"
   }
  },
  "agenda": [],
@@ -74,9 +74,9 @@
    "premierStream": null,
    "succes": [],
    "jeux": [
-    "R.E.P.O.",
     "Among Us",
     "Windblown",
+    "R.E.P.O.",
     "FINAL FANTASY XIV ONLINE",
     "Marvel Rivals"
    ],
@@ -186,9 +186,7 @@
    "live": null,
    "premierStream": "2025-10-04",
    "succes": [],
-   "jeux": [
-    "Disney Dreamlight Valley"
-   ],
+   "jeux": [],
    "clip": null
   },
   {
@@ -266,7 +264,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27)Du loot gold pour Noel ?",
+    "depuis": "2026-12-24T07:51:58Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -373,8 +377,8 @@
     }
    ],
    "jeux": [
-    "Hogwarts Legacy",
     "Disney Dreamlight Valley",
+    "Hogwarts Legacy",
     "Red Dead Redemption II"
    ],
    "clip": null
@@ -490,7 +494,7 @@
     "Tavern Talk",
     "PEAK",
     "The Veil Express",
-    "Writing & Reading"
+    "The Artful Escape"
    ],
    "clip": {
     "url": "https://www.twitch.tv/galyssiane/clip/SeductiveCalmArugulaFailFish-0KgpovYBcwKSReKS",
@@ -740,8 +744,8 @@
     }
    ],
    "jeux": [
-    "R.E.P.O.",
     "Overwatch",
+    "R.E.P.O.",
     "FINAL FANTASY XIV ONLINE",
     "It Takes Two",
     "Dead by Daylight"
@@ -857,7 +861,6 @@
    "jeux": [
     "Curious Expedition",
     "Dungeon of the Endless",
-    "Slime Rancher 2",
     "Planet Crafter",
     "Besiege"
    ],
@@ -979,7 +982,6 @@
    "succes": [],
    "jeux": [
     "The Sims 4",
-    "What Remains of Edith Finch",
     "Powder Park",
     "Kholat",
     "Cat Mail Co."
@@ -1317,5 +1319,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-24T05:07:50.316Z"
+ "maj": "2026-12-24T08:07:46.926Z"
 }
