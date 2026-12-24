@@ -7,8 +7,8 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2256,
-  "followsGagnes30": 599,
+  "heuresLive30": 2257,
+  "followsGagnes30": 603,
   "periode": {
    "du": "2026-11-24",
    "au": "2026-12-24"
@@ -1301,7 +1301,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 12,
+    "viewers": 9,
     "jeu": "Just Chatting",
     "titre": "Stream surprise  /   !commandes !clip",
     "depuis": "2026-12-24T17:22:50Z",
@@ -1309,7 +1309,9 @@
    },
    "premierStream": "2025-06-20",
    "succes": [],
-   "jeux": [],
+   "jeux": [
+    "Just Chatting"
+   ],
    "clip": null
   }
  ],
@@ -1319,5 +1321,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-24T18:07:48.580Z"
+ "maj": "2026-12-24T18:38:42.447Z"
 }
