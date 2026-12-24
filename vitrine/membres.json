@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2244,
+  "heuresLive30": 2245,
   "followsGagnes30": 591,
   "periode": {
    "du": "2026-11-24",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "Outer Wilds",
     "titre": "Outer Wild/PS5",
     "depuis": "2026-12-23T23:57:50Z",
@@ -1323,5 +1323,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-24T02:08:09.716Z"
+ "maj": "2026-12-24T03:08:04.138Z"
 }
