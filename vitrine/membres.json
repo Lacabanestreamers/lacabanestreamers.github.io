@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2261,
+  "heuresLive30": 2263,
   "followsGagnes30": 603,
   "periode": {
    "du": "2026-11-24",
@@ -972,7 +972,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "The Sims 4",
     "titre": "[FR] ~ Sims 4 - Challenge des Festivités- Christmas #4 ~",
     "depuis": "2026-12-24T19:51:00Z",
@@ -1307,8 +1307,8 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 8,
-    "jeu": "Dead by Daylight",
+    "viewers": 7,
+    "jeu": "Fortnite",
     "titre": "Stream surprise  /   !commandes !clip",
     "depuis": "2026-12-24T17:22:50Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yukaho_35-440x248.jpg"
@@ -1328,5 +1328,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-24T21:07:47.645Z"
+ "maj": "2026-12-24T22:07:48.309Z"
 }
