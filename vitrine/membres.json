@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2257,
+  "heuresLive30": 2258,
   "followsGagnes30": 603,
   "periode": {
    "du": "2026-11-24",
@@ -971,7 +971,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "The Sims 4",
+    "titre": "[FR] ~ Sims 4 - Challenge des Festivités- Christmas #4 ~",
+    "depuis": "2026-12-24T19:51:00Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mysti94-440x248.jpg"
+   },
    "premierStream": "2025-08-11",
    "succes": [],
    "jeux": [
@@ -1153,7 +1159,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Warhammer 40,000: Dawn of War IV",
+    "titre": "[PC]  Dawn of War IV | / | !serveur | !discord",
+    "depuis": "2026-12-24T19:39:50Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
+   },
    "premierStream": "2023-01-17",
    "succes": [],
    "jeux": [
@@ -1301,7 +1313,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 12,
+    "viewers": 10,
     "jeu": "Dead by Daylight",
     "titre": "Stream surprise  /   !commandes !clip",
     "depuis": "2026-12-24T17:22:50Z",
@@ -1310,7 +1322,8 @@
    "premierStream": "2025-06-20",
    "succes": [],
    "jeux": [
-    "Just Chatting"
+    "Just Chatting",
+    "Dead by Daylight"
    ],
    "clip": null
   }
@@ -1321,5 +1334,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-24T19:07:45.789Z"
+ "maj": "2026-12-24T20:07:46.192Z"
 }
