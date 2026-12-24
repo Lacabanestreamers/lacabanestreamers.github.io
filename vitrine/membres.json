@@ -507,13 +507,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-11",
-   "live": {
-    "viewers": 9,
-    "jeu": "World of Warcraft",
-    "titre": "̶L̶a̶ ̶f̶é̶e̶ le gobelin du logis, c'est moi ! Quêtes, balade et déco 🎄🦌  !commandes !lurk",
-    "depuis": "2026-12-24T08:24:46Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hagosan-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-07-10",
    "succes": [],
    "jeux": [
@@ -533,7 +527,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 7,
+    "jeu": "Tidy Up the Christmas Shop",
+    "titre": "FR_VT-  c'est ce soir Noel !!! vite la boutique",
+    "depuis": "2026-12-24T11:31:40Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
+   },
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -1319,5 +1319,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-24T11:21:23.696Z"
+ "maj": "2026-12-24T12:07:46.217Z"
 }
