@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2253,
+  "heuresLive30": 2254,
   "followsGagnes30": 599,
   "periode": {
    "du": "2026-11-24",
@@ -528,7 +528,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 7,
+    "viewers": 15,
     "jeu": "Tidy Up the Christmas Shop",
     "titre": "FR_VT-  c'est ce soir Noel !!! vite la boutique",
     "depuis": "2026-12-24T11:31:40Z",
@@ -1319,5 +1319,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-24T12:07:46.217Z"
+ "maj": "2026-12-24T13:07:45.340Z"
 }
