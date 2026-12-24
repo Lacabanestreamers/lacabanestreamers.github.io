@@ -7,8 +7,8 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2252,
-  "followsGagnes30": 598,
+  "heuresLive30": 2253,
+  "followsGagnes30": 599,
   "periode": {
    "du": "2026-11-24",
    "au": "2026-12-24"
@@ -508,7 +508,7 @@
    "staff": false,
    "depuis": "2026-10-11",
    "live": {
-    "viewers": 7,
+    "viewers": 9,
     "jeu": "World of Warcraft",
     "titre": "̶L̶a̶ ̶f̶é̶e̶ le gobelin du logis, c'est moi ! Quêtes, balade et déco 🎄🦌  !commandes !lurk",
     "depuis": "2026-12-24T08:24:46Z",
@@ -521,7 +521,7 @@
     "Dressmaker (2026)",
     "Tailor Simulator",
     "Art",
-    "Mini Monuments"
+    "World of Warcraft"
    ],
    "clip": null
   },
@@ -1319,5 +1319,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-24T11:07:47.013Z"
+ "maj": "2026-12-24T11:21:23.696Z"
 }
