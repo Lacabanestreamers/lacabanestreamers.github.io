@@ -7,10 +7,10 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2263,
-  "followsGagnes30": 603,
+  "heuresLive30": 2175,
+  "followsGagnes30": 569,
   "periode": {
-   "du": "2026-11-24",
+   "du": "2026-11-25",
    "au": "2026-12-24"
   }
  },
@@ -971,13 +971,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 3,
-    "jeu": "The Sims 4",
-    "titre": "[FR] ~ Sims 4 - Challenge des Festivités- Christmas #4 ~",
-    "depuis": "2026-12-24T19:51:00Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mysti94-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-11",
    "succes": [],
    "jeux": [
@@ -1307,17 +1301,18 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 7,
+    "viewers": 5,
     "jeu": "Fortnite",
     "titre": "Stream surprise  /   !commandes !clip",
-    "depuis": "2026-12-24T17:22:50Z",
+    "depuis": "2026-12-24T22:55:24Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yukaho_35-440x248.jpg"
    },
    "premierStream": "2025-06-20",
    "succes": [],
    "jeux": [
     "Dead by Daylight",
-    "Just Chatting"
+    "Just Chatting",
+    "Fortnite"
    ],
    "clip": null
   }
@@ -1328,5 +1323,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-24T22:07:48.309Z"
+ "maj": "2026-12-24T23:07:41.876Z"
 }
