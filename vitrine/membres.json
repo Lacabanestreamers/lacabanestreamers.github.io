@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2175,
+  "heuresLive30": 2176,
   "followsGagnes30": 569,
   "periode": {
    "du": "2026-11-25",
@@ -1311,8 +1311,8 @@
    "succes": [],
    "jeux": [
     "Dead by Daylight",
-    "Just Chatting",
-    "Fortnite"
+    "Fortnite",
+    "Just Chatting"
    ],
    "clip": null
   }
@@ -1323,5 +1323,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-24T23:07:41.876Z"
+ "maj": "2026-12-24T23:25:15.424Z"
 }
