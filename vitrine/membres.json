@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2242,
+  "heuresLive30": 2243,
   "followsGagnes30": 591,
   "periode": {
    "du": "2026-11-24",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 2,
+    "viewers": 7,
     "jeu": "Outer Wilds",
     "titre": "Outer Wild/PS5",
     "depuis": "2026-12-23T23:57:50Z",
@@ -38,7 +38,7 @@
     "Games + Demos",
     "Fortnite",
     "God of War III: Remastered",
-    "Uncharted: Drake's Fortune"
+    "Outer Wilds"
    ],
    "clip": null
   },
@@ -1330,5 +1330,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-24T00:07:46.261Z"
+ "maj": "2026-12-24T01:08:00.319Z"
 }
