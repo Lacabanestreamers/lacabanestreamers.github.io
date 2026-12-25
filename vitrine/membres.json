@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2185,
+  "heuresLive30": 2186,
   "followsGagnes30": 571,
   "periode": {
    "du": "2026-11-25",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 9,
+    "viewers": 8,
     "jeu": "Rocket League",
     "titre": "Rocket League/PS5",
     "depuis": "2026-12-25T10:35:57Z",
@@ -1322,5 +1322,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-25T13:07:44.566Z"
+ "maj": "2026-12-25T13:31:17.785Z"
 }
