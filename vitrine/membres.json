@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2178,
+  "heuresLive30": 2179,
   "followsGagnes30": 569,
   "periode": {
    "du": "2026-11-25",
@@ -627,7 +627,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Zombie Army 4: Dead War",
+    "titre": "🔴On test zombie army dead war  je trouve pas le sommeil",
+    "depuis": "2026-12-25T02:57:36Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -1293,13 +1299,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 3,
-    "jeu": "Fortnite",
-    "titre": "Stream surprise  /   !commandes !clip",
-    "depuis": "2026-12-25T01:29:07Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yukaho_35-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-06-20",
    "succes": [],
    "jeux": [
@@ -1323,5 +1323,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-25T02:08:08.096Z"
+ "maj": "2026-12-25T03:07:42.493Z"
 }
