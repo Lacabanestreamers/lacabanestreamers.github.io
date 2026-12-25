@@ -70,7 +70,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Windblown",
+    "titre": "[Live de Noel] Windblown : Une envolé sous les sapins",
+    "depuis": "2026-12-25T09:23:03Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -177,7 +183,7 @@
   {
    "login": "bichoune_",
    "nom": "Bichoune_",
-   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/c07753ca-d670-4e24-bcf6-9eee8e6f657e-profile_image-300x300.png",
+   "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a12a00a0-3125-4b46-b69e-f73c38af87ea-profile_image-300x300.png",
    "bio": "☕️ Bienvenue à la maison ! Ici on fait nos meilleures jeux cosy et du coloriage💗y'a po de planning",
    "type": "affiliate",
    "staff": false,
@@ -1316,5 +1322,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-25T08:07:40.586Z"
+ "maj": "2026-12-25T10:07:42.826Z"
 }
