@@ -7,10 +7,10 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2210,
-  "followsGagnes30": 577,
+  "heuresLive30": 2142,
+  "followsGagnes30": 556,
   "periode": {
-   "du": "2026-11-25",
+   "du": "2026-11-26",
    "au": "2026-12-25"
   }
  },
@@ -963,13 +963,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 5,
-    "jeu": "The Sims 4",
-    "titre": "[FR] ~ Sims 4 - Rénovation des Mondes - Brindleton Bay #1 ~",
-    "depuis": "2026-12-25T19:50:20Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mysti94-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-11",
    "succes": [],
    "jeux": [
@@ -1210,7 +1204,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 54,
+    "viewers": 34,
     "jeu": "Petit Planet",
     "titre": "Petit Planet vouiii",
     "depuis": "2026-12-25T14:54:33Z",
@@ -1328,5 +1322,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-25T22:07:44.994Z"
+ "maj": "2026-12-25T23:07:42.632Z"
 }
