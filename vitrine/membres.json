@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2198,
+  "heuresLive30": 2201,
   "followsGagnes30": 577,
   "periode": {
    "du": "2026-11-25",
@@ -861,7 +861,7 @@
    "staff": false,
    "depuis": "2026-12-17",
    "live": {
-    "viewers": 10,
+    "viewers": 7,
     "jeu": "Disney Dreamlight Valley",
     "titre": "✨Stream traditionnel de la Digestion ! JOYEUX NOËL !🎄🎉🎁✨",
     "depuis": "2026-12-25T18:32:02Z",
@@ -1019,7 +1019,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 0,
+    "viewers": 2,
     "jeu": "World of Warcraft",
     "titre": "Bonsoir, les Foxys et joyeux noél ! 🦊 Je découvre les eolides.Pour la Horde !",
     "depuis": "2026-12-25T18:49:23Z",
@@ -1216,7 +1216,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 78,
+    "viewers": 67,
     "jeu": "Petit Planet",
     "titre": "Petit Planet vouiii",
     "depuis": "2026-12-25T14:54:33Z",
@@ -1334,5 +1334,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-25T19:07:40.724Z"
+ "maj": "2026-12-25T19:43:10.236Z"
 }
