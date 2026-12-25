@@ -8,10 +8,10 @@
   "affilies": 50,
   "nouveaux30": 9,
   "heuresLive30": 2181,
-  "followsGagnes30": 569,
+  "followsGagnes30": 571,
   "periode": {
    "du": "2026-11-25",
-   "au": "2026-12-24"
+   "au": "2026-12-25"
   }
  },
  "agenda": [],
@@ -117,7 +117,6 @@
    "premierStream": "2021-12-06",
    "succes": [],
    "jeux": [
-    "PEAK",
     "Invokyr",
     "OVERDUE"
    ],
@@ -169,8 +168,8 @@
    "jeux": [
     "VALORANT",
     "Mithril",
-    "Once Human",
     "Pave the Universe",
+    "Once Human",
     "7 Days to Die"
    ],
    "clip": null
@@ -236,9 +235,9 @@
    "jeux": [
     "Petit Planet",
     "Disney Dreamlight Valley",
-    "The Sims 4",
     "Invokyr",
-    "Scentkeeper: Tidy Up the Perfume Archive!"
+    "Scentkeeper: Tidy Up the Perfume Archive!",
+    "CRACK"
    ],
    "clip": null
   },
@@ -479,9 +478,9 @@
    "jeux": [
     "Special Events",
     "Tavern Talk",
-    "PEAK",
     "The Veil Express",
-    "The Artful Escape"
+    "The Artful Escape",
+    "Scentkeeper: Tidy Up the Perfume Archive!"
    ],
    "clip": {
     "url": "https://www.twitch.tv/galyssiane/clip/SeductiveCalmArugulaFailFish-0KgpovYBcwKSReKS",
@@ -540,8 +539,8 @@
     }
    ],
    "jeux": [
-    "Moon Sweepers",
     "The Legend of Zelda: Ocarina of Time",
+    "Moon Sweepers",
     "R.E.P.O.",
     "Petit Planet",
     "Fortnite"
@@ -587,8 +586,8 @@
     }
    ],
    "jeux": [
-    "Art",
     "Miniatures & Models",
+    "Art",
     "The Legend of Zelda: Tears of the Kingdom",
     "BOMBANANA!",
     "PEAK"
@@ -731,10 +730,10 @@
     }
    ],
    "jeux": [
-    "Overwatch",
     "R.E.P.O.",
-    "FINAL FANTASY XIV ONLINE",
+    "Overwatch",
     "It Takes Two",
+    "FINAL FANTASY XIV ONLINE",
     "Dead by Daylight"
    ],
    "clip": {
@@ -1075,8 +1074,8 @@
    ],
    "jeux": [
     "The Sims 4",
-    "Jurassic Architect",
     "Waterpark Simulator",
+    "Jurassic Architect",
     "Petit Planet",
     "Phasmophobia"
    ],
@@ -1317,5 +1316,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-25T05:07:42.316Z"
+ "maj": "2026-12-25T08:07:40.586Z"
 }
