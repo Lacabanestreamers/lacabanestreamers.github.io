@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2188,
+  "heuresLive30": 2191,
   "followsGagnes30": 571,
   "periode": {
    "du": "2026-11-25",
@@ -633,7 +633,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 5,
+    "viewers": 2,
     "jeu": "Special Events",
     "titre": "🔴 LIVE 🎄🎅 SPÉCIAL NOËL ! 🎁 PLEIN DE MINI-JEUX AVEC LES VIEWERS ! ❤️ AMBIANCE & FUN AU RENDEZ-VOUS ! ✨",
     "depuis": "2026-12-25T14:02:56Z",
@@ -1216,7 +1216,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 7,
+    "viewers": 10,
     "jeu": "The Park Keeper",
     "titre": "Tests de Noël! On chill et on est pas réveillés x) #theparkkeeperfirstdays #keymailer",
     "depuis": "2026-12-25T14:54:33Z",
@@ -1334,5 +1334,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-25T15:07:41.597Z"
+ "maj": "2026-12-25T16:07:44.587Z"
 }
