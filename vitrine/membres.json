@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2182,
+  "heuresLive30": 2184,
   "followsGagnes30": 571,
   "periode": {
    "du": "2026-11-25",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 8,
+    "viewers": 10,
     "jeu": "Rocket League",
     "titre": "Rocket League/PS5",
     "depuis": "2026-12-25T10:35:57Z",
@@ -76,18 +76,12 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": {
-    "viewers": 1,
-    "jeu": "Windblown",
-    "titre": "[Live de Noel] Windblown : Une envolé sous les sapins",
-    "depuis": "2026-12-25T09:23:03Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
-    "Among Us",
     "Windblown",
+    "Among Us",
     "R.E.P.O.",
     "FINAL FANTASY XIV ONLINE",
     "Marvel Rivals"
@@ -1328,5 +1322,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-25T11:07:42.760Z"
+ "maj": "2026-12-25T12:07:41.564Z"
 }
