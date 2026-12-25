@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2179,
+  "heuresLive30": 2180,
   "followsGagnes30": 569,
   "periode": {
    "du": "2026-11-25",
@@ -628,7 +628,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "Zombie Army 4: Dead War",
     "titre": "🔴On test zombie army dead war  je trouve pas le sommeil",
     "depuis": "2026-12-25T02:57:36Z",
@@ -1323,5 +1323,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-25T03:07:42.493Z"
+ "maj": "2026-12-25T04:07:40.765Z"
 }
