@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2181,
+  "heuresLive30": 2182,
   "followsGagnes30": 571,
   "periode": {
    "du": "2026-11-25",
@@ -24,7 +24,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "Rocket League",
+    "titre": "Rocket League/PS5",
+    "depuis": "2026-12-25T10:35:57Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -71,7 +77,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 3,
+    "viewers": 1,
     "jeu": "Windblown",
     "titre": "[Live de Noel] Windblown : Une envolé sous les sapins",
     "depuis": "2026-12-25T09:23:03Z",
@@ -1322,5 +1328,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-25T10:07:42.826Z"
+ "maj": "2026-12-25T11:07:42.760Z"
 }
