@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2194,
+  "heuresLive30": 2197,
   "followsGagnes30": 571,
   "periode": {
    "du": "2026-11-25",
@@ -70,13 +70,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": {
-    "viewers": 4,
-    "jeu": "Marvel Rivals",
-    "titre": "[Live de Noel] Marvel Rivals : La bagarre du soin avec des random",
-    "depuis": "2026-12-25T13:36:46Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -632,13 +626,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 3,
-    "jeu": "Special Events",
-    "titre": "🔴 LIVE 🎄🎅 SPÉCIAL NOËL ! 🎁 PLEIN DE MINI-JEUX AVEC LES VIEWERS ! ❤️ AMBIANCE & FUN AU RENDEZ-VOUS ! ✨",
-    "depuis": "2026-12-25T14:02:56Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -1216,9 +1204,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 22,
-    "jeu": "The Park Keeper",
-    "titre": "Tests de Noël! On chill et on est pas réveillés x) #theparkkeeperfirstdays #keymailer",
+    "viewers": 32,
+    "jeu": "Petit Planet",
+    "titre": "Petit Planet vouiii",
     "depuis": "2026-12-25T14:54:33Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1334,5 +1322,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-25T17:07:43.854Z"
+ "maj": "2026-12-25T18:07:53.004Z"
 }
