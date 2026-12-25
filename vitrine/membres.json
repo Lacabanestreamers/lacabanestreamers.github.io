@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2180,
+  "heuresLive30": 2181,
   "followsGagnes30": 569,
   "periode": {
    "du": "2026-11-25",
@@ -627,13 +627,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 4,
-    "jeu": "Zombie Army 4: Dead War",
-    "titre": "🔴On test zombie army dead war  je trouve pas le sommeil",
-    "depuis": "2026-12-25T02:57:36Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -1323,5 +1317,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-25T04:07:40.765Z"
+ "maj": "2026-12-25T05:07:42.316Z"
 }
