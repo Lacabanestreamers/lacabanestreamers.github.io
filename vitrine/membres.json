@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2176,
+  "heuresLive30": 2177,
   "followsGagnes30": 569,
   "periode": {
    "du": "2026-11-25",
@@ -1301,7 +1301,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 3,
+    "viewers": 5,
     "jeu": "Fortnite",
     "titre": "Stream surprise  /   !commandes !clip",
     "depuis": "2026-12-24T22:55:24Z",
@@ -1323,5 +1323,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-25T00:07:42.197Z"
+ "maj": "2026-12-25T01:07:40.810Z"
 }
