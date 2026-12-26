@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2158,
+  "heuresLive30": 2159,
   "followsGagnes30": 555,
   "periode": {
    "du": "2026-11-26",
@@ -213,7 +213,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 27,
+    "jeu": "Petit Planet",
+    "titre": "🪐 Routine, quêtes, voyages stellaires ! Parfait pour se détendre entres les fêtes ! 🌸",
+    "depuis": "2026-12-26T12:13:22Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
+   },
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -430,7 +436,7 @@
     "Overwatch",
     "DinoBones: Tidy Up the Museum",
     "Among Us",
-    "skribbl.io"
+    "PRAGMATA"
    ],
    "clip": null
   },
@@ -1301,5 +1307,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-26T12:07:42.908Z"
+ "maj": "2026-12-26T12:50:28.477Z"
 }
