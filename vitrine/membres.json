@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2181,
+  "heuresLive30": 2184,
   "followsGagnes30": 559,
   "periode": {
    "du": "2026-11-26",
@@ -515,7 +515,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 12,
+    "viewers": 11,
     "jeu": "Fortnite",
     "titre": "FR_VT-  Du fofo ce soir pour se défouler après les fêtes",
     "depuis": "2026-12-26T20:20:48Z",
@@ -541,9 +541,9 @@
    ],
    "jeux": [
     "R.E.P.O.",
+    "Fortnite",
     "Petit Planet",
     "Moon Sweepers",
-    "Fortnite",
     "Drunken Goddess Reflux"
    ],
    "clip": {
@@ -1005,13 +1005,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 2,
-    "jeu": "Euro Truck Simulator 2",
-    "titre": "Bonsoir, les Foxys se soir c'est rigolade en roulant ou pas sur HaulMP !",
-    "depuis": "2026-12-26T19:57:03Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1138,7 +1132,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 7,
+    "viewers": 4,
     "jeu": "Fortnite",
     "titre": "[PC]  Les renards du chaos sur fofo | / | !serveur | !discord",
     "depuis": "2026-12-26T19:56:04Z",
@@ -1314,5 +1308,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-26T21:07:40.554Z"
+ "maj": "2026-12-26T21:40:08.299Z"
 }
