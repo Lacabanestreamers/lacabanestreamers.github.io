@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2163,
+  "heuresLive30": 2167,
   "followsGagnes30": 555,
   "periode": {
    "du": "2026-11-26",
@@ -213,13 +213,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 16,
-    "jeu": "Petit Planet",
-    "titre": "🪐 Routine, quêtes, voyages stellaires ! Parfait pour se détendre entres les fêtes ! 🌸",
-    "depuis": "2026-12-26T12:13:22Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -384,7 +378,7 @@
    "staff": false,
    "depuis": "2026-12-17",
    "live": {
-    "viewers": 8,
+    "viewers": 7,
     "jeu": "Last Call Market",
     "titre": "Bon, c'est parti pour faire les courses avec @darklightwood et @lawh5762 (aled)",
     "depuis": "2026-12-26T13:02:26Z",
@@ -666,7 +660,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Aniimo",
+    "titre": "On continue notre aventure sur Petit Planet ! 🪐 | Farm, déco & exploration ✨ | !rs !discord",
+    "depuis": "2026-12-26T14:59:35Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
+   },
    "premierStream": "2025-05-12",
    "succes": [
     {
@@ -926,7 +926,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 7,
+    "viewers": 13,
     "jeu": "Waterpark Simulator",
     "titre": "Deux patrons, 0 compétence... Bienvenue à la piscine la plus mal gérée!",
     "depuis": "2026-12-26T12:57:22Z",
@@ -1202,7 +1202,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 13,
+    "viewers": 15,
     "jeu": "Coffee Talk",
     "titre": "Petit arrêt au café <3 #cofffeetalk #keymailer",
     "depuis": "2026-12-26T13:27:53Z",
@@ -1320,5 +1320,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-26T14:07:39.612Z"
+ "maj": "2026-12-26T15:08:01.804Z"
 }
