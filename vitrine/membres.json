@@ -411,7 +411,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 2,
+    "viewers": 4,
     "jeu": "DinoBones: Tidy Up the Museum",
     "titre": "decouverte de DinoBones, venez discuttez et decouvrire avec moi.",
     "depuis": "2026-12-26T01:14:53Z",
@@ -1302,5 +1302,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-26T05:39:37.086Z"
+ "maj": "2026-12-26T06:07:43.447Z"
 }
