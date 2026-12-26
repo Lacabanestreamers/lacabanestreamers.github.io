@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2152,
+  "heuresLive30": 2154,
   "followsGagnes30": 558,
   "periode": {
    "du": "2026-11-26",
@@ -411,9 +411,9 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 5,
-    "jeu": "DinoBones: Tidy Up the Museum",
-    "titre": "decouverte de DinoBones, venez discuttez et decouvrire avec moi.",
+    "viewers": 4,
+    "jeu": "Just Chatting",
+    "titre": "chocolat chaud en regardant \"L'aventure\" de MDLM, venez discuttez et regarder avec moi.",
     "depuis": "2026-12-26T01:14:53Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
    },
@@ -686,7 +686,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 2,
+    "viewers": 4,
     "jeu": "Disney Dreamlight Valley",
     "titre": "🐰Retour chez mickey et ses amis",
     "depuis": "2026-12-26T07:48:39Z",
@@ -1307,5 +1307,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-26T09:07:45.137Z"
+ "maj": "2026-12-26T10:07:46.225Z"
 }
