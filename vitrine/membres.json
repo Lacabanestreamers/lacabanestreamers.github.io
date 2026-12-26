@@ -7,8 +7,8 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2177,
-  "followsGagnes30": 555,
+  "heuresLive30": 2179,
+  "followsGagnes30": 559,
   "periode": {
    "du": "2026-11-26",
    "au": "2026-12-26"
@@ -1043,13 +1043,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 14,
-    "jeu": "Petit Planet",
-    "titre": "PETIT PLANET [FR] | Petit stream chill, on continue ce petit jeu tout pipou ! 🏠| !discord",
-    "depuis": "2026-12-26T16:24:22Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1189,13 +1183,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 23,
-    "jeu": "Tormented Souls",
-    "titre": "On commence Tormented Souls!",
-    "depuis": "2026-12-26T13:27:53Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1308,5 +1296,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-26T18:07:44.082Z"
+ "maj": "2026-12-26T19:07:39.508Z"
 }
