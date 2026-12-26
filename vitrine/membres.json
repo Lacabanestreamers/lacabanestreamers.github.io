@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2174,
+  "heuresLive30": 2177,
   "followsGagnes30": 555,
   "periode": {
    "du": "2026-11-26",
@@ -913,19 +913,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-03",
-   "live": {
-    "viewers": 14,
-    "jeu": "Waterpark Simulator",
-    "titre": "Deux patrons, 0 compétence... Bienvenue à la piscine la plus mal gérée!",
-    "depuis": "2026-12-26T12:57:22Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mme_bhs-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-03-21",
    "succes": [],
    "jeux": [
     "Fortnite",
-    "Cosy Housing",
     "Waterpark Simulator",
+    "Cosy Housing",
     "Lego & Brickbuilding",
     "We’re In Trouble"
    ],
@@ -1066,8 +1060,8 @@
    ],
    "jeux": [
     "The Sims 4",
-    "Jurassic Architect",
     "Petit Planet",
+    "Jurassic Architect",
     "Phasmophobia",
     "Paralives"
    ],
@@ -1196,7 +1190,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 19,
+    "viewers": 24,
     "jeu": "Tormented Souls",
     "titre": "On commence Tormented Souls!",
     "depuis": "2026-12-26T13:27:53Z",
@@ -1314,5 +1308,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-26T17:07:40.078Z"
+ "maj": "2026-12-26T17:59:44.759Z"
 }
