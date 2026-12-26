@@ -7,10 +7,10 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2184,
-  "followsGagnes30": 559,
+  "heuresLive30": 2129,
+  "followsGagnes30": 544,
   "periode": {
-   "du": "2026-11-26",
+   "du": "2026-11-27",
    "au": "2026-12-26"
   }
  },
@@ -515,7 +515,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 11,
+    "viewers": 10,
     "jeu": "Fortnite",
     "titre": "FR_VT-  Du fofo ce soir pour se défouler après les fêtes",
     "depuis": "2026-12-26T20:20:48Z",
@@ -540,8 +540,8 @@
     }
    ],
    "jeux": [
-    "R.E.P.O.",
     "Fortnite",
+    "R.E.P.O.",
     "Petit Planet",
     "Moon Sweepers",
     "Drunken Goddess Reflux"
@@ -1131,13 +1131,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": {
-    "viewers": 4,
-    "jeu": "Fortnite",
-    "titre": "[PC]  Les renards du chaos sur fofo | / | !serveur | !discord",
-    "depuis": "2026-12-26T19:56:04Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-01-17",
    "succes": [],
    "jeux": [
@@ -1308,5 +1302,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-26T21:40:08.299Z"
+ "maj": "2026-12-26T23:07:41.539Z"
 }
