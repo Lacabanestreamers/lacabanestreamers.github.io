@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2167,
+  "heuresLive30": 2171,
   "followsGagnes30": 555,
   "periode": {
    "du": "2026-11-26",
@@ -377,13 +377,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-17",
-   "live": {
-    "viewers": 7,
-    "jeu": "Last Call Market",
-    "titre": "Bon, c'est parti pour faire les courses avec @darklightwood et @lawh5762 (aled)",
-    "depuis": "2026-12-26T13:02:26Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ewillia_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-05-03",
    "succes": [],
    "jeux": [
@@ -661,9 +655,9 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 4,
+    "viewers": 52,
     "jeu": "Aniimo",
-    "titre": "On continue notre aventure sur Petit Planet ! 🪐 | Farm, déco & exploration ✨ | !rs !discord",
+    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
     "depuis": "2026-12-26T14:59:35Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
    },
@@ -926,7 +920,7 @@
    "staff": false,
    "depuis": "2026-12-03",
    "live": {
-    "viewers": 13,
+    "viewers": 11,
     "jeu": "Waterpark Simulator",
     "titre": "Deux patrons, 0 compétence... Bienvenue à la piscine la plus mal gérée!",
     "depuis": "2026-12-26T12:57:22Z",
@@ -1202,7 +1196,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 15,
+    "viewers": 12,
     "jeu": "Coffee Talk",
     "titre": "Petit arrêt au café <3 #cofffeetalk #keymailer",
     "depuis": "2026-12-26T13:27:53Z",
@@ -1320,5 +1314,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-26T15:08:01.804Z"
+ "maj": "2026-12-26T16:07:41.686Z"
 }
