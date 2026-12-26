@@ -7,11 +7,11 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2149,
-  "followsGagnes30": 556,
+  "heuresLive30": 2150,
+  "followsGagnes30": 558,
   "periode": {
    "du": "2026-11-26",
-   "au": "2026-12-25"
+   "au": "2026-12-26"
   }
  },
  "agenda": [],
@@ -31,8 +31,8 @@
     "Rocket League",
     "Games + Demos",
     "Fortnite",
-    "God of War III: Remastered",
-    "Outer Wilds"
+    "Outer Wilds",
+    "God of War III: Remastered"
    ],
    "clip": null
   },
@@ -54,8 +54,8 @@
     }
    ],
    "jeux": [
-    "Disney Dreamlight Valley",
     "It Takes Two",
+    "Disney Dreamlight Valley",
     "Just Chatting",
     "Overwatch",
     "Crack"
@@ -234,10 +234,10 @@
    ],
    "jeux": [
     "Petit Planet",
-    "Disney Dreamlight Valley",
     "Invokyr",
     "Scentkeeper: Tidy Up the Perfume Archive!",
-    "CRACK"
+    "CRACK",
+    "Art"
    ],
    "clip": null
   },
@@ -281,8 +281,8 @@
     "Warframe",
     "Overwatch",
     "Path of Exile 2",
-    "ARKNIGHTS: ENDFIELD",
-    "FINAL FANTASY XIV ONLINE"
+    "FINAL FANTASY XIV ONLINE",
+    "Petit Planet"
    ],
    "clip": null
   },
@@ -411,7 +411,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 3,
+    "viewers": 6,
     "jeu": "DinoBones: Tidy Up the Museum",
     "titre": "decouverte de DinoBones, venez discuttez et decouvrire avec moi.",
     "depuis": "2026-12-26T01:14:53Z",
@@ -539,11 +539,11 @@
     }
    ],
    "jeux": [
-    "The Legend of Zelda: Ocarina of Time",
-    "Moon Sweepers",
     "R.E.P.O.",
     "Petit Planet",
-    "Fortnite"
+    "Moon Sweepers",
+    "Fortnite",
+    "Drunken Goddess Reflux"
    ],
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/DrabCreativeMelonImGlitch-ZiAYei6fXdechp-w",
@@ -685,7 +685,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "🐰Retour chez mickey et ses amis",
+    "depuis": "2026-12-26T07:48:39Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_liiapin-440x248.jpg"
+   },
    "premierStream": "2022-04-19",
    "succes": [
     {
@@ -730,8 +736,8 @@
     }
    ],
    "jeux": [
-    "R.E.P.O.",
     "Overwatch",
+    "R.E.P.O.",
     "It Takes Two",
     "FINAL FANTASY XIV ONLINE",
     "Dead by Daylight"
@@ -763,8 +769,7 @@
     }
    ],
    "jeux": [
-    "ROB RUN",
-    "Grand Theft Auto VI"
+    "ROB RUN"
    ],
    "clip": null
   },
@@ -1060,10 +1065,10 @@
    ],
    "jeux": [
     "The Sims 4",
-    "Waterpark Simulator",
     "Jurassic Architect",
     "Petit Planet",
-    "Phasmophobia"
+    "Phasmophobia",
+    "Paralives"
    ],
    "clip": {
     "url": "https://www.twitch.tv/p_xline_/clip/PreciousJollyBarracudaBlargNaut-Kyi_SG7dI4KJrtqg",
@@ -1302,5 +1307,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-26T07:07:43.798Z"
+ "maj": "2026-12-26T08:07:39.710Z"
 }
