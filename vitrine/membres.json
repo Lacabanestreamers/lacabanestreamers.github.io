@@ -99,7 +99,7 @@
    "clip": {
     "url": "https://www.twitch.tv/angels_mch/clip/TriangularGracefulPassionfruitWow--CZ3ocD8RQMy6p82",
     "titre": "the hunter on chasse le gold !! quete TEXAS pt23",
-    "vues": 5,
+    "vues": 10,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f289e9c0-a4e7-4054-9e59-6b2c4ae3b1e9/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-20",
     "duree": 30
@@ -310,14 +310,7 @@
     "Animal Crossing: New Horizons",
     "Pokémon Quest"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/elegaming__/clip/SavageDifferentTubersNerfRedBlaster-XvAjGOqaazX0YCyB",
-    "titre": "on a grave gagné de ouf",
-    "vues": 4,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5edd3a08-e53b-457f-ab09-a6de48ad8b57/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-18",
-    "duree": 50
-   }
+   "clip": null
   },
   {
    "login": "emmamarmotte",
@@ -417,7 +410,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "DinoBones: Tidy Up the Museum",
+    "titre": "decouverte de DinoBones, venez discuttez et decouvrire avec moi.",
+    "depuis": "2026-12-26T01:14:53Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
+   },
    "premierStream": "2026-06-01",
    "succes": [
     {
@@ -483,11 +482,11 @@
     "Scentkeeper: Tidy Up the Perfume Archive!"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/galyssiane/clip/SeductiveCalmArugulaFailFish-0KgpovYBcwKSReKS",
-    "titre": "WzBot CLIP | TTC  jour 1 : La sécurité au travail ? Jamais entendu parler. Lethal Comp (by yukaho_35",
-    "vues": 37,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c95d80bf-84ef-4e28-a5dd-ff24eba4afde/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-18",
+    "url": "https://www.twitch.tv/galyssiane/clip/ArtisticApatheticWolfSoBayed-MRXl6lOcC4OFjNja",
+    "titre": "WzBot CLIP | TTC  jour 2 :Un loup, deux loups… beaucoup trop de loups ! josiane pichet (by galyssian",
+    "vues": 12,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4d7d611f-daed-4504-83b8-7f85160fd5f5/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-19",
     "duree": 60
    }
   },
@@ -548,7 +547,7 @@
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/DrabCreativeMelonImGlitch-ZiAYei6fXdechp-w",
     "titre": "pauvre chien",
-    "vues": 13,
+    "vues": 14,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e2578ea1-c2e9-46eb-aafb-a6c92bdc0619/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-23",
     "duree": 28
@@ -593,11 +592,11 @@
     "PEAK"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/kristal_et_ses_ac/clip/AbstemiousAltruisticPrariedogDxCat-QMUFteLPHk3md89n",
-    "titre": "WzBot CLIP | ✦ ZELDA TOTK ✦ LE RETOUR ! | SONDAGE : On rush le fin ou ça slowrun ?  (by baka_saske)",
-    "vues": 14,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a946a4d6-6831-499d-ab00-102f2945136f/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-18",
+    "url": "https://www.twitch.tv/kristal_et_ses_ac/clip/LovelyFunTomatoFailFish-LzLDszKkbnnBwY_3",
+    "titre": "WzBot CLIP | 1✦ PEAK ✦ Ivres, ils tentent l'ascension du sommet ! avec @le_chat_n0ir (by bestimo)",
+    "vues": 6,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f6163baa-0d86-40fc-b419-0d78718f0a0f/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-19",
     "duree": 60
    }
   },
@@ -643,12 +642,12 @@
     "God of War Ragnarök"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/lagonbleu_976/clip/JazzyGenerousGalagoMingLee-KQJadsLC8HeTSqVE",
-    "titre": "c'est encore moi",
-    "vues": 3,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5ec2972d-02b7-4f2f-ae86-ac73d0602b96/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "url": "https://www.twitch.tv/lagonbleu_976/clip/TallMoralCodPeanutButterJellyTime-TNTjuuki2iCu0RFy",
+    "titre": "cette taré",
+    "vues": 6,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3b9e4cd9-de9b-41f9-895f-3752611b715f/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-22",
-    "duree": 15
+    "duree": 24
    }
   },
   {
@@ -739,7 +738,7 @@
    "clip": {
     "url": "https://www.twitch.tv/lilyth_minerva/clip/TenaciousMagnificentDinosaurTBTacoRight-rFpA_t0yW0ADbWRp",
     "titre": "WzBot CLIP | 🔞[⛄Badge de noël⛄] On continue l'aventure avec la reine des panda @ (by nezukochan974)",
-    "vues": 7,
+    "vues": 8,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9fa0bd30-dd28-4795-bcb6-8b0139b7c294/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-21",
     "duree": 60
@@ -891,14 +890,7 @@
     "Poppy Playtime",
     "MECCHA CHAMELEON"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/melpastelplay/clip/HardHardBeeTBTacoRight-aj2ocuYXl0tXIyYp",
-    "titre": "vivement les 200 follows .. jpp 🤣",
-    "vues": 6,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c7b93803-0c31-4751-a221-f0d132e69f3f/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-18",
-    "duree": 60
-   }
+   "clip": null
   },
   {
    "login": "miilae",
@@ -1046,14 +1038,7 @@
     "Scentkeeper: Tidy Up the Perfume Archive!",
     "Invokyr"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/oko_san_/clip/BoxyBloodySoymilkCoolCat-GZGBZGymBVOzcVRl",
-    "titre": "jeteuse de sort en fait",
-    "vues": 1,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/05a134f6-ac97-4168-80e2-5c1eea458c15/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-18",
-    "duree": 23
-   }
+   "clip": null
   },
   {
    "login": "p_xline_",
@@ -1232,7 +1217,7 @@
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/DependableFairScorpionBigBrother-OEwinTFNyyXeLAef",
     "titre": "Gérer un mall de nuit? LE REVE? Ou pas! Découverte #NightCrewGame #keymailer",
-    "vues": 19,
+    "vues": 25,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9060ece1-6f68-4c7e-997b-6228fd28bb03/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-19",
     "duree": 30
@@ -1316,5 +1301,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-26T01:07:52.568Z"
+ "maj": "2026-12-26T02:08:04.441Z"
 }
