@@ -1204,7 +1204,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 31,
+    "viewers": 27,
     "jeu": "Petit Planet",
     "titre": "Petit Planet vouiii",
     "depuis": "2026-12-25T14:54:33Z",
@@ -1322,5 +1322,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-25T23:52:12.377Z"
+ "maj": "2026-12-26T00:07:44.558Z"
 }
