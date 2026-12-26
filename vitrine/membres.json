@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2159,
+  "heuresLive30": 2160,
   "followsGagnes30": 555,
   "periode": {
    "du": "2026-11-26",
@@ -214,7 +214,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 27,
+    "viewers": 21,
     "jeu": "Petit Planet",
     "titre": "🪐 Routine, quêtes, voyages stellaires ! Parfait pour se détendre entres les fêtes ! 🌸",
     "depuis": "2026-12-26T12:13:22Z",
@@ -383,7 +383,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-17",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Last Call Market",
+    "titre": "Bon, c'est parti pour faire les courses avec @darklightwood et @lawh5762 (aled)",
+    "depuis": "2026-12-26T13:02:26Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ewillia_-440x248.jpg"
+   },
    "premierStream": "2025-05-03",
    "succes": [],
    "jeux": [
@@ -416,13 +422,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": {
-    "viewers": 4,
-    "jeu": "PRAGMATA",
-    "titre": "decouverte Pragmata, venez discutez avec moi.",
-    "depuis": "2026-12-26T01:14:53Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-06-01",
    "succes": [
     {
@@ -924,7 +924,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-03",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Fortnite",
+    "titre": "🎃 attention joueuse dangereuse (pour son équipe). 0 skill mais beaucoup d'ambition  [c'est bientôt noël]",
+    "depuis": "2026-12-26T12:57:22Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mme_bhs-440x248.jpg"
+   },
    "premierStream": "2025-03-21",
    "succes": [],
    "jeux": [
@@ -1307,5 +1313,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-26T12:50:28.477Z"
+ "maj": "2026-12-26T13:07:43.352Z"
 }
