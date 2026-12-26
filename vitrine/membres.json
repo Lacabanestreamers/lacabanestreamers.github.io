@@ -999,7 +999,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Euro Truck Simulator 2",
+    "titre": "Bonsoir, les Foxys se soir c'est rigolade en roulant ou pas sur HaulMP !",
+    "depuis": "2026-12-26T19:57:03Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1125,7 +1131,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "ICARUS",
+    "titre": "[PC]  On tente de survire sur Haru-1 | / | !serveur | !discord",
+    "depuis": "2026-12-26T19:56:04Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
+   },
    "premierStream": "2023-01-17",
    "succes": [],
    "jeux": [
@@ -1296,5 +1308,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-26T19:07:39.508Z"
+ "maj": "2026-12-26T20:07:39.379Z"
 }
