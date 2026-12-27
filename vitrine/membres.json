@@ -7,10 +7,10 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2182,
-  "followsGagnes30": 559,
+  "heuresLive30": 2096,
+  "followsGagnes30": 553,
   "periode": {
-   "du": "2026-11-27",
+   "du": "2026-11-28",
    "au": "2026-12-27"
   }
  },
@@ -405,13 +405,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": {
-    "viewers": 4,
-    "jeu": "PRAGMATA",
-    "titre": "deuxième session sur pragmata",
-    "depuis": "2026-12-27T16:17:03Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-06-01",
    "succes": [
     {
@@ -1128,21 +1122,15 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": {
-    "viewers": 6,
-    "jeu": "Fortnite",
-    "titre": "[PC]  Les renards du chaos en live | / | !serveur | !discord",
-    "depuis": "2026-12-27T20:43:25Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-01-17",
    "succes": [],
    "jeux": [
     "Skull and Bones",
     "Grand Theft Auto V",
     "Wrap House Simulator",
-    "ROBLOX",
-    "Fortnite"
+    "Fortnite",
+    "ROBLOX"
    ],
    "clip": null
   },
@@ -1305,5 +1293,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T22:07:42.466Z"
+ "maj": "2026-12-27T23:07:47.578Z"
 }
