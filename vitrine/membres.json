@@ -640,7 +640,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": null,
+   "live": {
+    "viewers": 8,
+    "jeu": "Aniimo",
+    "titre": "🌙 DROP 🌟 | On terraforme et on brasse de la moulaaaa🌱 | Farm, déco & exploration ✨ | !rs !discord",
+    "depuis": "2026-12-27T06:52:48Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
+   },
    "premierStream": "2025-05-12",
    "succes": [
     {
@@ -1289,5 +1295,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T06:07:39.453Z"
+ "maj": "2026-12-27T07:07:47.327Z"
 }
