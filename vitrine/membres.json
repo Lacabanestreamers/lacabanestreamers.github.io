@@ -406,7 +406,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "PRAGMATA",
     "titre": "deuxième session sur pragmata",
     "depuis": "2026-12-27T16:17:03Z",
@@ -1128,7 +1128,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Fortnite",
+    "titre": "[PC]  Les renards du chaos en live | / | !serveur | !discord",
+    "depuis": "2026-12-27T20:43:25Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
+   },
    "premierStream": "2023-01-17",
    "succes": [],
    "jeux": [
@@ -1299,5 +1305,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T20:33:10.677Z"
+ "maj": "2026-12-27T21:07:47.088Z"
 }
