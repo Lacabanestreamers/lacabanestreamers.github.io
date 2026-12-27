@@ -7,11 +7,11 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2137,
-  "followsGagnes30": 544,
+  "heuresLive30": 2138,
+  "followsGagnes30": 551,
   "periode": {
    "du": "2026-11-27",
-   "au": "2026-12-26"
+   "au": "2026-12-27"
   }
  },
  "agenda": [],
@@ -143,8 +143,8 @@
     "Cat Mail Co.",
     "Outbound",
     "Slay the Spire II",
-    "The Red Strings Club",
-    "Petit Planet"
+    "Petit Planet",
+    "Just Chatting"
    ],
    "clip": null
   },
@@ -169,8 +169,8 @@
     "VALORANT",
     "Mithril",
     "Pave the Universe",
-    "Once Human",
-    "7 Days to Die"
+    "7 Days to Die",
+    "Punch The Walls"
    ],
    "clip": null
   },
@@ -237,7 +237,7 @@
     "Invokyr",
     "Scentkeeper: Tidy Up the Perfume Archive!",
     "CRACK",
-    "Art"
+    "Planet Zoo"
    ],
    "clip": null
   },
@@ -279,10 +279,10 @@
    ],
    "jeux": [
     "Warframe",
-    "Overwatch",
     "Path of Exile 2",
     "FINAL FANTASY XIV ONLINE",
-    "Petit Planet"
+    "Petit Planet",
+    "Overwatch"
    ],
    "clip": null
   },
@@ -306,8 +306,8 @@
    "jeux": [
     "Minecraft",
     "Splatoon 3",
-    "The Survivalists",
     "Animal Crossing: New Horizons",
+    "The Survivalists",
     "Pokémon Quest"
    ],
    "clip": null
@@ -641,8 +641,8 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 8,
-    "jeu": "Aniimo",
+    "viewers": 28,
+    "jeu": "Petit Planet",
     "titre": "🌙 DROP 🌟 | On terraforme et on brasse de la moulaaaa🌱 | Farm, déco & exploration ✨ | !rs !discord",
     "depuis": "2026-12-27T06:52:48Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
@@ -724,8 +724,8 @@
     }
    ],
    "jeux": [
-    "Overwatch",
     "R.E.P.O.",
+    "Overwatch",
     "It Takes Two",
     "FINAL FANTASY XIV ONLINE",
     "Dead by Daylight"
@@ -894,7 +894,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Dead by Daylight",
+    "titre": "Survivre n 'est pas une option !",
+    "depuis": "2026-12-27T07:54:38Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -968,7 +974,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Art",
+    "titre": "[FR] I'M BACK ! On papote de Noël et Colo ☕✨ | Coloriage Mystères | !discord !commandes",
+    "depuis": "2026-12-27T08:00:54Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
+   },
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1027,10 +1039,10 @@
    ],
    "jeux": [
     "The Legend of Zelda: Ocarina of Time",
-    "Art",
     "CRACK",
     "Scentkeeper: Tidy Up the Perfume Archive!",
-    "Invokyr"
+    "Invokyr",
+    "The Veil Express"
    ],
    "clip": null
   },
@@ -1295,5 +1307,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T07:07:47.327Z"
+ "maj": "2026-12-27T08:07:47.092Z"
 }
