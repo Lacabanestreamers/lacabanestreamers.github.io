@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2168,
+  "heuresLive30": 2172,
   "followsGagnes30": 552,
   "periode": {
    "du": "2026-11-27",
@@ -371,7 +371,7 @@
    "staff": false,
    "depuis": "2026-12-17",
    "live": {
-    "viewers": 9,
+    "viewers": 7,
     "jeu": "Phasmophobia",
     "titre": "Une équipe de bracasses rentrent dans une école, qu'est ce que ça donne ? avec @renardopium @schinkiro et @lawh5762",
     "depuis": "2026-12-27T14:06:20Z",
@@ -394,13 +394,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-18",
-   "live": {
-    "viewers": 2,
-    "jeu": "Professor Layton and the New World of Steam",
-    "titre": "[ Professeur Layton et le nouveau monde à vapeur] Un peu de devinette ce matin ! On peut réfléchir à plusieurs <3",
-    "depuis": "2026-12-27T14:08:13Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
@@ -868,7 +862,7 @@
    "staff": false,
    "depuis": "2026-12-17",
    "live": {
-    "viewers": 14,
+    "viewers": 17,
     "jeu": "Special Events",
     "titre": "✨Stream CHAT-ritatif pour l'association qui a recueilli Ratchet ! JOYEUX NOËL !🎄🎉🎁✨",
     "depuis": "2026-12-27T14:10:17Z",
@@ -1019,7 +1013,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "Bonsoir, les Foxys se soir je suis de retour a dreamvalley !",
+    "depuis": "2026-12-27T17:16:41Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1316,5 +1316,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T17:07:45.690Z"
+ "maj": "2026-12-27T18:07:43.748Z"
 }
