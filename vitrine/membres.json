@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2154,
+  "heuresLive30": 2157,
   "followsGagnes30": 552,
   "periode": {
    "du": "2026-11-27",
@@ -641,13 +641,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": {
-    "viewers": 46,
-    "jeu": "Aniimo",
-    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
-    "depuis": "2026-12-27T06:52:48Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-05-12",
    "succes": [
     {
@@ -657,8 +651,8 @@
     }
    ],
    "jeux": [
-    "Petit Planet",
     "Aniimo",
+    "Petit Planet",
     "Disney Dreamlight Valley",
     "Heart of Altai",
     "Palia"
@@ -829,13 +823,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 3,
-    "jeu": "Ravenswatch",
-    "titre": "Il était une fois",
-    "depuis": "2026-12-27T11:06:59Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-08",
    "succes": [
     {
@@ -847,8 +835,8 @@
    "jeux": [
     "Curious Expedition",
     "Dungeon of the Endless",
-    "Planet Crafter",
     "Ravenswatch",
+    "Planet Crafter",
     "Besiege"
    ],
    "clip": null
@@ -902,13 +890,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": {
-    "viewers": 7,
-    "jeu": "Dead by Daylight",
-    "titre": "Survivre n 'est pas une option !",
-    "depuis": "2026-12-27T07:54:38Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1056,7 +1038,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": null,
+   "live": {
+    "viewers": 23,
+    "jeu": "Petit Planet",
+    "titre": "PETIT PLANET [FR] | Petit stream chill, on continue ce petit jeu tout pipou ! 🏠| !discord",
+    "depuis": "2026-12-27T12:16:07Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
+   },
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1309,5 +1297,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T12:07:47.480Z"
+ "maj": "2026-12-27T13:07:39.141Z"
 }
