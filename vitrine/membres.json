@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2141,
+  "heuresLive30": 2144,
   "followsGagnes30": 551,
   "periode": {
    "du": "2026-11-27",
@@ -388,7 +388,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-18",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Professor Layton and the New World of Steam",
+    "titre": "[ Professeur Layton et le nouveau monde à vapeur] Un peu de devinette ce matin ! On peut réfléchir à plusieurs <3",
+    "depuis": "2026-12-27T09:39:04Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
+   },
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
@@ -641,7 +647,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 33,
+    "viewers": 43,
     "jeu": "Petit Planet",
     "titre": "🌙 DROP 🌟 | On terraforme et on brasse de la moulaaaa🌱 | Farm, déco & exploration ✨ | !rs !discord",
     "depuis": "2026-12-27T06:52:48Z",
@@ -656,8 +662,8 @@
     }
    ],
    "jeux": [
-    "Aniimo",
     "Petit Planet",
+    "Aniimo",
     "Disney Dreamlight Valley",
     "Heart of Altai",
     "Palia"
@@ -828,7 +834,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Ravenswatch",
+    "titre": "Il était une fois",
+    "depuis": "2026-12-27T09:16:51Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
+   },
    "premierStream": "2025-01-08",
    "succes": [
     {
@@ -1307,5 +1319,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T09:07:41.727Z"
+ "maj": "2026-12-27T10:07:41.618Z"
 }
