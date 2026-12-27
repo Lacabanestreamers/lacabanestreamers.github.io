@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2164,
+  "heuresLive30": 2168,
   "followsGagnes30": 552,
   "periode": {
    "du": "2026-11-27",
@@ -404,8 +404,8 @@
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
-    "Pokémon Pokopia",
-    "Professor Layton and the New World of Steam"
+    "Professor Layton and the New World of Steam",
+    "Pokémon Pokopia"
    ],
    "clip": null
   },
@@ -862,7 +862,7 @@
    "staff": false,
    "depuis": "2026-12-17",
    "live": {
-    "viewers": 15,
+    "viewers": 13,
     "jeu": "Special Events",
     "titre": "✨Stream CHAT-ritatif pour l'association qui a recueilli Ratchet ! JOYEUX NOËL !🎄🎉🎁✨",
     "depuis": "2026-12-27T14:10:17Z",
@@ -1058,7 +1058,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 25,
+    "viewers": 24,
     "jeu": "Petit Planet",
     "titre": "PETIT PLANET [FR] | Petit stream chill, on continue ce petit jeu tout pipou ! 🏠| !discord",
     "depuis": "2026-12-27T12:16:07Z",
@@ -1316,5 +1316,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T16:00:38.039Z"
+ "maj": "2026-12-27T16:07:42.092Z"
 }
