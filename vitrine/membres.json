@@ -641,7 +641,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 32,
+    "viewers": 33,
     "jeu": "Petit Planet",
     "titre": "🌙 DROP 🌟 | On terraforme et on brasse de la moulaaaa🌱 | Farm, déco & exploration ✨ | !rs !discord",
     "depuis": "2026-12-27T06:52:48Z",
@@ -895,7 +895,7 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 5,
+    "viewers": 6,
     "jeu": "Dead by Daylight",
     "titre": "Survivre n 'est pas une option !",
     "depuis": "2026-12-27T07:54:38Z",
@@ -975,7 +975,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 11,
+    "viewers": 10,
     "jeu": "Art",
     "titre": "[FR] I'M BACK ! On papote de Noël et Colo ☕✨ | Coloriage Mystères | !discord !commandes",
     "depuis": "2026-12-27T08:00:54Z",
@@ -1307,5 +1307,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T08:39:33.369Z"
+ "maj": "2026-12-27T09:07:41.727Z"
 }
