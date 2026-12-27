@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2176,
+  "heuresLive30": 2179,
   "followsGagnes30": 559,
   "periode": {
    "du": "2026-11-27",
@@ -370,13 +370,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-17",
-   "live": {
-    "viewers": 8,
-    "jeu": "Phasmophobia",
-    "titre": "Une équipe de bracasses rentrent dans une école, qu'est ce que ça donne ? avec @renardopium @schinkiro et @lawh5762",
-    "depuis": "2026-12-27T14:06:20Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ewillia_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-05-03",
    "succes": [],
    "jeux": [
@@ -412,7 +406,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 7,
+    "viewers": 4,
     "jeu": "PRAGMATA",
     "titre": "deuxième session sur pragmata",
     "depuis": "2026-12-27T16:17:03Z",
@@ -1007,13 +1001,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 5,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "Bonsoir, les Foxys se soir je suis de retour a dreamvalley !",
-    "depuis": "2026-12-27T17:16:41Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1311,5 +1299,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T19:07:45.431Z"
+ "maj": "2026-12-27T20:07:39.113Z"
 }
