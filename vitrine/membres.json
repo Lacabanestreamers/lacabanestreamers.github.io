@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2144,
+  "heuresLive30": 2149,
   "followsGagnes30": 551,
   "periode": {
    "du": "2026-11-27",
@@ -389,7 +389,7 @@
    "staff": false,
    "depuis": "2026-12-18",
    "live": {
-    "viewers": 1,
+    "viewers": 2,
     "jeu": "Professor Layton and the New World of Steam",
     "titre": "[ Professeur Layton et le nouveau monde à vapeur] Un peu de devinette ce matin ! On peut réfléchir à plusieurs <3",
     "depuis": "2026-12-27T09:39:04Z",
@@ -398,7 +398,8 @@
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
-    "Pokémon Pokopia"
+    "Pokémon Pokopia",
+    "Professor Layton and the New World of Steam"
    ],
    "clip": null
   },
@@ -647,9 +648,9 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 43,
-    "jeu": "Petit Planet",
-    "titre": "🌙 DROP 🌟 | On terraforme et on brasse de la moulaaaa🌱 | Farm, déco & exploration ✨ | !rs !discord",
+    "viewers": 41,
+    "jeu": "Aniimo",
+    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
     "depuis": "2026-12-27T06:52:48Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
    },
@@ -835,10 +836,10 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 1,
+    "viewers": 0,
     "jeu": "Ravenswatch",
     "titre": "Il était une fois",
-    "depuis": "2026-12-27T09:16:51Z",
+    "depuis": "2026-12-27T11:06:59Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
    },
    "premierStream": "2025-01-08",
@@ -853,7 +854,8 @@
     "Curious Expedition",
     "Dungeon of the Endless",
     "Planet Crafter",
-    "Besiege"
+    "Besiege",
+    "Ravenswatch"
    ],
    "clip": null
   },
@@ -987,7 +989,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 10,
+    "viewers": 12,
     "jeu": "Art",
     "titre": "[FR] I'M BACK ! On papote de Noël et Colo ☕✨ | Coloriage Mystères | !discord !commandes",
     "depuis": "2026-12-27T08:00:54Z",
@@ -1319,5 +1321,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T10:07:41.618Z"
+ "maj": "2026-12-27T11:07:57.581Z"
 }
