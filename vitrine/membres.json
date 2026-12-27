@@ -7,8 +7,8 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2149,
-  "followsGagnes30": 551,
+  "heuresLive30": 2154,
+  "followsGagnes30": 552,
   "periode": {
    "du": "2026-11-27",
    "au": "2026-12-27"
@@ -388,13 +388,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-18",
-   "live": {
-    "viewers": 2,
-    "jeu": "Professor Layton and the New World of Steam",
-    "titre": "[ Professeur Layton et le nouveau monde à vapeur] Un peu de devinette ce matin ! On peut réfléchir à plusieurs <3",
-    "depuis": "2026-12-27T09:39:04Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
@@ -648,7 +642,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 41,
+    "viewers": 46,
     "jeu": "Aniimo",
     "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
     "depuis": "2026-12-27T06:52:48Z",
@@ -836,7 +830,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 0,
+    "viewers": 3,
     "jeu": "Ravenswatch",
     "titre": "Il était une fois",
     "depuis": "2026-12-27T11:06:59Z",
@@ -854,8 +848,8 @@
     "Curious Expedition",
     "Dungeon of the Endless",
     "Planet Crafter",
-    "Besiege",
-    "Ravenswatch"
+    "Ravenswatch",
+    "Besiege"
    ],
    "clip": null
   },
@@ -909,7 +903,7 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 6,
+    "viewers": 7,
     "jeu": "Dead by Daylight",
     "titre": "Survivre n 'est pas une option !",
     "depuis": "2026-12-27T07:54:38Z",
@@ -988,13 +982,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 12,
-    "jeu": "Art",
-    "titre": "[FR] I'M BACK ! On papote de Noël et Colo ☕✨ | Coloriage Mystères | !discord !commandes",
-    "depuis": "2026-12-27T08:00:54Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1321,5 +1309,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T11:07:57.581Z"
+ "maj": "2026-12-27T12:07:47.480Z"
 }
