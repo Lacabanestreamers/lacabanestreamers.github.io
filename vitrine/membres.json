@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2136,
+  "heuresLive30": 2137,
   "followsGagnes30": 544,
   "periode": {
    "du": "2026-11-27",
@@ -24,13 +24,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": {
-    "viewers": 13,
-    "jeu": "Outer Wilds",
-    "titre": "Outer Wild/PS5",
-    "depuis": "2026-12-26T23:57:47Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1295,5 +1289,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T05:07:48.825Z"
+ "maj": "2026-12-27T06:07:39.453Z"
 }
