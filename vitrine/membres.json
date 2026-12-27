@@ -371,7 +371,7 @@
    "staff": false,
    "depuis": "2026-12-17",
    "live": {
-    "viewers": 7,
+    "viewers": 9,
     "jeu": "Phasmophobia",
     "titre": "Une équipe de bracasses rentrent dans une école, qu'est ce que ça donne ? avec @renardopium @schinkiro et @lawh5762",
     "depuis": "2026-12-27T14:06:20Z",
@@ -395,7 +395,7 @@
    "staff": false,
    "depuis": "2026-12-18",
    "live": {
-    "viewers": 1,
+    "viewers": 2,
     "jeu": "Professor Layton and the New World of Steam",
     "titre": "[ Professeur Layton et le nouveau monde à vapeur] Un peu de devinette ce matin ! On peut réfléchir à plusieurs <3",
     "depuis": "2026-12-27T14:08:13Z",
@@ -417,7 +417,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "PRAGMATA",
+    "titre": "deuxième session sur pragmata",
+    "depuis": "2026-12-27T16:17:03Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
+   },
    "premierStream": "2026-06-01",
    "succes": [
     {
@@ -862,7 +868,7 @@
    "staff": false,
    "depuis": "2026-12-17",
    "live": {
-    "viewers": 13,
+    "viewers": 14,
     "jeu": "Special Events",
     "titre": "✨Stream CHAT-ritatif pour l'association qui a recueilli Ratchet ! JOYEUX NOËL !🎄🎉🎁✨",
     "depuis": "2026-12-27T14:10:17Z",
@@ -1057,13 +1063,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 24,
-    "jeu": "Petit Planet",
-    "titre": "PETIT PLANET [FR] | Petit stream chill, on continue ce petit jeu tout pipou ! 🏠| !discord",
-    "depuis": "2026-12-27T12:16:07Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1316,5 +1316,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T16:07:42.092Z"
+ "maj": "2026-12-27T17:07:45.690Z"
 }
