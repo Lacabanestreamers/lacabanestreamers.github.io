@@ -7,8 +7,8 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2172,
-  "followsGagnes30": 552,
+  "heuresLive30": 2176,
+  "followsGagnes30": 559,
   "periode": {
    "du": "2026-11-27",
    "au": "2026-12-27"
@@ -371,7 +371,7 @@
    "staff": false,
    "depuis": "2026-12-17",
    "live": {
-    "viewers": 7,
+    "viewers": 8,
     "jeu": "Phasmophobia",
     "titre": "Une équipe de bracasses rentrent dans une école, qu'est ce que ça donne ? avec @renardopium @schinkiro et @lawh5762",
     "depuis": "2026-12-27T14:06:20Z",
@@ -412,7 +412,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 5,
+    "viewers": 7,
     "jeu": "PRAGMATA",
     "titre": "deuxième session sur pragmata",
     "depuis": "2026-12-27T16:17:03Z",
@@ -861,13 +861,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-17",
-   "live": {
-    "viewers": 17,
-    "jeu": "Special Events",
-    "titre": "✨Stream CHAT-ritatif pour l'association qui a recueilli Ratchet ! JOYEUX NOËL !🎄🎉🎁✨",
-    "depuis": "2026-12-27T14:10:17Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melanisounours-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1014,7 +1008,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 5,
     "jeu": "Disney Dreamlight Valley",
     "titre": "Bonsoir, les Foxys se soir je suis de retour a dreamvalley !",
     "depuis": "2026-12-27T17:16:41Z",
@@ -1025,7 +1019,8 @@
    "jeux": [
     "World of Warcraft",
     "Euro Truck Simulator 2",
-    "American Truck Simulator"
+    "American Truck Simulator",
+    "Disney Dreamlight Valley"
    ],
    "clip": null
   },
@@ -1316,5 +1311,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T18:07:43.748Z"
+ "maj": "2026-12-27T19:07:45.431Z"
 }
