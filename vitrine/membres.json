@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2180,
+  "heuresLive30": 2182,
   "followsGagnes30": 559,
   "periode": {
    "du": "2026-11-27",
@@ -406,7 +406,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "PRAGMATA",
     "titre": "deuxième session sur pragmata",
     "depuis": "2026-12-27T16:17:03Z",
@@ -424,8 +424,8 @@
     "R.E.P.O.",
     "Overwatch",
     "DinoBones: Tidy Up the Museum",
-    "Among Us",
-    "PRAGMATA"
+    "PRAGMATA",
+    "Among Us"
    ],
    "clip": null
   },
@@ -1142,7 +1142,7 @@
     "Grand Theft Auto V",
     "Wrap House Simulator",
     "ROBLOX",
-    "Overwatch"
+    "Fortnite"
    ],
    "clip": null
   },
@@ -1305,5 +1305,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T21:07:47.088Z"
+ "maj": "2026-12-27T22:07:42.466Z"
 }
