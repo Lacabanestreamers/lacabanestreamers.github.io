@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2158,
+  "heuresLive30": 2160,
   "followsGagnes30": 552,
   "periode": {
    "du": "2026-11-27",
@@ -371,7 +371,7 @@
    "staff": false,
    "depuis": "2026-12-17",
    "live": {
-    "viewers": 0,
+    "viewers": 9,
     "jeu": "Phasmophobia",
     "titre": "Une équipe de bracasses rentrent dans une école, qu'est ce que ça donne ? avec @renardopium @schinkiro et @lawh5762",
     "depuis": "2026-12-27T14:06:20Z",
@@ -394,7 +394,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-18",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Professor Layton and the New World of Steam",
+    "titre": "[ Professeur Layton et le nouveau monde à vapeur] Un peu de devinette ce matin ! On peut réfléchir à plusieurs <3",
+    "depuis": "2026-12-27T14:08:13Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
+   },
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
@@ -855,7 +861,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-17",
-   "live": null,
+   "live": {
+    "viewers": 17,
+    "jeu": "Special Events",
+    "titre": "✨Stream CHAT-ritatif pour l'association qui a recueilli Ratchet ! JOYEUX NOËL !🎄🎉🎁✨",
+    "depuis": "2026-12-27T14:10:17Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melanisounours-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1045,7 +1057,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 15,
+    "viewers": 30,
     "jeu": "Petit Planet",
     "titre": "PETIT PLANET [FR] | Petit stream chill, on continue ce petit jeu tout pipou ! 🏠| !discord",
     "depuis": "2026-12-27T12:16:07Z",
@@ -1303,5 +1315,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T14:07:43.622Z"
+ "maj": "2026-12-27T15:07:41.653Z"
 }
