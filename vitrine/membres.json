@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2129,
+  "heuresLive30": 2137,
   "followsGagnes30": 557,
   "periode": {
    "du": "2026-11-28",
@@ -78,7 +78,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 1,
+    "viewers": 2,
     "jeu": "Abyssal Lapidary",
     "titre": "Abyssal Lapidary [FR] : Un orfèvre totalement débutant",
     "depuis": "2026-12-28T14:31:57Z",
@@ -352,13 +352,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-09",
-   "live": {
-    "viewers": 1,
-    "jeu": "Hogwarts Legacy",
-    "titre": "[FR] [HL] Hogwarts Legacy",
-    "depuis": "2026-12-28T15:09:32Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evodp-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-10",
    "succes": [
     {
@@ -368,8 +362,8 @@
     }
    ],
    "jeux": [
-    "Disney Dreamlight Valley",
-    "Hogwarts Legacy"
+    "Hogwarts Legacy",
+    "Disney Dreamlight Valley"
    ],
    "clip": null
   },
@@ -406,13 +400,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-18",
-   "live": {
-    "viewers": 2,
-    "jeu": "Professor Layton and the New World of Steam",
-    "titre": "[ Professeur Layton et le nouveau monde à vapeur] Un peu de devinette ce matin ! On peut réfléchir à plusieurs <3",
-    "depuis": "2026-12-28T14:03:15Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
@@ -430,7 +418,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "PRAGMATA",
     "titre": "on continue la decouverte de Pragmata, (3eme session)",
     "depuis": "2026-12-28T14:21:20Z",
@@ -533,8 +521,8 @@
    "depuis": "2026-10-15",
    "live": {
     "viewers": 15,
-    "jeu": "Petit Planet",
-    "titre": "FR_VT-  Du chill aujourd'hui ça vous va ?",
+    "jeu": "Fortnite",
+    "titre": "FR_VT-  go fofo juste pour voir x)",
     "depuis": "2026-12-28T13:01:42Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
    },
@@ -557,8 +545,8 @@
     }
    ],
    "jeux": [
-    "Fortnite",
     "Petit Planet",
+    "Fortnite",
     "R.E.P.O.",
     "Moon Sweepers",
     "Drunken Goddess Reflux"
@@ -671,9 +659,9 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 15,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "✨ De retour dans la Vallée ! ✨| Quêtes, farm & DLC🏰 | !rs !discord",
+    "viewers": 18,
+    "jeu": "Aniimo",
+    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
     "depuis": "2026-12-28T14:57:14Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
    },
@@ -735,7 +723,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 11,
     "jeu": "Fortnite",
     "titre": "🔞[⛄Badge de noël⛄] Tuer ou être tuer les renard du chaos !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-28T13:33:21Z",
@@ -1013,7 +1001,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "[FR] Hello ! Viens papoter pendant que je farm le 100% ✨💜 | Disney Dreamlight Valley | !discord !commandes",
+    "depuis": "2026-12-28T17:00:47Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
+   },
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1229,9 +1223,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 18,
-    "jeu": "Coffee Talk: Episode 2 - Hibiscus & Butterfly",
-    "titre": "La suite de nos aventures au café!  #CoffeeTalkEp2 #keymailer",
+    "viewers": 23,
+    "jeu": "Tormented Souls",
+    "titre": "Un bon jeu de la rage #darksakkiel",
     "depuis": "2026-12-28T14:30:16Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1347,5 +1341,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-28T16:07:45.560Z"
+ "maj": "2026-12-28T17:07:44.980Z"
 }
