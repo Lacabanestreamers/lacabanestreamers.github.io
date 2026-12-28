@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2137,
+  "heuresLive30": 2144,
   "followsGagnes30": 557,
   "periode": {
    "du": "2026-11-28",
@@ -77,13 +77,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": {
-    "viewers": 2,
-    "jeu": "Abyssal Lapidary",
-    "titre": "Abyssal Lapidary [FR] : Un orfèvre totalement débutant",
-    "depuis": "2026-12-28T14:31:57Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -520,7 +514,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 15,
+    "viewers": 16,
     "jeu": "Fortnite",
     "titre": "FR_VT-  go fofo juste pour voir x)",
     "depuis": "2026-12-28T13:01:42Z",
@@ -545,8 +539,8 @@
     }
    ],
    "jeux": [
-    "Petit Planet",
     "Fortnite",
+    "Petit Planet",
     "R.E.P.O.",
     "Moon Sweepers",
     "Drunken Goddess Reflux"
@@ -659,7 +653,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 18,
+    "viewers": 24,
     "jeu": "Aniimo",
     "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
     "depuis": "2026-12-28T14:57:14Z",
@@ -723,9 +717,9 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
-    "jeu": "Fortnite",
-    "titre": "🔞[⛄Badge de noël⛄] Tuer ou être tuer les renard du chaos !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
+    "viewers": 10,
+    "jeu": "Palworld",
+    "titre": "🔞[⛄Badge de noël⛄] Avec  les renard du chaos !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-28T13:33:21Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
    },
@@ -1002,7 +996,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
+    "viewers": 12,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] Hello ! Viens papoter pendant que je farm le 100% ✨💜 | Disney Dreamlight Valley | !discord !commandes",
     "depuis": "2026-12-28T17:00:47Z",
@@ -1223,7 +1217,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 23,
+    "viewers": 24,
     "jeu": "Tormented Souls",
     "titre": "Un bon jeu de la rage #darksakkiel",
     "depuis": "2026-12-28T14:30:16Z",
@@ -1341,5 +1335,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-28T17:07:44.980Z"
+ "maj": "2026-12-28T18:07:45.389Z"
 }
