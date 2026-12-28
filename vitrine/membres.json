@@ -7,8 +7,8 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2107,
-  "followsGagnes30": 553,
+  "heuresLive30": 2110,
+  "followsGagnes30": 557,
   "periode": {
    "du": "2026-11-28",
    "au": "2026-12-28"
@@ -214,7 +214,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 7,
+    "viewers": 11,
     "jeu": "The Wolf Among Us Remastered",
     "titre": "🐺 Je mène l'enquête, mais mon flair est douteux",
     "depuis": "2026-12-28T09:38:55Z",
@@ -704,13 +704,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 11,
-    "jeu": "ICARUS",
-    "titre": "🔞[⛄Badge de noël⛄] On survie avec les renard du chaos !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-28T08:27:24Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -835,7 +829,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
+    "viewers": 4,
     "jeu": "Ravenswatch",
     "titre": "Il était deux fois",
     "depuis": "2026-12-28T09:29:11Z",
@@ -1317,5 +1311,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-28T11:07:47.877Z"
+ "maj": "2026-12-28T12:07:40.334Z"
 }
