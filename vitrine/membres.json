@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2121,
+  "heuresLive30": 2129,
   "followsGagnes30": 557,
   "periode": {
    "du": "2026-11-28",
@@ -79,8 +79,8 @@
    "depuis": "2026-11-22",
    "live": {
     "viewers": 1,
-    "jeu": "Windblown",
-    "titre": "Windblown [FR] : Le dernier niveau et sans fin...  a quel boucle nous allons mourir ?",
+    "jeu": "Abyssal Lapidary",
+    "titre": "Abyssal Lapidary [FR] : Un orfèvre totalement débutant",
     "depuis": "2026-12-28T14:31:57Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
    },
@@ -202,13 +202,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 1,
-    "jeu": "Just Chatting",
-    "titre": "On résout des énigmes ensemble",
-    "depuis": "2026-12-28T12:25:35Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_brastentv-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-06-05",
    "succes": [],
    "jeux": [
@@ -358,7 +352,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-09",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Hogwarts Legacy",
+    "titre": "[FR] [HL] Hogwarts Legacy",
+    "depuis": "2026-12-28T15:09:32Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evodp-440x248.jpg"
+   },
    "premierStream": "2024-08-10",
    "succes": [
     {
@@ -407,7 +407,7 @@
    "staff": false,
    "depuis": "2026-12-18",
    "live": {
-    "viewers": 1,
+    "viewers": 2,
     "jeu": "Professor Layton and the New World of Steam",
     "titre": "[ Professeur Layton et le nouveau monde à vapeur] Un peu de devinette ce matin ! On peut réfléchir à plusieurs <3",
     "depuis": "2026-12-28T14:03:15Z",
@@ -430,7 +430,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 4,
+    "viewers": 2,
     "jeu": "PRAGMATA",
     "titre": "on continue la decouverte de Pragmata, (3eme session)",
     "depuis": "2026-12-28T14:21:20Z",
@@ -447,8 +447,8 @@
    "jeux": [
     "R.E.P.O.",
     "Overwatch",
-    "DinoBones: Tidy Up the Museum",
     "PRAGMATA",
+    "DinoBones: Tidy Up the Museum",
     "Among Us"
    ],
    "clip": null
@@ -532,7 +532,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 16,
+    "viewers": 15,
     "jeu": "Petit Planet",
     "titre": "FR_VT-  Du chill aujourd'hui ça vous va ?",
     "depuis": "2026-12-28T13:01:42Z",
@@ -671,7 +671,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 13,
+    "viewers": 15,
     "jeu": "Disney Dreamlight Valley",
     "titre": "✨ De retour dans la Vallée ! ✨| Quêtes, farm & DLC🏰 | !rs !discord",
     "depuis": "2026-12-28T14:57:14Z",
@@ -735,9 +735,9 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
-    "jeu": "Minecraft",
-    "titre": "🔞[⛄Badge de noël⛄] On survie avec les renard du chaos !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
+    "viewers": 10,
+    "jeu": "Fortnite",
+    "titre": "🔞[⛄Badge de noël⛄] Tuer ou être tuer les renard du chaos !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-28T13:33:21Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
    },
@@ -1229,7 +1229,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 15,
+    "viewers": 18,
     "jeu": "Coffee Talk: Episode 2 - Hibiscus & Butterfly",
     "titre": "La suite de nos aventures au café!  #CoffeeTalkEp2 #keymailer",
     "depuis": "2026-12-28T14:30:16Z",
@@ -1347,5 +1347,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-28T15:07:38.288Z"
+ "maj": "2026-12-28T16:07:45.560Z"
 }
