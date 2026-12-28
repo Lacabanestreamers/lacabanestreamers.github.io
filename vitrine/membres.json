@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2153,
+  "heuresLive30": 2159,
   "followsGagnes30": 564,
   "periode": {
    "du": "2026-11-28",
@@ -264,7 +264,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 2,
+    "viewers": 5,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)Coffee stream, gold et chill !",
     "depuis": "2026-12-28T19:26:44Z",
@@ -983,13 +983,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 14,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "[FR] Hello ! Viens papoter pendant que je farm le 100% ✨💜 | Disney Dreamlight Valley | !discord !commandes",
-    "depuis": "2026-12-28T17:00:47Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1098,7 +1092,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 5,
     "jeu": "Disney Dreamlight Valley",
     "titre": "On avance dans les quêtes ! En vocal avec @automne_gaming",
     "depuis": "2026-12-28T20:01:14Z",
@@ -1153,7 +1147,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 0,
+    "viewers": 6,
     "jeu": "ROBLOX",
     "titre": "[PC]  Les renards du chaos en live | / | !serveur | !discord",
     "depuis": "2026-12-28T20:06:36Z",
@@ -1165,8 +1159,8 @@
     "Skull and Bones",
     "Grand Theft Auto V",
     "Wrap House Simulator",
-    "Fortnite",
-    "ROBLOX"
+    "ROBLOX",
+    "Fortnite"
    ],
    "clip": null
   },
@@ -1217,7 +1211,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 19,
+    "viewers": 17,
     "jeu": "Petit Planet",
     "titre": "Moment détente Petit Planet",
     "depuis": "2026-12-28T14:30:16Z",
@@ -1242,8 +1236,8 @@
     }
    ],
    "jeux": [
-    "Special Events",
     "Petit Planet",
+    "Special Events",
     "Just Chatting",
     "Just Place It: Tidy Up the Cozy House",
     "Art"
@@ -1335,5 +1329,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-28T20:08:02.874Z"
+ "maj": "2026-12-28T21:07:39.738Z"
 }
