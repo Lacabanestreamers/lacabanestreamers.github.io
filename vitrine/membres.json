@@ -7,10 +7,10 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2164,
-  "followsGagnes30": 564,
+  "heuresLive30": 2114,
+  "followsGagnes30": 552,
   "periode": {
-   "du": "2026-11-28",
+   "du": "2026-11-29",
    "au": "2026-12-28"
   }
  },
@@ -1130,7 +1130,7 @@
    "depuis": "2026-12-11",
    "live": {
     "viewers": 3,
-    "jeu": "ROBLOX",
+    "jeu": "StarCraft II",
     "titre": "[PC]  Les renards du chaos en live | / | !serveur | !discord",
     "depuis": "2026-12-28T20:06:36Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
@@ -1193,7 +1193,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 12,
+    "viewers": 16,
     "jeu": "Petit Planet",
     "titre": "Moment détente Petit Planet",
     "depuis": "2026-12-28T14:30:16Z",
@@ -1241,7 +1241,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-28",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Hogwarts Legacy",
+    "titre": "🕯️[#1] VLIGHT RP - Edith Thornwick, Surveillante Serdaigle 🕯️!rs !discord",
+    "depuis": "2026-12-28T22:57:35Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tata_gazouille-440x248.jpg"
+   },
    "premierStream": "2025-01-19",
    "succes": [
     {
@@ -1311,5 +1317,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-28T22:07:45.994Z"
+ "maj": "2026-12-28T23:07:41.127Z"
 }
