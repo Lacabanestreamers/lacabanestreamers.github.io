@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2103,
+  "heuresLive30": 2107,
   "followsGagnes30": 553,
   "periode": {
    "du": "2026-11-28",
@@ -214,9 +214,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 2,
-    "jeu": "Petit Planet",
-    "titre": "🪐 Routine, quêtes, voyages stellaires ! Parfait pour se détendre entres les fêtes ! 🌸",
+    "viewers": 7,
+    "jeu": "The Wolf Among Us Remastered",
+    "titre": "🐺 Je mène l'enquête, mais mon flair est douteux",
     "depuis": "2026-12-28T09:38:55Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
    },
@@ -269,13 +269,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 13,
-    "jeu": "Warframe",
-    "titre": "[Warframe](MR27)Coffee stream, gold et chill !",
-    "depuis": "2026-12-28T07:54:58Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -711,7 +705,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 14,
+    "viewers": 11,
     "jeu": "ICARUS",
     "titre": "🔞[⛄Badge de noël⛄] On survie avec les renard du chaos !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-28T08:27:24Z",
@@ -841,7 +835,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "Ravenswatch",
     "titre": "Il était deux fois",
     "depuis": "2026-12-28T09:29:11Z",
@@ -1323,5 +1317,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-28T10:07:43.364Z"
+ "maj": "2026-12-28T11:07:47.877Z"
 }
