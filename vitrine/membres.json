@@ -11,7 +11,7 @@
   "followsGagnes30": 553,
   "periode": {
    "du": "2026-11-28",
-   "au": "2026-12-27"
+   "au": "2026-12-28"
   }
  },
  "agenda": [],
@@ -61,9 +61,9 @@
     }
    ],
    "jeux": [
-    "It Takes Two",
     "Disney Dreamlight Valley",
     "Just Chatting",
+    "It Takes Two",
     "Overwatch",
     "Crack"
    ],
@@ -234,10 +234,10 @@
    ],
    "jeux": [
     "Petit Planet",
-    "Invokyr",
     "Scentkeeper: Tidy Up the Perfume Archive!",
     "CRACK",
-    "Planet Zoo"
+    "Planet Zoo",
+    "Disney Dreamlight Valley"
    ],
    "clip": null
   },
@@ -263,7 +263,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27)Coffee stream, gold et chill !",
+    "depuis": "2026-12-28T07:54:58Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -280,9 +286,9 @@
    "jeux": [
     "Warframe",
     "Path of Exile 2",
-    "FINAL FANTASY XIV ONLINE",
     "Petit Planet",
-    "Overwatch"
+    "Overwatch",
+    "Monster Hunter Wilds"
    ],
    "clip": null
   },
@@ -357,8 +363,7 @@
    ],
    "jeux": [
     "Disney Dreamlight Valley",
-    "Hogwarts Legacy",
-    "Red Dead Redemption II"
+    "Hogwarts Legacy"
    ],
    "clip": null
   },
@@ -494,9 +499,9 @@
    "jeux": [
     "Cyberpunk 2077",
     "Dressmaker (2026)",
-    "Tailor Simulator",
     "Art",
-    "World of Warcraft"
+    "World of Warcraft",
+    "Mini Monuments"
    ],
    "clip": null
   },
@@ -529,8 +534,8 @@
    ],
    "jeux": [
     "Fortnite",
-    "R.E.P.O.",
     "Petit Planet",
+    "R.E.P.O.",
     "Moon Sweepers",
     "Drunken Goddess Reflux"
    ],
@@ -575,8 +580,8 @@
     }
    ],
    "jeux": [
-    "Miniatures & Models",
     "Art",
+    "Miniatures & Models",
     "The Legend of Zelda: Tears of the Kingdom",
     "BOMBANANA!",
     "PEAK"
@@ -619,8 +624,8 @@
    ],
    "jeux": [
     "Grand Theft Auto VI",
-    "VALORANT",
     "Games + Demos",
+    "VALORANT",
     "Path of Exile 2",
     "God of War Ragnarök"
    ],
@@ -721,8 +726,8 @@
    "jeux": [
     "R.E.P.O.",
     "Overwatch",
-    "It Takes Two",
     "FINAL FANTASY XIV ONLINE",
+    "It Takes Two",
     "Dead by Daylight"
    ],
    "clip": {
@@ -1034,8 +1039,8 @@
     "The Legend of Zelda: Ocarina of Time",
     "CRACK",
     "Scentkeeper: Tidy Up the Perfume Archive!",
-    "Invokyr",
-    "The Veil Express"
+    "The Veil Express",
+    "Petit Planet"
    ],
    "clip": null
   },
@@ -1209,9 +1214,9 @@
    "jeux": [
     "Special Events",
     "Petit Planet",
-    "Art",
     "Just Chatting",
-    "Just Place It: Tidy Up the Cozy House"
+    "Just Place It: Tidy Up the Cozy House",
+    "Art"
    ],
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/StrangeYawningScallionTBTacoLeft-zoIE8zoB6PM0ju-I",
@@ -1300,5 +1305,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-28T03:07:43.073Z"
+ "maj": "2026-12-28T07:57:46.214Z"
 }
