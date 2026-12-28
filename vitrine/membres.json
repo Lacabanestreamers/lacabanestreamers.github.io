@@ -513,13 +513,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 20,
-    "jeu": "Fortnite",
-    "titre": "FR_VT-  go fofo juste pour voir x)",
-    "depuis": "2026-12-28T13:01:42Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -1205,7 +1199,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 24,
+    "viewers": 20,
     "jeu": "Tormented Souls",
     "titre": "Un bon jeu de la rage #darksakkiel",
     "depuis": "2026-12-28T14:30:16Z",
@@ -1323,5 +1317,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-28T18:53:38.452Z"
+ "maj": "2026-12-28T19:07:40.907Z"
 }
