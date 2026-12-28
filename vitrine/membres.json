@@ -24,7 +24,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": null,
+   "live": {
+    "viewers": 7,
+    "jeu": "Outer Wilds",
+    "titre": "Outer Wild/PS5",
+    "depuis": "2026-12-27T23:23:23Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1293,5 +1299,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-27T23:07:47.578Z"
+ "maj": "2026-12-28T00:07:41.246Z"
 }
