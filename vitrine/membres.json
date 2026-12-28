@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2100,
+  "heuresLive30": 2101,
   "followsGagnes30": 553,
   "periode": {
    "du": "2026-11-28",
@@ -264,7 +264,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 4,
+    "viewers": 17,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)Coffee stream, gold et chill !",
     "depuis": "2026-12-28T07:54:58Z",
@@ -704,7 +704,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 10,
+    "jeu": "ICARUS",
+    "titre": "🔞[⛄Badge de noël⛄] On survie avec les renard du chaos !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-12-28T08:27:24Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1305,5 +1311,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-28T08:07:52.987Z"
+ "maj": "2026-12-28T09:07:39.867Z"
 }
