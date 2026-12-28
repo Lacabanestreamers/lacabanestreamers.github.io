@@ -7,8 +7,8 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2144,
-  "followsGagnes30": 557,
+  "heuresLive30": 2150,
+  "followsGagnes30": 564,
   "periode": {
    "du": "2026-11-28",
    "au": "2026-12-28"
@@ -514,7 +514,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 16,
+    "viewers": 20,
     "jeu": "Fortnite",
     "titre": "FR_VT-  go fofo juste pour voir x)",
     "depuis": "2026-12-28T13:01:42Z",
@@ -652,13 +652,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": {
-    "viewers": 24,
-    "jeu": "Aniimo",
-    "titre": "🌊 DROP 🐚 | On découvre la S2 : Echoes of the Singing Sea ! ✨ Exploration, captures & chasse aux œufs | #Aniimo #AniimoCreator !rs !discord",
-    "depuis": "2026-12-28T14:57:14Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-05-12",
    "succes": [
     {
@@ -716,13 +710,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 10,
-    "jeu": "Palworld",
-    "titre": "🔞[⛄Badge de noël⛄] Avec  les renard du chaos !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-28T13:33:21Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1335,5 +1323,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-28T18:07:45.389Z"
+ "maj": "2026-12-28T18:53:38.452Z"
 }
