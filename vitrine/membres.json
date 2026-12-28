@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2101,
+  "heuresLive30": 2103,
   "followsGagnes30": 553,
   "periode": {
    "du": "2026-11-28",
@@ -213,7 +213,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Petit Planet",
+    "titre": "🪐 Routine, quêtes, voyages stellaires ! Parfait pour se détendre entres les fêtes ! 🌸",
+    "depuis": "2026-12-28T09:38:55Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
+   },
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -264,7 +270,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 17,
+    "viewers": 13,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27)Coffee stream, gold et chill !",
     "depuis": "2026-12-28T07:54:58Z",
@@ -705,7 +711,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 14,
     "jeu": "ICARUS",
     "titre": "🔞[⛄Badge de noël⛄] On survie avec les renard du chaos !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-28T08:27:24Z",
@@ -834,7 +840,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Ravenswatch",
+    "titre": "Il était deux fois",
+    "depuis": "2026-12-28T09:29:11Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mattmist2-440x248.jpg"
+   },
    "premierStream": "2025-01-08",
    "succes": [
     {
@@ -1311,5 +1323,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-28T09:07:39.867Z"
+ "maj": "2026-12-28T10:07:43.364Z"
 }
