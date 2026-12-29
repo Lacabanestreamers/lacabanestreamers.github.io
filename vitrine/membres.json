@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2114,
+  "heuresLive30": 2117,
   "followsGagnes30": 552,
   "periode": {
    "du": "2026-11-29",
@@ -1128,13 +1128,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": {
-    "viewers": 3,
-    "jeu": "StarCraft II",
-    "titre": "[PC]  Les renards du chaos en live | / | !serveur | !discord",
-    "depuis": "2026-12-28T20:06:36Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-01-17",
    "succes": [],
    "jeux": [
@@ -1242,7 +1236,7 @@
    "staff": false,
    "depuis": "2026-09-28",
    "live": {
-    "viewers": 6,
+    "viewers": 5,
     "jeu": "Hogwarts Legacy",
     "titre": "🕯️[#1] VLIGHT RP - Edith Thornwick, Surveillante Serdaigle 🕯️!rs !discord",
     "depuis": "2026-12-28T22:57:35Z",
@@ -1263,7 +1257,8 @@
    ],
    "jeux": [
     "Cyberpunk 2077",
-    "Grand Theft Auto V"
+    "Grand Theft Auto V",
+    "Hogwarts Legacy"
    ],
    "clip": null
   },
@@ -1317,5 +1312,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-28T23:07:41.127Z"
+ "maj": "2026-12-29T00:07:43.453Z"
 }
