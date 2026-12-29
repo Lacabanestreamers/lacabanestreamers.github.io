@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2144,
+  "heuresLive30": 2149,
   "followsGagnes30": 563,
   "periode": {
    "du": "2026-11-29",
@@ -78,9 +78,9 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 2,
-    "jeu": "Marvel Rivals",
-    "titre": "Marve Rivals [FR] : Du chill, détente et tryhard ranked",
+    "viewers": 3,
+    "jeu": "Anime Master",
+    "titre": "Anime master : Ouvrons des packs pour une bonne détente",
     "depuis": "2026-12-29T13:23:48Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
    },
@@ -202,13 +202,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 1,
-    "jeu": "Layton's Mystery Journey: Katrielle and the Millionaire's Conspiracy",
-    "titre": "On résout les énigmes ensemble",
-    "depuis": "2026-12-29T14:00:33Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_brastentv-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-06-05",
    "succes": [],
    "jeux": [
@@ -407,7 +401,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-18",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Just Chatting",
+    "titre": "[ Lego + bavardage ]  Petit lego Zelda Ocarina of Time que j'ai reçu à Noël ! J'avais hâte de le faire !",
+    "depuis": "2026-12-29T15:15:33Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
+   },
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
@@ -521,7 +521,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 10,
+    "viewers": 15,
     "jeu": "Valheim",
     "titre": "FR_VT-  Pas de pitié pour la montagne !!!",
     "depuis": "2026-12-29T13:00:36Z",
@@ -715,9 +715,9 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
-    "jeu": "Dark Kitchen",
-    "titre": "🔞[Découverte] Dark Kitchen avec les renard du chaos !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
+    "viewers": 9,
+    "jeu": "The Forest",
+    "titre": "🔞[Découverte] The forest avec les renard du chaos !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-29T12:56:11Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
    },
@@ -1202,9 +1202,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 14,
-    "jeu": "Perceptum",
-    "titre": "On teste la démo de Perceptum! [lurkit]",
+    "viewers": 10,
+    "jeu": "7 Shifts in Subway",
+    "titre": "On voit de tout dans le métro... #7shiftsinsubway #keymailer",
     "depuis": "2026-12-29T13:42:13Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1321,5 +1321,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-29T15:07:49.286Z"
+ "maj": "2026-12-29T16:07:40.958Z"
 }
