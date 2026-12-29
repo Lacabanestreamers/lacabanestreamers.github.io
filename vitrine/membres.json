@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2168,
+  "heuresLive30": 2174,
   "followsGagnes30": 573,
   "periode": {
    "du": "2026-11-29",
@@ -295,13 +295,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 4,
-    "jeu": "Super Kirby Clash",
-    "titre": "⭐️Super Kirby Clash ~ On continue l'aventure ! !réseaux",
-    "depuis": "2026-12-29T20:18:14Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -376,13 +370,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-17",
-   "live": {
-    "viewers": 10,
-    "jeu": "Phasmophobia",
-    "titre": "On termine nos trophées de Krampus ? avec @renardopium @schinkiro et @pika_yuko",
-    "depuis": "2026-12-29T20:24:15Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ewillia_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-05-03",
    "succes": [],
    "jeux": [
@@ -522,7 +510,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 17,
+    "viewers": 11,
     "jeu": "Moon Sweepers",
     "titre": "FR_VT-  La lune, on continue !!",
     "depuis": "2026-12-29T19:30:05Z",
@@ -795,7 +783,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "Sons of the Forest",
     "titre": "On fini le jeu ? SONS OF THE FOREST  @sahaku__ !clip !lurk !discord",
     "depuis": "2026-12-29T19:29:33Z",
@@ -896,7 +884,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 11,
+    "viewers": 5,
     "jeu": "Poppy Playtime",
     "titre": "Poppy Playtime / C'EST LE RETOUR !!!!!!! On se retrouve sur une soirée horreur !!! !discord !regles !don",
     "depuis": "2026-12-29T19:59:34Z",
@@ -1030,13 +1018,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 1,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "Bonsoir, les Foxys Cap sur La Mer des Souvenirs ! Entre mystères, magie et aventures sous-marines 🧜‍♀️🦊",
-    "depuis": "2026-12-29T19:54:03Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1328,5 +1310,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-29T21:07:45.224Z"
+ "maj": "2026-12-29T22:07:40.263Z"
 }
