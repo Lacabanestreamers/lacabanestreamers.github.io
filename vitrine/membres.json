@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2138,
+  "heuresLive30": 2144,
   "followsGagnes30": 563,
   "periode": {
    "du": "2026-11-29",
@@ -78,7 +78,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 3,
+    "viewers": 2,
     "jeu": "Marvel Rivals",
     "titre": "Marve Rivals [FR] : Du chill, détente et tryhard ranked",
     "depuis": "2026-12-29T13:23:48Z",
@@ -89,9 +89,9 @@
    "jeux": [
     "Windblown",
     "Among Us",
+    "Marvel Rivals",
     "R.E.P.O.",
-    "FINAL FANTASY XIV ONLINE",
-    "Marvel Rivals"
+    "FINAL FANTASY XIV ONLINE"
    ],
    "clip": null
   },
@@ -213,7 +213,8 @@
    "succes": [],
    "jeux": [
     "Just Chatting",
-    "Among Us"
+    "Among Us",
+    "Layton's Mystery Journey: Katrielle and the Millionaire's Co"
    ],
    "clip": null
   },
@@ -358,13 +359,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-09",
-   "live": {
-    "viewers": 2,
-    "jeu": "Hogwarts Legacy",
-    "titre": "[FR] [HL] Hogwarts Legacy",
-    "depuis": "2026-12-29T13:36:41Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evodp-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-10",
    "succes": [
     {
@@ -526,7 +521,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 20,
+    "viewers": 10,
     "jeu": "Valheim",
     "titre": "FR_VT-  Pas de pitié pour la montagne !!!",
     "depuis": "2026-12-29T13:00:36Z",
@@ -720,7 +715,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 15,
+    "viewers": 13,
     "jeu": "Dark Kitchen",
     "titre": "🔞[Découverte] Dark Kitchen avec les renard du chaos !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-29T12:56:11Z",
@@ -1207,7 +1202,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 9,
+    "viewers": 14,
     "jeu": "Perceptum",
     "titre": "On teste la démo de Perceptum! [lurkit]",
     "depuis": "2026-12-29T13:42:13Z",
@@ -1326,5 +1321,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-29T14:07:41.146Z"
+ "maj": "2026-12-29T15:07:49.286Z"
 }
