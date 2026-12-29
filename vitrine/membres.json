@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2127,
+  "heuresLive30": 2130,
   "followsGagnes30": 560,
   "periode": {
    "du": "2026-11-29",
@@ -263,13 +263,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 8,
-    "jeu": "Warframe",
-    "titre": "[Warframe](MR27)Prends ton café et vient loot du gold !",
-    "depuis": "2026-12-29T07:55:24Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -671,13 +665,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 9,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "🐰Retour chez mickey et ses amis",
-    "depuis": "2026-12-29T07:09:56Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_liiapin-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2022-04-19",
    "succes": [
     {
@@ -708,7 +696,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 16,
     "jeu": "R.E.P.O.",
     "titre": "🔞[Repo] pas de tout repos avec les renard du chaos !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-29T07:37:12Z",
@@ -1308,5 +1296,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-29T09:07:43.816Z"
+ "maj": "2026-12-29T10:07:39.658Z"
 }
