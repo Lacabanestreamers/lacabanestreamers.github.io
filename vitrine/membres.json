@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2154,
+  "heuresLive30": 2159,
   "followsGagnes30": 563,
   "periode": {
    "du": "2026-11-29",
@@ -296,7 +296,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 4,
+    "viewers": 3,
     "jeu": "Animal Crossing: New Horizons",
     "titre": "🏝ACNH ~ On catalogues les collections spéciales ! !réseaux",
     "depuis": "2026-12-29T16:48:00Z",
@@ -312,8 +312,8 @@
    ],
    "jeux": [
     "Minecraft",
-    "Splatoon 3",
     "Animal Crossing: New Horizons",
+    "Splatoon 3",
     "The Survivalists",
     "Pokémon Quest"
    ],
@@ -353,13 +353,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-09",
-   "live": {
-    "viewers": 1,
-    "jeu": "Hogwarts Legacy",
-    "titre": "[FR] [HL] Hogwarts Legacy",
-    "depuis": "2026-12-29T16:31:32Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evodp-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-10",
    "succes": [
     {
@@ -407,13 +401,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-18",
-   "live": {
-    "viewers": 1,
-    "jeu": "Just Chatting",
-    "titre": "[ Lego + bavardage ]  Petit lego Zelda Ocarina of Time que j'ai reçu à Noël ! J'avais hâte de le faire !",
-    "depuis": "2026-12-29T15:15:33Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
@@ -527,13 +515,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 17,
-    "jeu": "Valheim",
-    "titre": "FR_VT-  Pas de pitié pour la montagne !!!",
-    "depuis": "2026-12-29T13:00:36Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -556,8 +538,8 @@
     "Fortnite",
     "Petit Planet",
     "Moon Sweepers",
-    "R.E.P.O.",
-    "Valheim"
+    "Valheim",
+    "R.E.P.O."
    ],
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/DrabCreativeMelonImGlitch-ZiAYei6fXdechp-w",
@@ -1203,9 +1185,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 13,
-    "jeu": "7 Shifts in Subway",
-    "titre": "On voit de tout dans le métro... #7shiftsinsubway #keymailer",
+    "viewers": 15,
+    "jeu": "Greenhouse",
+    "titre": "Nouvelle découverte! #Greenhouse",
     "depuis": "2026-12-29T13:42:13Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1322,5 +1304,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-29T17:07:39.481Z"
+ "maj": "2026-12-29T18:07:43.563Z"
 }
