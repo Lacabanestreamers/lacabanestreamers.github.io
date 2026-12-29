@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2121,
+  "heuresLive30": 2123,
   "followsGagnes30": 552,
   "periode": {
    "du": "2026-11-29",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 10,
+    "viewers": 8,
     "jeu": "Outer Wilds",
     "titre": "Outer Wild/PS5",
     "depuis": "2026-12-29T00:45:52Z",
@@ -1228,13 +1228,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-28",
-   "live": {
-    "viewers": 5,
-    "jeu": "Hogwarts Legacy",
-    "titre": "🕯️[#1] VLIGHT RP - Edith Thornwick, Surveillante Serdaigle 🕯️!rs !discord",
-    "depuis": "2026-12-28T22:57:35Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tata_gazouille-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-19",
    "succes": [
     {
@@ -1305,5 +1299,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-29T02:08:10.005Z"
+ "maj": "2026-12-29T02:18:55.801Z"
 }
