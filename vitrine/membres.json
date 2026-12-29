@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2135,
+  "heuresLive30": 2138,
   "followsGagnes30": 563,
   "periode": {
    "du": "2026-11-29",
@@ -77,7 +77,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Marvel Rivals",
+    "titre": "Marve Rivals [FR] : Du chill, détente et tryhard ranked",
+    "depuis": "2026-12-29T13:23:48Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -196,7 +202,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Layton's Mystery Journey: Katrielle and the Millionaire's Conspiracy",
+    "titre": "On résout les énigmes ensemble",
+    "depuis": "2026-12-29T14:00:33Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_brastentv-440x248.jpg"
+   },
    "premierStream": "2026-06-05",
    "succes": [],
    "jeux": [
@@ -213,13 +225,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 5,
-    "jeu": "The Wolf Among Us Remastered",
-    "titre": "🐺 Je mène l'enquête, mais mon flair est douteux ! On va finir le jeu ?",
-    "depuis": "2026-12-29T10:59:42Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -352,7 +358,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-09",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Hogwarts Legacy",
+    "titre": "[FR] [HL] Hogwarts Legacy",
+    "depuis": "2026-12-29T13:36:41Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evodp-440x248.jpg"
+   },
    "premierStream": "2024-08-10",
    "succes": [
     {
@@ -514,7 +526,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
+    "viewers": 20,
     "jeu": "Valheim",
     "titre": "FR_VT-  Pas de pitié pour la montagne !!!",
     "depuis": "2026-12-29T13:00:36Z",
@@ -708,7 +720,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 15,
     "jeu": "Dark Kitchen",
     "titre": "🔞[Découverte] Dark Kitchen avec les renard du chaos !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-29T12:56:11Z",
@@ -1194,7 +1206,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "Perceptum",
+    "titre": "On teste la démo de Perceptum! [lurkit]",
+    "depuis": "2026-12-29T13:42:13Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1308,5 +1326,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-29T13:07:38.533Z"
+ "maj": "2026-12-29T14:07:41.146Z"
 }
