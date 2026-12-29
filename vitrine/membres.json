@@ -8,10 +8,10 @@
   "affilies": 50,
   "nouveaux30": 9,
   "heuresLive30": 2124,
-  "followsGagnes30": 552,
+  "followsGagnes30": 560,
   "periode": {
    "du": "2026-11-29",
-   "au": "2026-12-28"
+   "au": "2026-12-29"
   }
  },
  "agenda": [],
@@ -65,7 +65,7 @@
     "Just Chatting",
     "It Takes Two",
     "Overwatch",
-    "Crack"
+    "Dressmaker (2026)"
    ],
    "clip": null
   },
@@ -236,8 +236,8 @@
     "Petit Planet",
     "Scentkeeper: Tidy Up the Perfume Archive!",
     "CRACK",
-    "Planet Zoo",
-    "Disney Dreamlight Valley"
+    "Disney Dreamlight Valley",
+    "The Sims 4"
    ],
    "clip": null
   },
@@ -263,7 +263,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27)Prends ton café et vient loot du gold !",
+    "depuis": "2026-12-29T07:55:24Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -529,8 +535,8 @@
    "jeux": [
     "Fortnite",
     "Petit Planet",
-    "R.E.P.O.",
     "Moon Sweepers",
+    "R.E.P.O.",
     "Drunken Goddess Reflux"
    ],
    "clip": {
@@ -594,8 +600,7 @@
    "premierStream": "2025-10-10",
    "succes": [],
    "jeux": [
-    "Just Chatting",
-    "Fall Guys"
+    "Just Chatting"
    ],
    "clip": null
   },
@@ -666,7 +671,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "🐰Retour chez mickey et ses amis",
+    "depuis": "2026-12-29T07:09:56Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_liiapin-440x248.jpg"
+   },
    "premierStream": "2022-04-19",
    "succes": [
     {
@@ -677,8 +688,6 @@
    ],
    "jeux": [
     "Disney Dreamlight Valley",
-    "We Were Here Tomorrow",
-    "Dead Space 3",
     "Games + Demos"
    ],
    "clip": {
@@ -698,7 +707,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "R.E.P.O.",
+    "titre": "🔞[Repo] pas de tout repos avec les renard du chaos !! Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-12-29T07:37:12Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -1148,8 +1163,8 @@
     "Among Us",
     "Cat Chaos Tidy Up",
     "R.E.P.O.",
-    "Tidy Bakery",
-    "Aquatic Store Simulator"
+    "Aquatic Store Simulator",
+    "Parisian Bistro Simulator"
    ],
    "clip": null
   },
@@ -1293,5 +1308,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-29T04:07:40.735Z"
+ "maj": "2026-12-29T08:07:42.624Z"
 }
