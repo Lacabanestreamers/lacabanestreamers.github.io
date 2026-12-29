@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2163,
+  "heuresLive30": 2168,
   "followsGagnes30": 573,
   "periode": {
    "du": "2026-11-29",
@@ -296,10 +296,10 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 3,
-    "jeu": "Animal Crossing: New Horizons",
-    "titre": "🏝ACNH ~ On catalogues les collections spéciales ! !réseaux",
-    "depuis": "2026-12-29T16:48:00Z",
+    "viewers": 4,
+    "jeu": "Super Kirby Clash",
+    "titre": "⭐️Super Kirby Clash ~ On continue l'aventure ! !réseaux",
+    "depuis": "2026-12-29T20:18:14Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
    },
    "premierStream": "2024-08-12",
@@ -376,7 +376,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-17",
-   "live": null,
+   "live": {
+    "viewers": 10,
+    "jeu": "Phasmophobia",
+    "titre": "On termine nos trophées de Krampus ? avec @renardopium @schinkiro et @pika_yuko",
+    "depuis": "2026-12-29T20:24:15Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ewillia_-440x248.jpg"
+   },
    "premierStream": "2025-05-03",
    "succes": [],
    "jeux": [
@@ -516,7 +522,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 14,
+    "viewers": 17,
     "jeu": "Moon Sweepers",
     "titre": "FR_VT-  La lune, on continue !!",
     "depuis": "2026-12-29T19:30:05Z",
@@ -789,7 +795,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 6,
+    "viewers": 4,
     "jeu": "Sons of the Forest",
     "titre": "On fini le jeu ? SONS OF THE FOREST  @sahaku__ !clip !lurk !discord",
     "depuis": "2026-12-29T19:29:33Z",
@@ -890,7 +896,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 5,
+    "viewers": 11,
     "jeu": "Poppy Playtime",
     "titre": "Poppy Playtime / C'EST LE RETOUR !!!!!!! On se retrouve sur une soirée horreur !!! !discord !regles !don",
     "depuis": "2026-12-29T19:59:34Z",
@@ -1036,8 +1042,8 @@
    "jeux": [
     "World of Warcraft",
     "Euro Truck Simulator 2",
-    "American Truck Simulator",
-    "Disney Dreamlight Valley"
+    "Disney Dreamlight Valley",
+    "American Truck Simulator"
    ],
    "clip": null
   },
@@ -1322,5 +1328,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-29T20:07:41.172Z"
+ "maj": "2026-12-29T21:07:45.224Z"
 }
