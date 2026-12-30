@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2172,
+  "heuresLive30": 2173,
   "followsGagnes30": 562,
   "periode": {
    "du": "2026-11-30",
@@ -78,7 +78,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "Anime Master",
     "titre": "Anime Master : La chance du tirage ou la tristesse de rien avoir?",
     "depuis": "2026-12-30T12:58:03Z",
@@ -302,7 +302,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 4,
+    "viewers": 6,
     "jeu": "Splatoon 3",
     "titre": "🦑Splatoon 3 ~ MULTI ensemble ! !CA !Réseaux",
     "depuis": "2026-12-30T15:05:10Z",
@@ -419,7 +419,8 @@
    "jeux": [
     "Professor Layton and the New World of Steam",
     "Pokémon Pokopia",
-    "Just Chatting"
+    "Just Chatting",
+    "Assassin's Creed Odyssey"
    ],
    "clip": null
   },
@@ -528,7 +529,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 13,
+    "viewers": 15,
     "jeu": "Teamfight Tactics",
     "titre": "FR_VT-  Nouveau Set TFT go Try",
     "depuis": "2026-12-30T13:02:41Z",
@@ -659,7 +660,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 22,
+    "viewers": 16,
     "jeu": "Enshrouded",
     "titre": "🌙 DROPS | Objectif 100 % du jeu & suite du build du zoo ! 🐾 | Serveur de @vinc33x 💛 !rs !discord #EnshroudedCreator",
     "depuis": "2026-12-30T14:37:05Z",
@@ -721,7 +722,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 5,
+    "viewers": 6,
     "jeu": "Dead by Daylight",
     "titre": "🔞[DBD] Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-30T13:32:55Z",
@@ -1201,7 +1202,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 23,
+    "viewers": 18,
     "jeu": "Quadrillion Carrots",
     "titre": "Les carottes ça rend aimable? #QuadrillionCarrots #keymailer",
     "depuis": "2026-12-30T13:44:05Z",
@@ -1320,5 +1321,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-30T15:58:37.107Z"
+ "maj": "2026-12-30T16:07:40.065Z"
 }
