@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2212,
+  "heuresLive30": 2217,
   "followsGagnes30": 565,
   "periode": {
    "du": "2026-11-30",
@@ -295,13 +295,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 7,
-    "jeu": "Tomodachi Life: Living the Dream",
-    "titre": "🌐Tomodachi Life 2 ~ On continue la vie de nos Mii ! !Réseaux",
-    "depuis": "2026-12-30T15:05:10Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -315,7 +309,7 @@
     "Splatoon 3",
     "Animal Crossing: New Horizons",
     "The Survivalists",
-    "Pokémon Quest"
+    "Tomodachi Life: Living the Dream"
    ],
    "clip": null
   },
@@ -1039,7 +1033,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 10,
+    "viewers": 7,
     "jeu": "R.E.P.O.",
     "titre": "R.E.P.O [FR] | On part sur R.E.P.O pour chercher des trésors, et d'essayer de ne pas dead with @kneline, @melzebuth_ & @manah_world | !lurk",
     "depuis": "2026-12-30T16:58:24Z",
@@ -1120,8 +1114,8 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 9,
-    "jeu": "7 Days to Die",
+    "viewers": 7,
+    "jeu": "StarCraft II",
     "titre": "[PC]  Le gardien du Neant reprend du service | / | !serveur | !discord",
     "depuis": "2026-12-30T20:12:50Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
@@ -1183,13 +1177,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 14,
-    "jeu": "Roll for Order: Sort Every Set!",
-    "titre": "On range des dés yeaaaah! #RollforOrderSortEverySet",
-    "depuis": "2026-12-30T13:44:05Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1233,7 +1221,7 @@
    "staff": false,
    "depuis": "2026-09-28",
    "live": {
-    "viewers": 13,
+    "viewers": 9,
     "jeu": "Hogwarts Legacy",
     "titre": "🕯️[#2] VLIGHT RP - Edith Thornwick, Surveillante Serdaigle 🕯️!rs !discord",
     "depuis": "2026-12-30T19:00:04Z",
@@ -1309,5 +1297,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-30T21:07:46.629Z"
+ "maj": "2026-12-30T21:58:56.232Z"
 }
