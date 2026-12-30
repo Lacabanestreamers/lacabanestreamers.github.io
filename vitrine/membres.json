@@ -7,10 +7,10 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2217,
-  "followsGagnes30": 565,
+  "heuresLive30": 2135,
+  "followsGagnes30": 546,
   "periode": {
-   "du": "2026-11-30",
+   "du": "2026-12-01",
    "au": "2026-12-30"
   }
  },
@@ -1032,13 +1032,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 7,
-    "jeu": "R.E.P.O.",
-    "titre": "R.E.P.O [FR] | On part sur R.E.P.O pour chercher des trésors, et d'essayer de ne pas dead with @kneline, @melzebuth_ & @manah_world | !lurk",
-    "depuis": "2026-12-30T16:58:24Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1051,8 +1045,8 @@
     "The Sims 4",
     "Petit Planet",
     "Jurassic Architect",
-    "Phasmophobia",
-    "Paralives"
+    "R.E.P.O.",
+    "Phasmophobia"
    ],
    "clip": null
   },
@@ -1113,13 +1107,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": {
-    "viewers": 8,
-    "jeu": "StarCraft II",
-    "titre": "[PC]  Le gardien du Neant reprend du service | / | !serveur | !discord",
-    "depuis": "2026-12-30T20:12:50Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-01-17",
    "succes": [],
    "jeux": [
@@ -1127,7 +1115,7 @@
     "Grand Theft Auto V",
     "ROBLOX",
     "Wrap House Simulator",
-    "Fortnite"
+    "StarCraft II"
    ],
    "clip": null
   },
@@ -1220,13 +1208,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-28",
-   "live": {
-    "viewers": 8,
-    "jeu": "Hogwarts Legacy",
-    "titre": "🕯️[#2] VLIGHT RP - Edith Thornwick, Surveillante Serdaigle 🕯️!rs !discord",
-    "depuis": "2026-12-30T19:00:04Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tata_gazouille-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-19",
    "succes": [
     {
@@ -1297,5 +1279,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-30T22:07:45.303Z"
+ "maj": "2026-12-30T23:07:48.014Z"
 }
