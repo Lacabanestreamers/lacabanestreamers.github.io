@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2205,
+  "heuresLive30": 2212,
   "followsGagnes30": 565,
   "periode": {
    "du": "2026-11-30",
@@ -264,13 +264,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 3,
-    "jeu": "Monster Hunter Wilds",
-    "titre": "[MH : Wilds]On tente de se remettre au jeu !",
-    "depuis": "2026-12-30T18:54:49Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -287,9 +281,9 @@
    "jeux": [
     "Warframe",
     "Path of Exile 2",
+    "Monster Hunter Wilds",
     "Petit Planet",
-    "Overwatch",
-    "Monster Hunter Wilds"
+    "Overwatch"
    ],
    "clip": null
   },
@@ -302,7 +296,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 5,
+    "viewers": 7,
     "jeu": "Tomodachi Life: Living the Dream",
     "titre": "🌐Tomodachi Life 2 ~ On continue la vie de nos Mii ! !Réseaux",
     "depuis": "2026-12-30T15:05:10Z",
@@ -782,13 +776,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 9,
-    "jeu": "Phasmophobia",
-    "titre": "La chasse est ouverte ! PHASMO Ft @calo_vt @tyroze_tv !clip !lurk !discord",
-    "depuis": "2026-12-30T17:04:44Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lylu_live-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-10-29",
    "succes": [],
    "jeux": [
@@ -982,13 +970,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 16,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "[FR] Dernier live de 2026 : DDV routine ✨💜 | Disney Dreamlight Valley | !discord !commandes",
-    "depuis": "2026-12-30T17:00:08Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1057,7 +1039,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 6,
+    "viewers": 10,
     "jeu": "R.E.P.O.",
     "titre": "R.E.P.O [FR] | On part sur R.E.P.O pour chercher des trésors, et d'essayer de ne pas dead with @kneline, @melzebuth_ & @manah_world | !lurk",
     "depuis": "2026-12-30T16:58:24Z",
@@ -1137,7 +1119,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "7 Days to Die",
+    "titre": "[PC]  Le gardien du Neant reprend du service | / | !serveur | !discord",
+    "depuis": "2026-12-30T20:12:50Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
+   },
    "premierStream": "2023-01-17",
    "succes": [],
    "jeux": [
@@ -1196,7 +1184,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 15,
+    "viewers": 14,
     "jeu": "Roll for Order: Sort Every Set!",
     "titre": "On range des dés yeaaaah! #RollforOrderSortEverySet",
     "depuis": "2026-12-30T13:44:05Z",
@@ -1245,7 +1233,7 @@
    "staff": false,
    "depuis": "2026-09-28",
    "live": {
-    "viewers": 11,
+    "viewers": 13,
     "jeu": "Hogwarts Legacy",
     "titre": "🕯️[#2] VLIGHT RP - Edith Thornwick, Surveillante Serdaigle 🕯️!rs !discord",
     "depuis": "2026-12-30T19:00:04Z",
@@ -1321,5 +1309,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-30T20:07:53.293Z"
+ "maj": "2026-12-30T21:07:46.629Z"
 }
