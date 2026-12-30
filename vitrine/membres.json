@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2155,
+  "heuresLive30": 2159,
   "followsGagnes30": 562,
   "periode": {
    "du": "2026-11-30",
@@ -78,7 +78,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "Abyssal Lapidary",
     "titre": "Abyssal Lapidary : Un Des pierres, gemmes et.... une renommé dans ce monde ?",
     "depuis": "2026-12-30T12:58:03Z",
@@ -220,13 +220,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 12,
-    "jeu": "Toto's Journey",
-    "titre": "🐣 Toto est de retour… et cette fois, c'est la grande aventure !",
-    "depuis": "2026-12-30T11:04:13Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chezelodie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-02-13",
    "succes": [
     {
@@ -359,7 +353,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-09",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "[FR] [DDV] Disney Dreamlight Valley",
+    "depuis": "2026-12-30T13:45:30Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evodp-440x248.jpg"
+   },
    "premierStream": "2024-08-10",
    "succes": [
     {
@@ -522,7 +522,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 12,
     "jeu": "Petit Planet",
     "titre": "FR_VT-  du chill puis TFT go try la maj",
     "depuis": "2026-12-30T13:02:41Z",
@@ -708,7 +708,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 10,
+    "jeu": "Dead by Daylight",
+    "titre": "🔞[DBD] Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
+    "depuis": "2026-12-30T13:32:55Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
+   },
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -883,7 +889,7 @@
    "staff": false,
    "depuis": "2026-09-25",
    "live": {
-    "viewers": 7,
+    "viewers": 9,
     "jeu": "Stardew Valley",
     "titre": "Stardew Valley / Dernier stream de l'année & on drague à la ferme !!!!!!!! !discord !regles !don",
     "depuis": "2026-12-30T12:23:32Z",
@@ -1188,7 +1194,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 13,
+    "jeu": "Quadrillion Carrots",
+    "titre": "Les carottes ça rend aimable? #QuadrillionCarrots #keymailer",
+    "depuis": "2026-12-30T13:44:05Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1302,5 +1314,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-30T13:07:45.263Z"
+ "maj": "2026-12-30T14:07:39.746Z"
 }
