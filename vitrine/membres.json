@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 8,
+    "viewers": 13,
     "jeu": "Outer Wilds",
     "titre": "Outer Wild/PS5",
     "depuis": "2026-12-29T23:20:22Z",
@@ -516,7 +516,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 8,
+    "viewers": 9,
     "jeu": "Tidy Up Christmas Shop",
     "titre": "FR_VT-  on range nos déco de noël !!",
     "depuis": "2026-12-29T19:30:05Z",
@@ -1304,5 +1304,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-30T00:23:58.882Z"
+ "maj": "2026-12-30T01:07:40.356Z"
 }
