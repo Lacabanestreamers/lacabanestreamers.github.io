@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2128,
+  "heuresLive30": 2130,
   "followsGagnes30": 556,
   "periode": {
    "du": "2026-11-30",
@@ -24,7 +24,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Outer Wilds",
+    "titre": "Outer Wild/PS5",
+    "depuis": "2026-12-29T23:20:22Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -510,7 +516,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 8,
+    "viewers": 11,
     "jeu": "Tidy Up Christmas Shop",
     "titre": "FR_VT-  on range nos déco de noël !!",
     "depuis": "2026-12-29T19:30:05Z",
@@ -782,13 +788,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 2,
-    "jeu": "Sons of the Forest",
-    "titre": "On fini le jeu ? SONS OF THE FOREST  @sahaku__ !clip !lurk !discord",
-    "depuis": "2026-12-29T19:29:33Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lylu_live-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-10-29",
    "succes": [],
    "jeux": [
@@ -1304,5 +1304,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-29T23:07:40.611Z"
+ "maj": "2026-12-30T00:07:45.124Z"
 }
