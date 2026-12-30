@@ -264,7 +264,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27)Gold time !",
+    "depuis": "2026-12-30T07:54:35Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -567,7 +573,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 5,
+    "viewers": 9,
     "jeu": "The Legend of Zelda: Tears of the Kingdom",
     "titre": "✦ ZELDA TOTK ✦ Hé oui... Mémé Krikri increvable, même pendant les fêtes ! | Bonne année à tous.tes !✨ | #rushto500follows | !liens",
     "depuis": "2026-12-30T06:33:40Z",
@@ -895,7 +901,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Dead by Daylight",
+    "titre": "Je cours , je crie, je répare...bienvenue sur DBD",
+    "depuis": "2026-12-30T07:54:22Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1284,5 +1296,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-30T07:49:15.635Z"
+ "maj": "2026-12-30T08:07:40.389Z"
 }
