@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2165,
+  "heuresLive30": 2172,
   "followsGagnes30": 562,
   "periode": {
    "du": "2026-11-30",
@@ -79,8 +79,8 @@
    "depuis": "2026-11-22",
    "live": {
     "viewers": 4,
-    "jeu": "Abyssal Lapidary",
-    "titre": "Abyssal Lapidary : Un Des pierres, gemmes et.... une renommé dans ce monde ?",
+    "jeu": "Anime Master",
+    "titre": "Anime Master : La chance du tirage ou la tristesse de rien avoir?",
     "depuis": "2026-12-30T12:58:03Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
    },
@@ -302,7 +302,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "Splatoon 3",
     "titre": "🦑Splatoon 3 ~ MULTI ensemble ! !CA !Réseaux",
     "depuis": "2026-12-30T15:05:10Z",
@@ -359,13 +359,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-09",
-   "live": {
-    "viewers": 3,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "[FR] [DDV] Disney Dreamlight Valley",
-    "depuis": "2026-12-30T13:45:30Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evodp-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-10",
    "succes": [
     {
@@ -413,7 +407,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-18",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Assassin's Creed Odyssey",
+    "titre": "[ Assassin's Creed Odyssey ]  On reprend nos aventures grecques !",
+    "depuis": "2026-12-30T15:30:34Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
+   },
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
@@ -528,9 +528,9 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 16,
-    "jeu": "Petit Planet",
-    "titre": "FR_VT-  du chill puis TFT go try la maj",
+    "viewers": 13,
+    "jeu": "Teamfight Tactics",
+    "titre": "FR_VT-  Nouveau Set TFT go Try",
     "depuis": "2026-12-30T13:02:41Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
    },
@@ -659,7 +659,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 7,
+    "viewers": 22,
     "jeu": "Enshrouded",
     "titre": "🌙 DROPS | Objectif 100 % du jeu & suite du build du zoo ! 🐾 | Serveur de @vinc33x 💛 !rs !discord #EnshroudedCreator",
     "depuis": "2026-12-30T14:37:05Z",
@@ -721,7 +721,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 11,
+    "viewers": 5,
     "jeu": "Dead by Daylight",
     "titre": "🔞[DBD] Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-30T13:32:55Z",
@@ -1201,7 +1201,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 19,
+    "viewers": 23,
     "jeu": "Quadrillion Carrots",
     "titre": "Les carottes ça rend aimable? #QuadrillionCarrots #keymailer",
     "depuis": "2026-12-30T13:44:05Z",
@@ -1320,5 +1320,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-30T15:07:41.049Z"
+ "maj": "2026-12-30T15:58:37.107Z"
 }
