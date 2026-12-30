@@ -7,11 +7,11 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2138,
-  "followsGagnes30": 556,
+  "heuresLive30": 2139,
+  "followsGagnes30": 560,
   "periode": {
    "du": "2026-11-30",
-   "au": "2026-12-29"
+   "au": "2026-12-30"
   }
  },
  "agenda": [],
@@ -476,8 +476,8 @@
     "Special Events",
     "Tavern Talk",
     "The Veil Express",
-    "The Artful Escape",
-    "Scentkeeper: Tidy Up the Perfume Archive!"
+    "Scentkeeper: Tidy Up the Perfume Archive!",
+    "Granny: Escape Together"
    ],
    "clip": null
   },
@@ -567,7 +567,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "The Legend of Zelda: Tears of the Kingdom",
     "titre": "✦ ZELDA TOTK ✦ Hé oui... Mémé Krikri increvable, même pendant les fêtes ! | Bonne année à tous.tes !✨ | #rushto500follows | !liens",
     "depuis": "2026-12-30T06:33:40Z",
@@ -1194,7 +1194,7 @@
     "Special Events",
     "Just Chatting",
     "Just Place It: Tidy Up the Cozy House",
-    "Art"
+    "Scentkeeper: Tidy Up the Perfume Archive!"
    ],
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/ScrumptiousPeacefulHareCharlietheUnicorn-sf0_se9crAhVs1ud",
@@ -1284,5 +1284,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-30T07:07:43.325Z"
+ "maj": "2026-12-30T07:49:15.635Z"
 }
