@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2173,
+  "heuresLive30": 2180,
   "followsGagnes30": 562,
   "periode": {
    "du": "2026-11-30",
@@ -78,7 +78,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 5,
+    "viewers": 3,
     "jeu": "Anime Master",
     "titre": "Anime Master : La chance du tirage ou la tristesse de rien avoir?",
     "depuis": "2026-12-30T12:58:03Z",
@@ -302,7 +302,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 6,
+    "viewers": 5,
     "jeu": "Splatoon 3",
     "titre": "🦑Splatoon 3 ~ MULTI ensemble ! !CA !Réseaux",
     "depuis": "2026-12-30T15:05:10Z",
@@ -408,7 +408,7 @@
    "staff": false,
    "depuis": "2026-12-18",
    "live": {
-    "viewers": 1,
+    "viewers": 3,
     "jeu": "Assassin's Creed Odyssey",
     "titre": "[ Assassin's Creed Odyssey ]  On reprend nos aventures grecques !",
     "depuis": "2026-12-30T15:30:34Z",
@@ -529,7 +529,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 15,
+    "viewers": 18,
     "jeu": "Teamfight Tactics",
     "titre": "FR_VT-  Nouveau Set TFT go Try",
     "depuis": "2026-12-30T13:02:41Z",
@@ -721,13 +721,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 6,
-    "jeu": "Dead by Daylight",
-    "titre": "🔞[DBD] Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
-    "depuis": "2026-12-30T13:32:55Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2018-08-08",
    "succes": [
     {
@@ -750,8 +744,8 @@
     "R.E.P.O.",
     "Overwatch",
     "FINAL FANTASY XIV ONLINE",
-    "It Takes Two",
-    "Dead by Daylight"
+    "Dead by Daylight",
+    "It Takes Two"
    ],
    "clip": {
     "url": "https://www.twitch.tv/lilyth_minerva/clip/DependableObeseTrollUnSane-Z7HDdwfu1uSTW4_3",
@@ -806,7 +800,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Phasmophobia",
+    "titre": "La chasse est ouverte ! PHASMO Ft @calo_vt @tyroze_tv !clip !lurk !discord",
+    "depuis": "2026-12-30T17:04:44Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lylu_live-440x248.jpg"
+   },
    "premierStream": "2025-10-29",
    "succes": [],
    "jeux": [
@@ -1000,7 +1000,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "[FR] Dernier live de 2026 : DDV routine ✨💜 | Disney Dreamlight Valley | !discord !commandes",
+    "depuis": "2026-12-30T17:00:08Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabelle_-440x248.jpg"
+   },
    "premierStream": "2025-01-15",
    "succes": [
     {
@@ -1068,7 +1074,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Petit Planet",
+    "titre": "PETIT PLANET [FR] | Petit stream chill jusqu'à 20h et après on rejoint les copines sur du Phasmo ou R.E.P.O ! 🏠| !discord",
+    "depuis": "2026-12-30T16:58:24Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
+   },
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1202,9 +1214,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 18,
-    "jeu": "Quadrillion Carrots",
-    "titre": "Les carottes ça rend aimable? #QuadrillionCarrots #keymailer",
+    "viewers": 22,
+    "jeu": "Dead by Daylight",
+    "titre": "Retour sur une relation toxique avec un jeu. #ALED Ft @malikura @ashleymagnus",
     "depuis": "2026-12-30T13:44:05Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1321,5 +1333,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-30T16:07:40.065Z"
+ "maj": "2026-12-30T17:07:45.086Z"
 }
