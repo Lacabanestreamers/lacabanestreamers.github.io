@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2142,
+  "heuresLive30": 2147,
   "followsGagnes30": 560,
   "periode": {
    "du": "2026-11-30",
@@ -264,13 +264,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": {
-    "viewers": 9,
-    "jeu": "Warframe",
-    "titre": "[Warframe](MR27)Gold time !",
-    "depuis": "2026-12-30T07:54:35Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -588,8 +582,8 @@
     }
    ],
    "jeux": [
-    "Art",
     "The Legend of Zelda: Tears of the Kingdom",
+    "Art",
     "Miniatures & Models",
     "BOMBANANA!",
     "PEAK"
@@ -673,7 +667,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 6,
+    "viewers": 9,
     "jeu": "Disney Dreamlight Valley",
     "titre": "🐰Retour chez mickey et ses amis",
     "depuis": "2026-12-30T08:07:41Z",
@@ -709,8 +703,8 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 12,
-    "jeu": "Fortnite",
+    "viewers": 11,
+    "jeu": "Overwatch",
     "titre": "🔞[Fofo] Entre papote et éclat de fun!! / !discord !clip !kitsune !zic 🔞",
     "depuis": "2026-12-30T08:25:52Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilyth_minerva-440x248.jpg"
@@ -1308,5 +1302,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-30T09:07:41.771Z"
+ "maj": "2026-12-30T10:07:41.579Z"
 }
