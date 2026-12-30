@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2154,
+  "heuresLive30": 2155,
   "followsGagnes30": 562,
   "periode": {
    "du": "2026-11-30",
@@ -77,7 +77,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Abyssal Lapidary",
+    "titre": "Abyssal Lapidary : Un Des pierres, gemmes et.... une renommé dans ce monde ?",
+    "depuis": "2026-12-30T12:58:03Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -215,7 +221,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 7,
+    "viewers": 12,
     "jeu": "Toto's Journey",
     "titre": "🐣 Toto est de retour… et cette fois, c'est la grande aventure !",
     "depuis": "2026-12-30T11:04:13Z",
@@ -515,7 +521,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Petit Planet",
+    "titre": "FR_VT-  du chill puis TFT go try la maj",
+    "depuis": "2026-12-30T13:02:41Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
+   },
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -870,7 +882,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-25",
-   "live": null,
+   "live": {
+    "viewers": 7,
+    "jeu": "Stardew Valley",
+    "titre": "Stardew Valley / Dernier stream de l'année & on drague à la ferme !!!!!!!! !discord !regles !don",
+    "depuis": "2026-12-30T12:23:32Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_melpastelplay-440x248.jpg"
+   },
    "premierStream": "2026-03-26",
    "succes": [
     {
@@ -1284,5 +1302,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-30T12:07:41.225Z"
+ "maj": "2026-12-30T13:07:45.263Z"
 }
