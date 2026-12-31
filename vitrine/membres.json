@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2170,
+  "heuresLive30": 2176,
   "followsGagnes30": 564,
   "periode": {
    "du": "2026-12-01",
@@ -52,7 +52,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
+    "viewers": 12,
     "jeu": "Just Chatting",
     "titre": "🎆⭐Réveillon tous ensemble❤️🎆",
     "depuis": "2026-12-31T12:56:41Z",
@@ -302,7 +302,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 9,
+    "viewers": 7,
     "jeu": "Super Mario Party Jamboree",
     "titre": "🎉SPÉCIAL NOUVEL AN ! !Réseaux",
     "depuis": "2026-12-31T15:05:50Z",
@@ -366,13 +366,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-09",
-   "live": {
-    "viewers": 2,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "[FR] [DDV] Disney Dreamlight Valley",
-    "depuis": "2026-12-31T12:06:32Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evodp-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-10",
    "succes": [
     {
@@ -421,7 +415,7 @@
    "staff": false,
    "depuis": "2026-12-18",
    "live": {
-    "viewers": 3,
+    "viewers": 2,
     "jeu": "Assassin's Creed Odyssey",
     "titre": "[ Assassin's Creed Odyssey ]  On reprend nos aventures grecques !",
     "depuis": "2026-12-31T14:55:49Z",
@@ -445,7 +439,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-09",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Gartic Phone",
+    "titre": "soiré jeux pour le nouvel ans, gartic phone puis among us",
+    "depuis": "2026-12-31T16:37:43Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
+   },
    "premierStream": "2026-06-01",
    "succes": [
     {
@@ -630,7 +630,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 12,
+    "jeu": "Just Chatting",
+    "titre": "LIVE SPECIAL 🎉 : On fête ensemble la fin de l'année 2026 ✨(Music, Jeux, Discussion & Fall Guys) ! | React émission TV & docus Y",
+    "depuis": "2026-12-31T16:37:05Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_laelya_-440x248.jpg"
+   },
    "premierStream": "2025-10-10",
    "succes": [],
    "jeux": [
@@ -1220,7 +1226,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 20,
+    "viewers": 28,
     "jeu": "Petit Planet",
     "titre": "On récup quelques conneries avant de passer à la suite!",
     "depuis": "2026-12-31T14:13:54Z",
@@ -1339,5 +1345,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-31T16:07:41.765Z"
+ "maj": "2026-12-31T17:07:44.077Z"
 }
