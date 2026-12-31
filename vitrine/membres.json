@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2176,
+  "heuresLive30": 2183,
   "followsGagnes30": 564,
   "periode": {
    "du": "2026-12-01",
@@ -52,8 +52,8 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 12,
-    "jeu": "Just Chatting",
+    "viewers": 16,
+    "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
     "titre": "🎆⭐Réveillon tous ensemble❤️🎆",
     "depuis": "2026-12-31T12:56:41Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
@@ -302,7 +302,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 7,
+    "viewers": 5,
     "jeu": "Super Mario Party Jamboree",
     "titre": "🎉SPÉCIAL NOUVEL AN ! !Réseaux",
     "depuis": "2026-12-31T15:05:50Z",
@@ -414,13 +414,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-18",
-   "live": {
-    "viewers": 2,
-    "jeu": "Assassin's Creed Odyssey",
-    "titre": "[ Assassin's Creed Odyssey ]  On reprend nos aventures grecques !",
-    "depuis": "2026-12-31T14:55:49Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
@@ -440,7 +434,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 4,
+    "viewers": 5,
     "jeu": "Gartic Phone",
     "titre": "soiré jeux pour le nouvel ans, gartic phone puis among us",
     "depuis": "2026-12-31T16:37:43Z",
@@ -541,13 +535,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 18,
-    "jeu": "R.E.P.O.",
-    "titre": "FR_VT-  Du R.E.P.O pour le dernier Stream de l'année 2026",
-    "depuis": "2026-12-31T13:04:00Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -569,8 +557,8 @@
    "jeux": [
     "Petit Planet",
     "Fortnite",
-    "Moon Sweepers",
     "R.E.P.O.",
+    "Moon Sweepers",
     "Tidy Up Christmas Shop"
    ],
    "clip": {
@@ -631,7 +619,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 12,
+    "viewers": 15,
     "jeu": "Just Chatting",
     "titre": "LIVE SPECIAL 🎉 : On fête ensemble la fin de l'année 2026 ✨(Music, Jeux, Discussion & Fall Guys) ! | React émission TV & docus Y",
     "depuis": "2026-12-31T16:37:05Z",
@@ -1226,7 +1214,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 28,
+    "viewers": 33,
     "jeu": "Petit Planet",
     "titre": "On récup quelques conneries avant de passer à la suite!",
     "depuis": "2026-12-31T14:13:54Z",
@@ -1345,5 +1333,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-31T17:07:44.077Z"
+ "maj": "2026-12-31T18:07:48.407Z"
 }
