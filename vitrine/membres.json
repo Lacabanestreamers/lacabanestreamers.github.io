@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2157,
+  "heuresLive30": 2163,
   "followsGagnes30": 564,
   "periode": {
    "du": "2026-12-01",
@@ -52,7 +52,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 16,
+    "viewers": 19,
     "jeu": "Disney Dreamlight Valley",
     "titre": "🎆⭐Réveillon tous ensemble❤️🎆",
     "depuis": "2026-12-31T12:56:41Z",
@@ -302,10 +302,10 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 10,
+    "viewers": 9,
     "jeu": "Splatoon 3",
     "titre": "🎉SPÉCIAL NOUVEL AN ! !Réseaux",
-    "depuis": "2026-12-31T13:00:53Z",
+    "depuis": "2026-12-31T15:05:50Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
    },
    "premierStream": "2024-08-12",
@@ -317,8 +317,8 @@
     }
    ],
    "jeux": [
-    "Minecraft",
     "Splatoon 3",
+    "Minecraft",
     "Animal Crossing: New Horizons",
     "The Survivalists",
     "Tomodachi Life: Living the Dream"
@@ -367,7 +367,7 @@
    "staff": false,
    "depuis": "2026-10-09",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] [DDV] Disney Dreamlight Valley",
     "depuis": "2026-12-31T12:06:32Z",
@@ -420,7 +420,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-18",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "Assassin's Creed Odyssey",
+    "titre": "[ Assassin's Creed Odyssey ]  On reprend nos aventures grecques !",
+    "depuis": "2026-12-31T14:55:49Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
+   },
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
@@ -692,13 +698,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-12-31",
-   "live": {
-    "viewers": 1,
-    "jeu": "The Last Spell",
-    "titre": "Le VRAI Plante vs Zombies ⚔️❤️‍🔥 The Last Spell - DLC Elfes - Apocalypse 16 - Nuit 5/10",
-    "depuis": "2026-12-31T12:27:34Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lepetitcoeur-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1089,7 +1089,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 14,
+    "viewers": 15,
     "jeu": "The Sims 4",
     "titre": "THE SIMS 4 [FR] | Episode 25 : Mariaaaaaaage et Lune de Miel ? Et un 7ème ?! Noooon ! Dernier stream de l'année 🏠| !perfectlife !agathe",
     "depuis": "2026-12-31T12:00:53Z",
@@ -1225,7 +1225,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": null,
+   "live": {
+    "viewers": 17,
+    "jeu": "Petit Planet",
+    "titre": "On récup quelques conneries avant de passer à la suite!",
+    "depuis": "2026-12-31T14:13:54Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [
     {
@@ -1339,5 +1345,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-31T14:07:46.241Z"
+ "maj": "2026-12-31T15:07:57.274Z"
 }
