@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2136,
+  "heuresLive30": 2137,
   "followsGagnes30": 546,
   "periode": {
    "du": "2026-12-01",
@@ -25,10 +25,10 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 7,
-    "jeu": "Outer Wilds",
-    "titre": "Outer Wild/PS5",
-    "depuis": "2026-12-31T00:56:20Z",
+    "viewers": 11,
+    "jeu": "Rocket League",
+    "titre": "Rocket League/PS5",
+    "depuis": "2026-12-31T02:12:17Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
    },
    "premierStream": null,
@@ -1292,5 +1292,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-31T02:08:36.384Z"
+ "maj": "2026-12-31T02:27:26.639Z"
 }
