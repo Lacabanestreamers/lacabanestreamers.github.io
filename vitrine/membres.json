@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2199,
+  "heuresLive30": 2205,
   "followsGagnes30": 576,
   "periode": {
    "du": "2026-12-01",
@@ -52,7 +52,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 17,
+    "viewers": 15,
     "jeu": "Among Us",
     "titre": "🎆⭐Réveillon tous ensemble❤️🎆",
     "depuis": "2026-12-31T12:56:41Z",
@@ -70,8 +70,8 @@
     "Disney Dreamlight Valley",
     "Just Chatting",
     "It Takes Two",
-    "Overwatch",
-    "Among Us"
+    "Among Us",
+    "Overwatch"
    ],
    "clip": null
   },
@@ -302,7 +302,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 6,
+    "viewers": 5,
     "jeu": "Among Us",
     "titre": "🎉SPÉCIAL NOUVEL AN ! !Réseaux",
     "depuis": "2026-12-31T15:05:50Z",
@@ -452,8 +452,8 @@
     "R.E.P.O.",
     "Overwatch",
     "PRAGMATA",
-    "DinoBones: Tidy Up the Museum",
-    "Among Us"
+    "Among Us",
+    "DinoBones: Tidy Up the Museum"
    ],
    "clip": null
   },
@@ -1156,7 +1156,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 7,
+    "viewers": 5,
     "jeu": "PAYDAY 3",
     "titre": "[PC]  Les voleurs des renard du chaos sont de sorti | / | !serveur | !discord",
     "depuis": "2026-12-31T20:35:20Z",
@@ -1201,13 +1201,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-16",
-   "live": {
-    "viewers": 2,
-    "jeu": "PEAK",
-    "titre": "Petit live de fin d'année :D  Rinka la scout escalade les sommets en robe :3",
-    "depuis": "2026-12-31T20:03:07Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinka_henbyou-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-06-23",
    "succes": [],
    "jeux": [
@@ -1226,7 +1220,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 18,
+    "viewers": 23,
     "jeu": "Shift at Midnight",
     "titre": "Soirée en amoureux <3 Ft @celticrobin",
     "depuis": "2026-12-31T14:13:54Z",
@@ -1345,5 +1339,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-31T21:07:43.001Z"
+ "maj": "2026-12-31T22:07:44.529Z"
 }
