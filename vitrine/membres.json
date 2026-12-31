@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2188,
+  "heuresLive30": 2193,
   "followsGagnes30": 576,
   "periode": {
    "du": "2026-12-01",
@@ -52,8 +52,8 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
-    "jeu": "Just Chatting",
+    "viewers": 16,
+    "jeu": "Among Us",
     "titre": "🎆⭐Réveillon tous ensemble❤️🎆",
     "depuis": "2026-12-31T12:56:41Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
@@ -302,7 +302,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 9,
+    "viewers": 8,
     "jeu": "Just Chatting",
     "titre": "🎉SPÉCIAL NOUVEL AN ! !Réseaux",
     "depuis": "2026-12-31T15:05:50Z",
@@ -435,8 +435,8 @@
    "depuis": "2026-12-09",
    "live": {
     "viewers": 3,
-    "jeu": "Just Chatting",
-    "titre": "soiré jeux pour le nouvel ans,mini jeux anime puis among us",
+    "jeu": "Among Us",
+    "titre": "soiré jeux pour le nouvel ans, among us",
     "depuis": "2026-12-31T16:37:43Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
    },
@@ -624,7 +624,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 14,
+    "viewers": 13,
     "jeu": "Just Chatting",
     "titre": "LIVE SPECIAL 🎉 : On fête ensemble la fin de l'année 2026 ✨(Music, Jeux, Discussion & Fall Guys) ! | React émission TV & docus Y",
     "depuis": "2026-12-31T16:37:05Z",
@@ -1201,7 +1201,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-16",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "PEAK",
+    "titre": "Petit live de fin d'année :D  Rinka la scout escalade les sommets en robe :3",
+    "depuis": "2026-12-31T20:03:07Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinka_henbyou-440x248.jpg"
+   },
    "premierStream": "2025-06-23",
    "succes": [],
    "jeux": [
@@ -1219,9 +1225,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 25,
-    "jeu": "Just Chatting",
-    "titre": "sketchs avant la soirée jeux!",
+    "viewers": 20,
+    "jeu": "Shift at Midnight",
+    "titre": "Soirée en amoureux <3 Ft @celticrobin",
     "depuis": "2026-12-31T14:13:54Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1338,5 +1344,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-31T19:07:40.545Z"
+ "maj": "2026-12-31T20:07:41.162Z"
 }
