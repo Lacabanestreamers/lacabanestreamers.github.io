@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2145,
+  "heuresLive30": 2147,
   "followsGagnes30": 564,
   "periode": {
    "du": "2026-12-01",
@@ -354,7 +354,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-09",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "[FR] [DDV] Disney Dreamlight Valley",
+    "depuis": "2026-12-31T12:06:32Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evodp-440x248.jpg"
+   },
    "premierStream": "2024-08-10",
    "succes": [
     {
@@ -643,7 +649,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 31,
+    "viewers": 27,
     "jeu": "Petit Planet",
     "titre": "🌙 DROP 🌟 | Objectif : finir 2026 RICHE 💸 | Farm & chill 🌱 | !rs !discord",
     "depuis": "2026-12-31T06:40:30Z",
@@ -674,13 +680,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 5,
-    "jeu": "Disney Dreamlight Valley",
-    "titre": "🐰Retour chez mickey et ses amis",
-    "depuis": "2026-12-31T08:37:49Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_liiapin-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2022-04-19",
    "succes": [
     {
@@ -1054,7 +1054,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "The Sims 4",
+    "titre": "THE SIMS 4 [FR] | Episode 24 : Agathe accouche, aménagement de la chambre de bébé et enfin on ce mari ! 🏠| !perfectlife !agathe",
+    "depuis": "2026-12-31T12:00:53Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
+   },
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1299,5 +1305,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-31T11:07:46.275Z"
+ "maj": "2026-12-31T12:07:44.672Z"
 }
