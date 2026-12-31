@@ -7,8 +7,8 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2183,
-  "followsGagnes30": 564,
+  "heuresLive30": 2188,
+  "followsGagnes30": 576,
   "periode": {
    "du": "2026-12-01",
    "au": "2026-12-31"
@@ -52,8 +52,8 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 16,
-    "jeu": "Scentkeeper: Tidy Up the Perfume Archive!",
+    "viewers": 17,
+    "jeu": "Just Chatting",
     "titre": "🎆⭐Réveillon tous ensemble❤️🎆",
     "depuis": "2026-12-31T12:56:41Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
@@ -434,7 +434,7 @@
    "staff": false,
    "depuis": "2026-12-09",
    "live": {
-    "viewers": 5,
+    "viewers": 3,
     "jeu": "Gartic Phone",
     "titre": "soiré jeux pour le nouvel ans, gartic phone puis among us",
     "depuis": "2026-12-31T16:37:43Z",
@@ -540,6 +540,11 @@
    "succes": [
     {
      "type": "palier",
+     "palier": 600,
+     "date": "2026-12-31"
+    },
+    {
+     "type": "palier",
      "palier": 550,
      "date": "2026-12-09"
     },
@@ -619,7 +624,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 15,
+    "viewers": 14,
     "jeu": "Just Chatting",
     "titre": "LIVE SPECIAL 🎉 : On fête ensemble la fin de l'année 2026 ✨(Music, Jeux, Discussion & Fall Guys) ! | React émission TV & docus Y",
     "depuis": "2026-12-31T16:37:05Z",
@@ -1214,7 +1219,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 33,
+    "viewers": 28,
     "jeu": "Petit Planet",
     "titre": "On récup quelques conneries avant de passer à la suite!",
     "depuis": "2026-12-31T14:13:54Z",
@@ -1333,5 +1338,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-31T18:07:48.407Z"
+ "maj": "2026-12-31T18:36:11.810Z"
 }
