@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2139,
+  "heuresLive30": 2142,
   "followsGagnes30": 564,
   "periode": {
    "du": "2026-12-01",
@@ -265,7 +265,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 6,
+    "viewers": 12,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27) Derniers golds avant la nouvelle année ?",
     "depuis": "2026-12-31T08:00:55Z",
@@ -649,7 +649,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 28,
+    "viewers": 31,
     "jeu": "Petit Planet",
     "titre": "🌙 DROP 🌟 | Objectif : finir 2026 RICHE 💸 | Farm & chill 🌱 | !rs !discord",
     "depuis": "2026-12-31T06:40:30Z",
@@ -681,7 +681,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 4,
+    "viewers": 2,
     "jeu": "Disney Dreamlight Valley",
     "titre": "🐰Retour chez mickey et ses amis",
     "depuis": "2026-12-31T08:37:49Z",
@@ -1305,5 +1305,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-31T09:07:45.626Z"
+ "maj": "2026-12-31T10:07:47.283Z"
 }
