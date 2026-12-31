@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2163,
+  "heuresLive30": 2170,
   "followsGagnes30": 564,
   "periode": {
    "du": "2026-12-01",
@@ -52,8 +52,8 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 19,
-    "jeu": "Disney Dreamlight Valley",
+    "viewers": 13,
+    "jeu": "Just Chatting",
     "titre": "🎆⭐Réveillon tous ensemble❤️🎆",
     "depuis": "2026-12-31T12:56:41Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
@@ -303,7 +303,7 @@
    "depuis": "2026-09-27",
    "live": {
     "viewers": 9,
-    "jeu": "Splatoon 3",
+    "jeu": "Super Mario Party Jamboree",
     "titre": "🎉SPÉCIAL NOUVEL AN ! !Réseaux",
     "depuis": "2026-12-31T15:05:50Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
@@ -367,7 +367,7 @@
    "staff": false,
    "depuis": "2026-10-09",
    "live": {
-    "viewers": 3,
+    "viewers": 2,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] [DDV] Disney Dreamlight Valley",
     "depuis": "2026-12-31T12:06:32Z",
@@ -421,7 +421,7 @@
    "staff": false,
    "depuis": "2026-12-18",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "Assassin's Creed Odyssey",
     "titre": "[ Assassin's Creed Odyssey ]  On reprend nos aventures grecques !",
     "depuis": "2026-12-31T14:55:49Z",
@@ -542,7 +542,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 19,
+    "viewers": 18,
     "jeu": "R.E.P.O.",
     "titre": "FR_VT-  Du R.E.P.O pour le dernier Stream de l'année 2026",
     "depuis": "2026-12-31T13:04:00Z",
@@ -1088,13 +1088,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-26",
-   "live": {
-    "viewers": 15,
-    "jeu": "The Sims 4",
-    "titre": "THE SIMS 4 [FR] | Episode 25 : Mariaaaaaaage et Lune de Miel ? Et un 7ème ?! Noooon ! Dernier stream de l'année 🏠| !perfectlife !agathe",
-    "depuis": "2026-12-31T12:00:53Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-09-10",
    "succes": [
     {
@@ -1226,7 +1220,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 17,
+    "viewers": 20,
     "jeu": "Petit Planet",
     "titre": "On récup quelques conneries avant de passer à la suite!",
     "depuis": "2026-12-31T14:13:54Z",
@@ -1345,5 +1339,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-31T15:07:57.274Z"
+ "maj": "2026-12-31T16:07:41.765Z"
 }
