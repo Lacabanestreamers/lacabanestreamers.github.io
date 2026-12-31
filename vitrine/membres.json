@@ -51,7 +51,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 10,
+    "jeu": "Just Chatting",
+    "titre": "🎆⭐Réveillon tous ensemble❤️🎆",
+    "depuis": "2026-12-31T12:56:41Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
+   },
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -295,7 +301,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": null,
+   "live": {
+    "viewers": 5,
+    "jeu": "Splatoon 3",
+    "titre": "🎉SPÉCIAL NOUVEL AN ! !Réseaux",
+    "depuis": "2026-12-31T13:00:53Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
+   },
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -523,7 +535,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "R.E.P.O.",
+    "titre": "FR_VT-  Du R.E.P.O pour le dernier Stream de l'année 2026",
+    "depuis": "2026-12-31T13:04:00Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hyroshimaeu-440x248.jpg"
+   },
    "premierStream": "2026-02-01",
    "succes": [
     {
@@ -649,7 +667,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 30,
+    "viewers": 36,
     "jeu": "Petit Planet",
     "titre": "🌙 DROP 🌟 | Objectif : finir 2026 RICHE 💸 | Farm & chill 🌱 | !rs !discord",
     "depuis": "2026-12-31T06:40:30Z",
@@ -680,7 +698,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-12-31",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "The Last Spell",
+    "titre": "Le VRAI Plante vs Zombies ⚔️❤️‍🔥 The Last Spell - DLC Elfes - Apocalypse 16 - Nuit 5/10",
+    "depuis": "2026-12-31T12:27:34Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lepetitcoeur-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [],
@@ -1069,9 +1093,9 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 6,
+    "viewers": 11,
     "jeu": "The Sims 4",
-    "titre": "THE SIMS 4 [FR] | Episode 24 : Agathe accouche, aménagement de la chambre de bébé et enfin on ce mari ! 🏠| !perfectlife !agathe",
+    "titre": "THE SIMS 4 [FR] | Episode 25 : Mariaaaaaaage et Lune de Miel ? Et un 7ème ?! Noooon ! Dernier stream de l'année 🏠| !perfectlife !agathe",
     "depuis": "2026-12-31T12:00:53Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_p_xline_-440x248.jpg"
    },
@@ -1319,5 +1343,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-31T12:10:29.488Z"
+ "maj": "2026-12-31T13:07:44.442Z"
 }
