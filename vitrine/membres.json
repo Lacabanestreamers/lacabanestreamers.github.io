@@ -7,11 +7,11 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2138,
-  "followsGagnes30": 546,
+  "heuresLive30": 2139,
+  "followsGagnes30": 564,
   "periode": {
    "du": "2026-12-01",
-   "au": "2026-12-30"
+   "au": "2026-12-31"
   }
  },
  "agenda": [],
@@ -166,8 +166,8 @@
     }
    ],
    "jeux": [
-    "VALORANT",
     "Mithril",
+    "VALORANT",
     "Pave the Universe",
     "7 Days to Die",
     "Punch The Walls"
@@ -236,9 +236,9 @@
    "jeux": [
     "Petit Planet",
     "The Wolf Among Us Remastered",
-    "Scentkeeper: Tidy Up the Perfume Archive!",
     "CRACK",
-    "Disney Dreamlight Valley"
+    "Disney Dreamlight Valley",
+    "The Sims 4"
    ],
    "clip": null
   },
@@ -264,7 +264,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-17",
-   "live": null,
+   "live": {
+    "viewers": 6,
+    "jeu": "Warframe",
+    "titre": "[Warframe](MR27) Derniers golds avant la nouvelle année ?",
+    "depuis": "2026-12-31T08:00:55Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_detectiverenard-440x248.jpg"
+   },
    "premierStream": "2026-03-09",
    "succes": [
     {
@@ -484,8 +490,8 @@
     "Special Events",
     "Tavern Talk",
     "The Veil Express",
-    "Scentkeeper: Tidy Up the Perfume Archive!",
-    "Granny: Escape Together"
+    "Granny: Escape Together",
+    "Invokyr"
    ],
    "clip": null
   },
@@ -643,7 +649,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 17,
+    "viewers": 28,
     "jeu": "Petit Planet",
     "titre": "🌙 DROP 🌟 | Objectif : finir 2026 RICHE 💸 | Farm & chill 🌱 | !rs !discord",
     "depuis": "2026-12-31T06:40:30Z",
@@ -674,7 +680,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "🐰Retour chez mickey et ses amis",
+    "depuis": "2026-12-31T08:37:49Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_liiapin-440x248.jpg"
+   },
    "premierStream": "2022-04-19",
    "succes": [
     {
@@ -724,8 +736,8 @@
     }
    ],
    "jeux": [
-    "R.E.P.O.",
     "Overwatch",
+    "R.E.P.O.",
     "FINAL FANTASY XIV ONLINE",
     "Dead by Daylight",
     "It Takes Two"
@@ -785,7 +797,13 @@
    "depuis": "2026-10-26",
    "live": null,
    "premierStream": "2025-10-29",
-   "succes": [],
+   "succes": [
+    {
+     "type": "palier",
+     "palier": 400,
+     "date": "2026-12-31"
+    }
+   ],
    "jeux": [
     "Sons of the Forest",
     "Phasmophobia",
@@ -841,7 +859,6 @@
     "Curious Expedition",
     "Dungeon of the Endless",
     "Ravenswatch",
-    "Planet Crafter",
     "Besiege"
    ],
    "clip": null
@@ -945,7 +962,6 @@
    "premierStream": "2024-12-03",
    "succes": [],
    "jeux": [
-    "Minecraft",
     "Just Chatting"
    ],
    "clip": null
@@ -963,7 +979,6 @@
    "succes": [],
    "jeux": [
     "The Sims 4",
-    "Powder Park",
     "Kholat",
     "Cat Mail Co."
    ],
@@ -1107,7 +1122,6 @@
    "premierStream": "2023-03-23",
    "succes": [],
    "jeux": [
-    "World of Warcraft",
     "The Witcher 3: Wild Hunt Remastered"
    ],
    "clip": null
@@ -1165,7 +1179,6 @@
    "succes": [],
    "jeux": [
     "Species: Unknown",
-    "GRAIN ROT",
     "R.E.P.O."
    ],
    "clip": null
@@ -1202,7 +1215,7 @@
     "Special Events",
     "Just Chatting",
     "Just Place It: Tidy Up the Cozy House",
-    "Scentkeeper: Tidy Up the Perfume Archive!"
+    "Adorable Adventures"
    ],
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/ScrumptiousPeacefulHareCharlietheUnicorn-sf0_se9crAhVs1ud",
@@ -1292,5 +1305,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-31T07:07:48.293Z"
+ "maj": "2026-12-31T09:07:45.626Z"
 }
