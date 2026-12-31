@@ -52,7 +52,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 17,
+    "viewers": 13,
     "jeu": "Just Chatting",
     "titre": "🎆⭐Réveillon tous ensemble❤️🎆",
     "depuis": "2026-12-31T12:56:41Z",
@@ -302,8 +302,8 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 5,
-    "jeu": "Super Mario Party Jamboree",
+    "viewers": 9,
+    "jeu": "Just Chatting",
     "titre": "🎉SPÉCIAL NOUVEL AN ! !Réseaux",
     "depuis": "2026-12-31T15:05:50Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
@@ -435,8 +435,8 @@
    "depuis": "2026-12-09",
    "live": {
     "viewers": 3,
-    "jeu": "Gartic Phone",
-    "titre": "soiré jeux pour le nouvel ans, gartic phone puis among us",
+    "jeu": "Just Chatting",
+    "titre": "soiré jeux pour le nouvel ans,mini jeux anime puis among us",
     "depuis": "2026-12-31T16:37:43Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_foxylike14-440x248.jpg"
    },
@@ -1219,9 +1219,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 28,
-    "jeu": "Petit Planet",
-    "titre": "On récup quelques conneries avant de passer à la suite!",
+    "viewers": 25,
+    "jeu": "Just Chatting",
+    "titre": "sketchs avant la soirée jeux!",
     "depuis": "2026-12-31T14:13:54Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1338,5 +1338,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-31T18:36:11.810Z"
+ "maj": "2026-12-31T19:07:40.545Z"
 }
