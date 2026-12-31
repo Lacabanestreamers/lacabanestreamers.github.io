@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2150,
+  "heuresLive30": 2157,
   "followsGagnes30": 564,
   "periode": {
    "du": "2026-12-01",
@@ -52,8 +52,8 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
-    "jeu": "Just Chatting",
+    "viewers": 16,
+    "jeu": "Disney Dreamlight Valley",
     "titre": "🎆⭐Réveillon tous ensemble❤️🎆",
     "depuis": "2026-12-31T12:56:41Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
@@ -302,7 +302,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 5,
+    "viewers": 10,
     "jeu": "Splatoon 3",
     "titre": "🎉SPÉCIAL NOUVEL AN ! !Réseaux",
     "depuis": "2026-12-31T13:00:53Z",
@@ -367,7 +367,7 @@
    "staff": false,
    "depuis": "2026-10-09",
    "live": {
-    "viewers": 1,
+    "viewers": 2,
     "jeu": "Disney Dreamlight Valley",
     "titre": "[FR] [DDV] Disney Dreamlight Valley",
     "depuis": "2026-12-31T12:06:32Z",
@@ -536,7 +536,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 19,
     "jeu": "R.E.P.O.",
     "titre": "FR_VT-  Du R.E.P.O pour le dernier Stream de l'année 2026",
     "depuis": "2026-12-31T13:04:00Z",
@@ -564,8 +564,8 @@
     "Petit Planet",
     "Fortnite",
     "Moon Sweepers",
-    "Tidy Up Christmas Shop",
-    "Valheim"
+    "R.E.P.O.",
+    "Tidy Up Christmas Shop"
    ],
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/TrustworthyTrappedGaurMikeHogu-eCFoHyJNuQ0twEN4",
@@ -666,13 +666,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": {
-    "viewers": 36,
-    "jeu": "Petit Planet",
-    "titre": "🌙 DROP 🌟 | Objectif : finir 2026 RICHE 💸 | Farm & chill 🌱 | !rs !discord",
-    "depuis": "2026-12-31T06:40:30Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-05-12",
    "succes": [
     {
@@ -707,7 +701,9 @@
    },
    "premierStream": null,
    "succes": [],
-   "jeux": [],
+   "jeux": [
+    "The Last Spell"
+   ],
    "clip": null
   },
   {
@@ -1093,7 +1089,7 @@
    "staff": false,
    "depuis": "2026-09-26",
    "live": {
-    "viewers": 11,
+    "viewers": 14,
     "jeu": "The Sims 4",
     "titre": "THE SIMS 4 [FR] | Episode 25 : Mariaaaaaaage et Lune de Miel ? Et un 7ème ?! Noooon ! Dernier stream de l'année 🏠| !perfectlife !agathe",
     "depuis": "2026-12-31T12:00:53Z",
@@ -1343,5 +1339,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-31T13:07:44.442Z"
+ "maj": "2026-12-31T14:07:46.241Z"
 }
