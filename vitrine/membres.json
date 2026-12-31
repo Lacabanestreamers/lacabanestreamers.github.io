@@ -7,7 +7,7 @@
   "membres": 54,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2142,
+  "heuresLive30": 2145,
   "followsGagnes30": 564,
   "periode": {
    "du": "2026-12-01",
@@ -265,7 +265,7 @@
    "staff": false,
    "depuis": "2026-10-17",
    "live": {
-    "viewers": 12,
+    "viewers": 14,
     "jeu": "Warframe",
     "titre": "[Warframe](MR27) Derniers golds avant la nouvelle année ?",
     "depuis": "2026-12-31T08:00:55Z",
@@ -664,8 +664,8 @@
     }
    ],
    "jeux": [
-    "Aniimo",
     "Petit Planet",
+    "Aniimo",
     "Disney Dreamlight Valley",
     "Enshrouded",
     "Heart of Altai"
@@ -681,7 +681,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 2,
+    "viewers": 5,
     "jeu": "Disney Dreamlight Valley",
     "titre": "🐰Retour chez mickey et ses amis",
     "depuis": "2026-12-31T08:37:49Z",
@@ -1305,5 +1305,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-31T10:07:47.283Z"
+ "maj": "2026-12-31T10:34:22.285Z"
 }
