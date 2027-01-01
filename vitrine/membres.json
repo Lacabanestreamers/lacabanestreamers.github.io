@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2166,
+  "heuresLive30": 2167,
   "followsGagnes30": 574,
   "periode": {
    "du": "2026-12-02",
@@ -648,7 +648,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 17,
+    "viewers": 21,
     "jeu": "Aniimo",
     "titre": "🌙 DROP 🌟 | 2027, la chasse reprend ! 🥚 | Farm Prismana & chasse aux œufs | !rs !discord",
     "depuis": "2027-01-01T07:14:25Z",
@@ -1304,5 +1304,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T08:03:34.831Z"
+ "maj": "2027-01-01T08:07:46.256Z"
 }
