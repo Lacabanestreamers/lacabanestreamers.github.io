@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2188,
+  "heuresLive30": 2191,
   "followsGagnes30": 576,
   "periode": {
    "du": "2026-12-02",
@@ -763,7 +763,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 12,
+    "viewers": 5,
     "jeu": "ROB RUN",
     "titre": "WIPE ACTIVÉ ! On repart de ZÉRO, mais on va tout détruire !",
     "depuis": "2027-01-01T13:42:03Z",
@@ -1025,7 +1025,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 3,
     "jeu": "American Truck Simulator",
     "titre": "🦊 Bonsoir les Foxy ! Bonne année 2027 à tous ! 🥳 On démarre l'année sur les routes américaines ! Sur HaulMP!!",
     "depuis": "2027-01-01T19:00:02Z",
@@ -1036,7 +1036,8 @@
    "jeux": [
     "World of Warcraft",
     "Euro Truck Simulator 2",
-    "Disney Dreamlight Valley"
+    "Disney Dreamlight Valley",
+    "American Truck Simulator"
    ],
    "clip": null
   },
@@ -1207,7 +1208,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 13,
+    "viewers": 17,
     "jeu": "Petit Planet",
     "titre": "On s'planète le petit? (ça ne veut rien dire si?)",
     "depuis": "2027-01-01T13:34:47Z",
@@ -1319,5 +1320,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T19:07:45.422Z"
+ "maj": "2027-01-01T20:07:40.626Z"
 }
