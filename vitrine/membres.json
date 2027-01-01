@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2154,
+  "heuresLive30": 2158,
   "followsGagnes30": 564,
   "periode": {
    "du": "2026-12-02",
@@ -52,7 +52,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 12,
+    "viewers": 13,
     "jeu": "Hogwarts Legacy",
     "titre": "🎆⭐Réveillon tous ensemble❤️🎆 Go on commence le Vlight RP",
     "depuis": "2026-12-31T12:56:41Z",
@@ -302,8 +302,8 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 10,
-    "jeu": "Animal Crossing: New Horizons",
+    "viewers": 8,
+    "jeu": "Just Chatting",
     "titre": "🎉SPÉCIAL NOUVEL AN ! !Réseaux",
     "depuis": "2026-12-31T15:05:50Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
@@ -1213,13 +1213,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 13,
-    "jeu": "Shift at Midnight",
-    "titre": "Soirée en amoureux <3 Ft @celticrobin",
-    "depuis": "2026-12-31T14:13:54Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1333,5 +1327,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T00:07:41.848Z"
+ "maj": "2027-01-01T00:17:18.424Z"
 }
