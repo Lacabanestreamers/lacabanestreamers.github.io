@@ -7,11 +7,11 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2165,
-  "followsGagnes30": 564,
+  "heuresLive30": 2166,
+  "followsGagnes30": 574,
   "periode": {
    "du": "2026-12-02",
-   "au": "2026-12-31"
+   "au": "2027-01-01"
   }
  },
  "agenda": [],
@@ -117,8 +117,8 @@
    "premierStream": "2021-12-06",
    "succes": [],
    "jeux": [
-    "Invokyr",
-    "OVERDUE"
+    "OVERDUE",
+    "Invokyr"
    ],
    "clip": null
   },
@@ -485,7 +485,7 @@
     "Tavern Talk",
     "The Veil Express",
     "Granny: Escape Together",
-    "Invokyr"
+    "PEAK"
    ],
    "clip": null
   },
@@ -621,13 +621,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": {
-    "viewers": 9,
-    "jeu": "Hogwarts Legacy",
-    "titre": "🏰✨Hogwarts Legacy 🪄DIRECTION POUDLARD ! Une nouvelle aventure commence !🎮🪎",
-    "depuis": "2027-01-01T02:06:16Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -653,7 +647,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": null,
+   "live": {
+    "viewers": 17,
+    "jeu": "Aniimo",
+    "titre": "🌙 DROP 🌟 | 2027, la chasse reprend ! 🥚 | Farm Prismana & chasse aux œufs | !rs !discord",
+    "depuis": "2027-01-01T07:14:25Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
+   },
    "premierStream": "2025-05-12",
    "succes": [
     {
@@ -705,8 +705,7 @@
     }
    ],
    "jeux": [
-    "Disney Dreamlight Valley",
-    "Games + Demos"
+    "Disney Dreamlight Valley"
    ],
    "clip": {
     "url": "https://www.twitch.tv/liiapin/clip/RamshackleLuckyWalrusFrankerZ-iK2d3ESVyy7dzi9B",
@@ -746,8 +745,8 @@
    ],
    "jeux": [
     "Overwatch",
-    "R.E.P.O.",
     "FINAL FANTASY XIV ONLINE",
+    "R.E.P.O.",
     "Dead by Daylight",
     "It Takes Two"
    ],
@@ -777,9 +776,7 @@
      "date": "2026-10-28"
     }
    ],
-   "jeux": [
-    "ROB RUN"
-   ],
+   "jeux": [],
    "clip": null
   },
   {
@@ -916,8 +913,8 @@
    "jeux": [
     "Stardew Valley",
     "Poppy Playtime",
-    "Poppy Playtime: Chapter 4 - Safe Haven",
-    "MECCHA CHAMELEON"
+    "MECCHA CHAMELEON",
+    "Poppy Playtime: Chapter 4 - Safe Haven"
    ],
    "clip": null
   },
@@ -1030,8 +1027,7 @@
    "jeux": [
     "World of Warcraft",
     "Euro Truck Simulator 2",
-    "Disney Dreamlight Valley",
-    "American Truck Simulator"
+    "Disney Dreamlight Valley"
    ],
    "clip": null
   },
@@ -1308,5 +1304,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T07:07:42.905Z"
+ "maj": "2027-01-01T08:03:34.831Z"
 }
