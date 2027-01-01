@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2194,
+  "heuresLive30": 2197,
   "followsGagnes30": 576,
   "periode": {
    "du": "2026-12-02",
@@ -52,9 +52,9 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 17,
-    "jeu": "Hogwarts Legacy",
-    "titre": "⭐On continue la fête du 1er!❤️  Vlight RP avec Luna⭐",
+    "viewers": 10,
+    "jeu": "Konbini Cleanup",
+    "titre": "⭐On continue la fête du 1er!❤️",
     "depuis": "2027-01-01T20:25:19Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
    },
@@ -769,7 +769,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 9,
+    "viewers": 6,
     "jeu": "ROB RUN",
     "titre": "WIPE ACTIVÉ ! On repart de ZÉRO, mais on va tout détruire !",
     "depuis": "2027-01-01T13:42:03Z",
@@ -1031,7 +1031,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 1,
     "jeu": "Euro Truck Simulator 2",
     "titre": "🦊 Bonsoir les Foxy ! Bonne année 2027 à tous ! 🥳 on repart avec le volvo ! Sur HaulMP!!",
     "depuis": "2027-01-01T19:00:02Z",
@@ -1320,5 +1320,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T21:07:39.528Z"
+ "maj": "2027-01-01T22:07:42.542Z"
 }
