@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2150,
+  "heuresLive30": 2154,
   "followsGagnes30": 564,
   "periode": {
    "du": "2026-12-02",
@@ -53,8 +53,8 @@
    "depuis": "2026-09-20",
    "live": {
     "viewers": 12,
-    "jeu": "Just Chatting",
-    "titre": "🎆⭐Réveillon tous ensemble❤️🎆",
+    "jeu": "Hogwarts Legacy",
+    "titre": "🎆⭐Réveillon tous ensemble❤️🎆 Go on commence le Vlight RP",
     "depuis": "2026-12-31T12:56:41Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
    },
@@ -1150,7 +1150,7 @@
    "staff": false,
    "depuis": "2026-12-11",
    "live": {
-    "viewers": 7,
+    "viewers": 5,
     "jeu": "PAYDAY 3",
     "titre": "[PC]  Les voleurs des renard du chaos sont de sorti | / | !serveur | !discord",
     "depuis": "2026-12-31T20:35:20Z",
@@ -1214,7 +1214,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 21,
+    "viewers": 13,
     "jeu": "Shift at Midnight",
     "titre": "Soirée en amoureux <3 Ft @celticrobin",
     "depuis": "2026-12-31T14:13:54Z",
@@ -1333,5 +1333,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2026-12-31T23:07:43.953Z"
+ "maj": "2027-01-01T00:07:41.848Z"
 }
