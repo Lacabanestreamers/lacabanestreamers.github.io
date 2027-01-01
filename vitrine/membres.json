@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2179,
+  "heuresLive30": 2183,
   "followsGagnes30": 572,
   "periode": {
    "du": "2026-12-02",
@@ -77,20 +77,14 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-11-22",
-   "live": {
-    "viewers": 4,
-    "jeu": "Anime Master",
-    "titre": "Anime Master : 2027 porteuse de chance ? Bonne année à tous",
-    "depuis": "2027-01-01T13:22:38Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ameflech-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
     "Windblown",
+    "Anime Master",
     "Among Us",
     "Marvel Rivals",
-    "Anime Master",
     "R.E.P.O."
    ],
    "clip": null
@@ -409,7 +403,7 @@
    "staff": false,
    "depuis": "2026-12-18",
    "live": {
-    "viewers": 3,
+    "viewers": 2,
     "jeu": "Assassin's Creed Odyssey",
     "titre": "[ Assassin's Creed Odyssey ] Kassandra on est là ! On parcourt la Grèce et ses merveilles <3",
     "depuis": "2027-01-01T14:53:38Z",
@@ -418,8 +412,8 @@
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
-    "Professor Layton and the New World of Steam",
     "Assassin's Creed Odyssey",
+    "Professor Layton and the New World of Steam",
     "Pokémon Pokopia",
     "Just Chatting",
     "Lego & Brickbuilding"
@@ -775,7 +769,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 2,
+    "viewers": 6,
     "jeu": "ROB RUN",
     "titre": "WIPE ACTIVÉ ! On repart de ZÉRO, mais on va tout détruire !",
     "depuis": "2027-01-01T13:42:03Z",
@@ -1213,9 +1207,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 21,
-    "jeu": "Handymen Together",
-    "titre": "On déménage! #handymentogether #keymailer",
+    "viewers": 20,
+    "jeu": "Streets Ahead: City Builder",
+    "titre": "ça construit sec par ici! #streetsahead_citybuilder #keymailer",
     "depuis": "2027-01-01T13:34:47Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1325,5 +1319,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T16:07:51.907Z"
+ "maj": "2027-01-01T16:34:28.709Z"
 }
