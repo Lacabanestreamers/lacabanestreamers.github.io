@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2197,
+  "heuresLive30": 2200,
   "followsGagnes30": 576,
   "periode": {
    "du": "2026-12-02",
@@ -52,7 +52,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 9,
     "jeu": "Konbini Cleanup",
     "titre": "⭐On continue la fête du 1er!❤️",
     "depuis": "2027-01-01T20:25:19Z",
@@ -769,7 +769,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 6,
+    "viewers": 7,
     "jeu": "ROB RUN",
     "titre": "WIPE ACTIVÉ ! On repart de ZÉRO, mais on va tout détruire !",
     "depuis": "2027-01-01T13:42:03Z",
@@ -1320,5 +1320,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T22:07:42.542Z"
+ "maj": "2027-01-01T22:39:27.563Z"
 }
