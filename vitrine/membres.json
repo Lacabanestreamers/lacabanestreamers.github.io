@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2168,
+  "heuresLive30": 2170,
   "followsGagnes30": 574,
   "periode": {
    "du": "2026-12-02",
@@ -403,8 +403,8 @@
    "staff": false,
    "depuis": "2026-12-18",
    "live": {
-    "viewers": 4,
-    "jeu": "Just Chatting",
+    "viewers": 2,
+    "jeu": "Lego & Brickbuilding",
     "titre": "[ Lego ] On commence l'année en douceur avec un petit lego comme on les aime !!!!! La gameboy <3<3<3",
     "depuis": "2027-01-01T09:21:00Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
@@ -654,7 +654,7 @@
    "staff": false,
    "depuis": "2026-12-04",
    "live": {
-    "viewers": 44,
+    "viewers": 56,
     "jeu": "Petit Planet",
     "titre": "🌙 DROP 🌟 | 2027, on commence riche ! 💸 | Farm, déco & exploration | !rs !discord",
     "depuis": "2027-01-01T08:09:19Z",
@@ -1310,5 +1310,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T10:07:44.159Z"
+ "maj": "2027-01-01T11:07:43.336Z"
 }
