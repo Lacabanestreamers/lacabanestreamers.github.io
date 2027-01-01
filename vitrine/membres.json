@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2183,
+  "heuresLive30": 2186,
   "followsGagnes30": 572,
   "periode": {
    "du": "2026-12-02",
@@ -402,13 +402,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-18",
-   "live": {
-    "viewers": 2,
-    "jeu": "Assassin's Creed Odyssey",
-    "titre": "[ Assassin's Creed Odyssey ] Kassandra on est là ! On parcourt la Grèce et ses merveilles <3",
-    "depuis": "2027-01-01T14:53:38Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
@@ -769,7 +763,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 17,
     "jeu": "ROB RUN",
     "titre": "WIPE ACTIVÉ ! On repart de ZÉRO, mais on va tout détruire !",
     "depuis": "2027-01-01T13:42:03Z",
@@ -1207,7 +1201,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 20,
+    "viewers": 14,
     "jeu": "Streets Ahead: City Builder",
     "titre": "ça construit sec par ici! #streetsahead_citybuilder #keymailer",
     "depuis": "2027-01-01T13:34:47Z",
@@ -1319,5 +1313,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T17:07:39.763Z"
+ "maj": "2027-01-01T18:07:44.801Z"
 }
