@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2172,
+  "heuresLive30": 2175,
   "followsGagnes30": 572,
   "periode": {
    "du": "2026-12-02",
@@ -78,7 +78,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 3,
+    "viewers": 2,
     "jeu": "Anime Master",
     "titre": "Anime Master : 2027 porteuse de chance ? Bonne année à tous",
     "depuis": "2027-01-01T13:22:38Z",
@@ -90,8 +90,8 @@
     "Windblown",
     "Among Us",
     "Marvel Rivals",
-    "R.E.P.O.",
-    "FINAL FANTASY XIV ONLINE"
+    "Anime Master",
+    "R.E.P.O."
    ],
    "clip": null
   },
@@ -408,7 +408,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-18",
-   "live": null,
+   "live": {
+    "viewers": 3,
+    "jeu": "Assassin's Creed Odyssey",
+    "titre": "[ Assassin's Creed Odyssey ] Kassandra on est là ! On parcourt la Grèce et ses merveilles <3",
+    "depuis": "2027-01-01T14:53:38Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
+   },
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
@@ -783,7 +789,9 @@
      "date": "2026-10-28"
     }
    ],
-   "jeux": [],
+   "jeux": [
+    "ROB RUN"
+   ],
    "clip": null
   },
   {
@@ -1205,7 +1213,7 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 14,
+    "viewers": 22,
     "jeu": "Coffee Talk: Episode 2 - Hibiscus & Butterfly",
     "titre": "On s'talk au café! #CoffeeTalkEp2 #keymailer",
     "depuis": "2027-01-01T13:34:47Z",
@@ -1317,5 +1325,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T14:07:40.512Z"
+ "maj": "2027-01-01T15:07:46.356Z"
 }
