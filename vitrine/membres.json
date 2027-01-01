@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2162,
+  "heuresLive30": 2163,
   "followsGagnes30": 564,
   "periode": {
    "du": "2026-12-02",
@@ -622,7 +622,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 3,
+    "viewers": 6,
     "jeu": "Hogwarts Legacy",
     "titre": "🏰✨Hogwarts Legacy 🪄DIRECTION POUDLARD ! Une nouvelle aventure commence !🎮🪎",
     "depuis": "2027-01-01T02:06:16Z",
@@ -1308,5 +1308,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T04:07:43.156Z"
+ "maj": "2027-01-01T05:07:42.939Z"
 }
