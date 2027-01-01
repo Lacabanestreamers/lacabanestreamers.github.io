@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2158,
+  "heuresLive30": 2160,
   "followsGagnes30": 564,
   "periode": {
    "du": "2026-12-02",
@@ -51,13 +51,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 14,
-    "jeu": "Hogwarts Legacy",
-    "titre": "🎆⭐Réveillon tous ensemble❤️🎆 Go on commence le Vlight RP",
-    "depuis": "2026-12-31T12:56:41Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -301,13 +295,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-27",
-   "live": {
-    "viewers": 7,
-    "jeu": "Just Chatting",
-    "titre": "🎉SPÉCIAL NOUVEL AN ! !Réseaux",
-    "depuis": "2026-12-31T15:05:50Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elegaming__-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-08-12",
    "succes": [
     {
@@ -400,7 +388,7 @@
    "clip": {
     "url": "https://www.twitch.tv/ewillia_/clip/SteamySplendidKiwiKappaPride-lLb8Cp0WJmWaNpil",
     "titre": "Lawh et les cartes",
-    "vues": 24,
+    "vues": 28,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/aaf7f937-20bd-4926-a595-7c02654f5685/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-27",
     "duree": 41
@@ -563,7 +551,7 @@
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/TrustworthyTrappedGaurMikeHogu-eCFoHyJNuQ0twEN4",
     "titre": "1er top 1 avec Ahri 3",
-    "vues": 1,
+    "vues": 3,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f8285d5d-b2ef-4655-bbfe-919852746c06/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-30",
     "duree": 29
@@ -633,7 +621,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Hogwarts Legacy",
+    "titre": "🏰✨Hogwarts Legacy 🪄DIRECTION POUDLARD ! Une nouvelle aventure commence !🎮🪎",
+    "depuis": "2027-01-01T02:06:16Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -760,7 +754,7 @@
    "clip": {
     "url": "https://www.twitch.tv/lilyth_minerva/clip/DependableObeseTrollUnSane-Z7HDdwfu1uSTW4_3",
     "titre": "🔞[⛄Badge de noël⛄] On survie avec les renard du chaos !! Entre papote et éclat de fun!! / !discord ",
-    "vues": 10,
+    "vues": 12,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/529f897d-dfca-4596-b091-1f1f84816bab/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-28",
     "duree": 30
@@ -825,12 +819,12 @@
     "Minecraft"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/lylu_live/clip/SpotlessRamshackleTubersDerp-tNg3XaeuHUwX3pH1",
-    "titre": "la collection de despe",
-    "vues": 3,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e4458f58-ddc4-4ccc-9e0d-9fedb7898592/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-27",
-    "duree": 30
+    "url": "https://www.twitch.tv/lylu_live/clip/CredulousEndearingFiddleheadsChefFrank-r69oWzr_LIKjkvSa",
+    "titre": "WzBot CLIP | La chasse est ouverte ! PHASMO Ft @calo_vt @tyroze_tv !clip !lurk !discord (by lylu_liv",
+    "vues": 4,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1883e1bb-fb51-4f05-aac3-3c057f44300b/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-30",
+    "duree": 60
    }
   },
   {
@@ -896,7 +890,7 @@
    "clip": {
     "url": "https://www.twitch.tv/melanisounours/clip/DarlingCaringBulgogiWow-gLyPNXTNkZ9ufI2I",
     "titre": "WzBot CLIP | ✨Stream CHAT-ritatif pour l'association qui a recueilli Ratchet ! JOYEUX  (by nabelle_)",
-    "vues": 6,
+    "vues": 8,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0b1d90e1-4f66-4f2b-9b38-5845ac550c5b/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-27",
     "duree": 60
@@ -1236,7 +1230,7 @@
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/ScrumptiousPeacefulHareCharlietheUnicorn-sf0_se9crAhVs1ud",
     "titre": "Tests de Noël! On chill et on est pas réveillés x) #theparkkeeperfirstdays #keymailer",
-    "vues": 20,
+    "vues": 21,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f6e517c2-1fbd-4333-af2b-1f4e845bf814/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-25",
     "duree": 30
@@ -1305,14 +1299,7 @@
     "Dead by Daylight",
     "Just Chatting"
    ],
-   "clip": {
-    "url": "https://www.twitch.tv/yukaho_35/clip/CleanStrongSkunkBlargNaut-IObP-0_MJ7Omjcpp",
-    "titre": "la trappe",
-    "vues": 3,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9d03ce53-46c3-46e0-9f81-51fdccc8320f/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-24",
-    "duree": 30
-   }
+   "clip": null
   }
  ],
  "reussitesJours": 15,
@@ -1321,5 +1308,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T01:07:51.374Z"
+ "maj": "2027-01-01T02:07:44.606Z"
 }
