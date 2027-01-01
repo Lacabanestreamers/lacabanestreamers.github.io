@@ -7,8 +7,8 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2170,
-  "followsGagnes30": 574,
+  "heuresLive30": 2172,
+  "followsGagnes30": 572,
   "periode": {
    "du": "2026-12-02",
    "au": "2027-01-01"
@@ -402,20 +402,15 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-18",
-   "live": {
-    "viewers": 2,
-    "jeu": "Lego & Brickbuilding",
-    "titre": "[ Lego ] On commence l'année en douceur avec un petit lego comme on les aime !!!!! La gameboy <3<3<3",
-    "depuis": "2027-01-01T09:21:00Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
     "Professor Layton and the New World of Steam",
     "Assassin's Creed Odyssey",
     "Pokémon Pokopia",
-    "Just Chatting"
+    "Just Chatting",
+    "Lego & Brickbuilding"
    ],
    "clip": null
   },
@@ -653,13 +648,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-04",
-   "live": {
-    "viewers": 56,
-    "jeu": "Petit Planet",
-    "titre": "🌙 DROP 🌟 | 2027, on commence riche ! 💸 | Farm, déco & exploration | !rs !discord",
-    "depuis": "2027-01-01T08:09:19Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lapetiteanie-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-05-12",
    "succes": [
     {
@@ -1310,5 +1299,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T11:07:43.336Z"
+ "maj": "2027-01-01T12:07:44.832Z"
 }
