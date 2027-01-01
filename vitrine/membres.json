@@ -7,8 +7,8 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2186,
-  "followsGagnes30": 572,
+  "heuresLive30": 2188,
+  "followsGagnes30": 576,
   "periode": {
    "du": "2026-12-02",
    "au": "2027-01-01"
@@ -763,7 +763,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 17,
+    "viewers": 12,
     "jeu": "ROB RUN",
     "titre": "WIPE ACTIVÉ ! On repart de ZÉRO, mais on va tout détruire !",
     "depuis": "2027-01-01T13:42:03Z",
@@ -1024,7 +1024,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": null,
+   "live": {
+    "viewers": 2,
+    "jeu": "American Truck Simulator",
+    "titre": "🦊 Bonsoir les Foxy ! Bonne année 2027 à tous ! 🥳 On démarre l'année sur les routes américaines ! Sur HaulMP!!",
+    "depuis": "2027-01-01T19:00:02Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
+   },
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1201,9 +1207,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 14,
-    "jeu": "Streets Ahead: City Builder",
-    "titre": "ça construit sec par ici! #streetsahead_citybuilder #keymailer",
+    "viewers": 13,
+    "jeu": "Petit Planet",
+    "titre": "On s'planète le petit? (ça ne veut rien dire si?)",
     "depuis": "2027-01-01T13:34:47Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1313,5 +1319,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T18:07:44.801Z"
+ "maj": "2027-01-01T19:07:45.422Z"
 }
