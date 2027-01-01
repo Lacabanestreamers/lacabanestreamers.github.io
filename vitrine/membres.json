@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2175,
+  "heuresLive30": 2179,
   "followsGagnes30": 572,
   "periode": {
    "du": "2026-12-02",
@@ -78,7 +78,7 @@
    "staff": false,
    "depuis": "2026-11-22",
    "live": {
-    "viewers": 2,
+    "viewers": 4,
     "jeu": "Anime Master",
     "titre": "Anime Master : 2027 porteuse de chance ? Bonne année à tous",
     "depuis": "2027-01-01T13:22:38Z",
@@ -775,7 +775,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 2,
     "jeu": "ROB RUN",
     "titre": "WIPE ACTIVÉ ! On repart de ZÉRO, mais on va tout détruire !",
     "depuis": "2027-01-01T13:42:03Z",
@@ -1213,9 +1213,9 @@
    "staff": false,
    "depuis": "2026-10-27",
    "live": {
-    "viewers": 22,
-    "jeu": "Coffee Talk: Episode 2 - Hibiscus & Butterfly",
-    "titre": "On s'talk au café! #CoffeeTalkEp2 #keymailer",
+    "viewers": 21,
+    "jeu": "Handymen Together",
+    "titre": "On déménage! #handymentogether #keymailer",
     "depuis": "2027-01-01T13:34:47Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
    },
@@ -1325,5 +1325,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T15:07:46.356Z"
+ "maj": "2027-01-01T16:07:51.907Z"
 }
