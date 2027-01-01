@@ -52,7 +52,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
+    "viewers": 14,
     "jeu": "Hogwarts Legacy",
     "titre": "🎆⭐Réveillon tous ensemble❤️🎆 Go on commence le Vlight RP",
     "depuis": "2026-12-31T12:56:41Z",
@@ -302,7 +302,7 @@
    "staff": false,
    "depuis": "2026-09-27",
    "live": {
-    "viewers": 8,
+    "viewers": 7,
     "jeu": "Just Chatting",
     "titre": "🎉SPÉCIAL NOUVEL AN ! !Réseaux",
     "depuis": "2026-12-31T15:05:50Z",
@@ -1149,13 +1149,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-11",
-   "live": {
-    "viewers": 5,
-    "jeu": "PAYDAY 3",
-    "titre": "[PC]  Les voleurs des renard du chaos sont de sorti | / | !serveur | !discord",
-    "depuis": "2026-12-31T20:35:20Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ravencroc-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2023-01-17",
    "succes": [],
    "jeux": [
@@ -1327,5 +1321,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T00:17:18.424Z"
+ "maj": "2027-01-01T01:07:51.374Z"
 }
