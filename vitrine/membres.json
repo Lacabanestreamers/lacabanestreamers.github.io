@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 10,
-  "heuresLive30": 2191,
+  "heuresLive30": 2194,
   "followsGagnes30": 576,
   "periode": {
    "du": "2026-12-02",
@@ -51,7 +51,13 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 17,
+    "jeu": "Hogwarts Legacy",
+    "titre": "⭐On continue la fête du 1er!❤️  Vlight RP avec Luna⭐",
+    "depuis": "2027-01-01T20:25:19Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
+   },
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -763,7 +769,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 5,
+    "viewers": 9,
     "jeu": "ROB RUN",
     "titre": "WIPE ACTIVÉ ! On repart de ZÉRO, mais on va tout détruire !",
     "depuis": "2027-01-01T13:42:03Z",
@@ -1026,8 +1032,8 @@
    "depuis": "2026-10-15",
    "live": {
     "viewers": 3,
-    "jeu": "American Truck Simulator",
-    "titre": "🦊 Bonsoir les Foxy ! Bonne année 2027 à tous ! 🥳 On démarre l'année sur les routes américaines ! Sur HaulMP!!",
+    "jeu": "Euro Truck Simulator 2",
+    "titre": "🦊 Bonsoir les Foxy ! Bonne année 2027 à tous ! 🥳 on repart avec le volvo ! Sur HaulMP!!",
     "depuis": "2027-01-01T19:00:02Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
    },
@@ -1207,13 +1213,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-27",
-   "live": {
-    "viewers": 17,
-    "jeu": "Petit Planet",
-    "titre": "On s'planète le petit? (ça ne veut rien dire si?)",
-    "depuis": "2027-01-01T13:34:47Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakkiel-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [
     {
@@ -1320,5 +1320,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T20:07:40.626Z"
+ "maj": "2027-01-01T21:07:39.528Z"
 }
