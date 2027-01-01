@@ -6,11 +6,11 @@
  "chiffres": {
   "membres": 55,
   "affilies": 50,
-  "nouveaux30": 10,
-  "heuresLive30": 2200,
-  "followsGagnes30": 576,
+  "nouveaux30": 9,
+  "heuresLive30": 2129,
+  "followsGagnes30": 593,
   "periode": {
-   "du": "2026-12-02",
+   "du": "2026-12-03",
    "au": "2027-01-01"
   }
  },
@@ -769,7 +769,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 7,
+    "viewers": 5,
     "jeu": "ROB RUN",
     "titre": "WIPE ACTIVÉ ! On repart de ZÉRO, mais on va tout détruire !",
     "depuis": "2027-01-01T13:42:03Z",
@@ -1320,5 +1320,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T22:39:27.563Z"
+ "maj": "2027-01-01T23:07:42.617Z"
 }
