@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2135,
+  "heuresLive30": 2139,
   "followsGagnes30": 593,
   "periode": {
    "du": "2026-12-03",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 4,
+    "viewers": 15,
     "jeu": "Rocket League",
     "titre": "Rocket League/PS5",
     "depuis": "2027-01-02T01:00:54Z",
@@ -43,7 +43,7 @@
    "clip": {
     "url": "https://www.twitch.tv/alf_de_melmac/clip/MistyAgreeableBottleMrDestructoid-STuc5zXI7osxhlmY",
     "titre": "Puzzle de la Lune Quantique: Yanfire est un génie!",
-    "vues": 11,
+    "vues": 14,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/82de84a8-bebf-4da9-b8ea-f8be9b369b5a/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-28",
     "duree": 42
@@ -57,13 +57,7 @@
    "type": "affiliate",
    "staff": true,
    "depuis": "2026-09-20",
-   "live": {
-    "viewers": 4,
-    "jeu": "Konbini Cleanup",
-    "titre": "⭐On continue la fête du 1er!❤️",
-    "depuis": "2027-01-01T20:25:19Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aly0806-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-03-29",
    "succes": [
     {
@@ -99,7 +93,14 @@
     "Marvel Rivals",
     "R.E.P.O."
    ],
-   "clip": null
+   "clip": {
+    "url": "https://www.twitch.tv/ameflech/clip/SillySmallStarTF2John-m6PTPKI9Ci7DCIvJ",
+    "titre": "Anime Master pull de la VF Natsu Dragneel",
+    "vues": 14,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/346bbb9e-e9a1-4b9a-b102-6c8c193d279b/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2027-01-01",
+    "duree": 60
+   }
   },
   {
    "login": "angels_mch",
@@ -324,12 +325,12 @@
     "Tomodachi Life: Living the Dream"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/elegaming__/clip/JoyousAntediluvianClipsmomBrainSlug-e2HzNAGbctLXkLhI",
-    "titre": "dégustation d'un arbre",
+    "url": "https://www.twitch.tv/elegaming__/clip/SlickCharmingReubenTBTacoLeft-SKPJ9W0ZmjwEncMR",
+    "titre": "Bah alors Nanou ?🤣🤣🤣 1/2",
     "vues": 3,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/01cfef6e-5b62-4ff4-86c6-24506cf1b40e/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-30",
-    "duree": 7
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/aa669c8a-1465-420e-bcf4-2f00a50f4483/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2027-01-01",
+    "duree": 60
    }
   },
   {
@@ -400,7 +401,7 @@
    "clip": {
     "url": "https://www.twitch.tv/ewillia_/clip/SteamySplendidKiwiKappaPride-lLb8Cp0WJmWaNpil",
     "titre": "Lawh et les cartes",
-    "vues": 28,
+    "vues": 31,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/aaf7f937-20bd-4926-a595-7c02654f5685/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-27",
     "duree": 41
@@ -564,7 +565,7 @@
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/TrustworthyTrappedGaurMikeHogu-eCFoHyJNuQ0twEN4",
     "titre": "1er top 1 avec Ahri 3",
-    "vues": 3,
+    "vues": 4,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f8285d5d-b2ef-4655-bbfe-919852746c06/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-30",
     "duree": 29
@@ -634,7 +635,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-26",
-   "live": null,
+   "live": {
+    "viewers": 0,
+    "jeu": "Hogwarts Legacy",
+    "titre": "🏰✨Hogwarts Legacy 🪄DIRECTION POUDLARD ! On continue !🎮🪎",
+    "depuis": "2027-01-02T02:07:13Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lagonbleu_976-440x248.jpg"
+   },
    "premierStream": "2027-08-31",
    "succes": [
     {
@@ -775,7 +782,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 4,
+    "viewers": 2,
     "jeu": "ROB RUN",
     "titre": "WIPE ACTIVÉ ! On repart de ZÉRO, mais on va tout détruire !",
     "depuis": "2027-01-01T13:42:03Z",
@@ -833,7 +840,7 @@
    "clip": {
     "url": "https://www.twitch.tv/lylu_live/clip/CredulousEndearingFiddleheadsChefFrank-r69oWzr_LIKjkvSa",
     "titre": "WzBot CLIP | La chasse est ouverte ! PHASMO Ft @calo_vt @tyroze_tv !clip !lurk !discord (by lylu_liv",
-    "vues": 4,
+    "vues": 5,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1883e1bb-fb51-4f05-aac3-3c057f44300b/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-30",
     "duree": 60
@@ -902,7 +909,7 @@
    "clip": {
     "url": "https://www.twitch.tv/melanisounours/clip/DarlingCaringBulgogiWow-gLyPNXTNkZ9ufI2I",
     "titre": "WzBot CLIP | ✨Stream CHAT-ritatif pour l'association qui a recueilli Ratchet ! JOYEUX  (by nabelle_)",
-    "vues": 8,
+    "vues": 11,
     "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0b1d90e1-4f66-4f2b-9b38-5845ac550c5b/landscape/thumb/thumb-0000000000-480x272.jpg",
     "date": "2026-12-27",
     "duree": 60
@@ -1240,12 +1247,12 @@
     "Adorable Adventures"
    ],
    "clip": {
-    "url": "https://www.twitch.tv/sakkiel/clip/ScrumptiousPeacefulHareCharlietheUnicorn-sf0_se9crAhVs1ud",
-    "titre": "Tests de Noël! On chill et on est pas réveillés x) #theparkkeeperfirstdays #keymailer",
-    "vues": 21,
-    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f6e517c2-1fbd-4333-af2b-1f4e845bf814/landscape/thumb/thumb-0000000000-480x272.jpg",
-    "date": "2026-12-25",
-    "duree": 30
+    "url": "https://www.twitch.tv/sakkiel/clip/OilyExcitedBeeWoofer-Hsj79DHplXAIJDnJ",
+    "titre": "[TW spiders] Mais ça va pas le jeu?",
+    "vues": 13,
+    "vignette": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/39768dca-13ff-4e09-9519-4c3d644cd34b/landscape/thumb/thumb-0000000000-480x272.jpg",
+    "date": "2026-12-29",
+    "duree": 21
    }
   },
   {
@@ -1257,7 +1264,7 @@
    "staff": false,
    "depuis": "2026-09-28",
    "live": {
-    "viewers": 14,
+    "viewers": 9,
     "jeu": "Hogwarts Legacy",
     "titre": "🕯️[#3] VLIGHT RP - Edith Thornwick, Surveillante Serdaigle 🕯️!rs !discord",
     "depuis": "2027-01-02T00:11:32Z",
@@ -1326,5 +1333,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-02T01:07:41.090Z"
+ "maj": "2027-01-02T02:08:05.322Z"
 }
