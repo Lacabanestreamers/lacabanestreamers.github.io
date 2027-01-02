@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2148,
+  "heuresLive30": 2151,
   "followsGagnes30": 602,
   "periode": {
    "du": "2026-12-03",
@@ -409,7 +409,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-18",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "Lego & Brickbuilding",
+    "titre": "[ Lego ] On finit le lego Game Boy <3<3<3",
+    "depuis": "2027-01-02T09:37:53Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feyre_gin-440x248.jpg"
+   },
    "premierStream": "2024-10-18",
    "succes": [],
    "jeux": [
@@ -681,13 +687,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-12-31",
-   "live": {
-    "viewers": 1,
-    "jeu": "The Last Spell",
-    "titre": "100% esquive, 0% talent ⚔️❤️‍🔥 The Last Spell - DLC Elfes - Apocalypse 16 - Nuit 7/10",
-    "depuis": "2027-01-02T07:13:36Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lepetitcoeur-440x248.jpg"
-   },
+   "live": null,
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -704,7 +704,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 9,
+    "viewers": 12,
     "jeu": "Disney Dreamlight Valley",
     "titre": "🐰Retour chez mickey et ses amis",
     "depuis": "2027-01-02T08:32:13Z",
@@ -942,7 +942,7 @@
    "staff": false,
    "depuis": "2026-12-02",
    "live": {
-    "viewers": 4,
+    "viewers": 7,
     "jeu": "Dead by Daylight",
     "titre": "Le tueur me veut mais je ne suis pas disponible !",
     "depuis": "2027-01-02T08:33:55Z",
@@ -1330,5 +1330,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-02T09:07:39.721Z"
+ "maj": "2027-01-02T10:07:42.464Z"
 }
