@@ -7,8 +7,8 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2154,
-  "followsGagnes30": 602,
+  "heuresLive30": 2157,
+  "followsGagnes30": 604,
   "periode": {
    "du": "2026-12-03",
    "au": "2027-01-02"
@@ -704,7 +704,7 @@
    "staff": false,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 13,
+    "viewers": 14,
     "jeu": "Disney Dreamlight Valley",
     "titre": "🐰Retour chez mickey et ses amis",
     "depuis": "2027-01-02T08:32:13Z",
@@ -1330,5 +1330,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-02T11:07:45.249Z"
+ "maj": "2027-01-02T11:17:46.324Z"
 }
