@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2139,
+  "heuresLive30": 2143,
   "followsGagnes30": 593,
   "periode": {
    "du": "2026-12-03",
@@ -25,10 +25,10 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 15,
-    "jeu": "Rocket League",
-    "titre": "Rocket League/PS5",
-    "depuis": "2027-01-02T01:00:54Z",
+    "viewers": 13,
+    "jeu": "Under the Waves",
+    "titre": "Under the waves/PS5",
+    "depuis": "2027-01-02T02:46:27Z",
     "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
    },
    "premierStream": null,
@@ -636,7 +636,7 @@
    "staff": false,
    "depuis": "2026-10-26",
    "live": {
-    "viewers": 0,
+    "viewers": 2,
     "jeu": "Hogwarts Legacy",
     "titre": "🏰✨Hogwarts Legacy 🪄DIRECTION POUDLARD ! On continue !🎮🪎",
     "depuis": "2027-01-02T02:07:13Z",
@@ -653,8 +653,8 @@
    "jeux": [
     "Grand Theft Auto VI",
     "Games + Demos",
-    "VALORANT",
     "Path of Exile 2",
+    "VALORANT",
     "God of War Ragnarök"
    ],
    "clip": null
@@ -781,13 +781,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 2,
-    "jeu": "ROB RUN",
-    "titre": "WIPE ACTIVÉ ! On repart de ZÉRO, mais on va tout détruire !",
-    "depuis": "2027-01-01T13:42:03Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_luffishgaming-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2017-03-05",
    "succes": [
     {
@@ -1263,13 +1257,7 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-28",
-   "live": {
-    "viewers": 9,
-    "jeu": "Hogwarts Legacy",
-    "titre": "🕯️[#3] VLIGHT RP - Edith Thornwick, Surveillante Serdaigle 🕯️!rs !discord",
-    "depuis": "2027-01-02T00:11:32Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tata_gazouille-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-01-19",
    "succes": [
     {
@@ -1333,5 +1321,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-02T02:08:05.322Z"
+ "maj": "2027-01-02T03:07:42.842Z"
 }
