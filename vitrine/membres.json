@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2143,
+  "heuresLive30": 2145,
   "followsGagnes30": 593,
   "periode": {
    "du": "2026-12-03",
@@ -25,7 +25,7 @@
    "staff": false,
    "depuis": "2026-10-24",
    "live": {
-    "viewers": 13,
+    "viewers": 12,
     "jeu": "Under the Waves",
     "titre": "Under the waves/PS5",
     "depuis": "2027-01-02T02:46:27Z",
@@ -1321,5 +1321,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-02T03:07:42.842Z"
+ "maj": "2027-01-02T03:18:30.358Z"
 }
