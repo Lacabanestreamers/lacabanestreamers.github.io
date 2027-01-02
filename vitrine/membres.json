@@ -8,10 +8,10 @@
   "affilies": 50,
   "nouveaux30": 9,
   "heuresLive30": 2147,
-  "followsGagnes30": 593,
+  "followsGagnes30": 602,
   "periode": {
    "du": "2026-12-03",
-   "au": "2027-01-01"
+   "au": "2027-01-02"
   }
  },
  "agenda": [],
@@ -244,8 +244,8 @@
     "Petit Planet",
     "The Wolf Among Us Remastered",
     "CRACK",
-    "Disney Dreamlight Valley",
-    "The Sims 4"
+    "The Sims 4",
+    "S.O.N.A.R.: Submarine Operators Not Actually Ready"
    ],
    "clip": null
   },
@@ -316,7 +316,7 @@
     "Minecraft",
     "Animal Crossing: New Horizons",
     "The Survivalists",
-    "Tomodachi Life: Living the Dream"
+    "Pokémon Quest"
    ],
    "clip": {
     "url": "https://www.twitch.tv/elegaming__/clip/SlickCharmingReubenTBTacoLeft-SKPJ9W0ZmjwEncMR",
@@ -345,8 +345,8 @@
     }
    ],
    "jeux": [
-    "Disney Dreamlight Valley",
     "Art",
+    "Disney Dreamlight Valley",
     "Among Us",
     "Petit Planet",
     "R.E.P.O."
@@ -459,8 +459,8 @@
    "premierStream": "2023-06-06",
    "succes": [],
    "jeux": [
-    "World of Warcraft",
     "Hela: Of Mice & Magic",
+    "World of Warcraft",
     "Two & Two: Agents",
     "Koshmar: The Last Reverie"
    ],
@@ -553,8 +553,8 @@
     "Petit Planet",
     "Fortnite",
     "R.E.P.O.",
-    "Moon Sweepers",
-    "Tidy Up Christmas Shop"
+    "Tidy Up Christmas Shop",
+    "Valheim"
    ],
    "clip": {
     "url": "https://www.twitch.tv/hyroshimaeu/clip/TrustworthyTrappedGaurMikeHogu-eCFoHyJNuQ0twEN4",
@@ -681,7 +681,13 @@
    "type": "",
    "staff": false,
    "depuis": "2026-12-31",
-   "live": null,
+   "live": {
+    "viewers": 1,
+    "jeu": "The Last Spell",
+    "titre": "100% esquive, 0% talent ⚔️❤️‍🔥 The Last Spell - DLC Elfes - Apocalypse 16 - Nuit 7/10",
+    "depuis": "2027-01-02T07:13:36Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lepetitcoeur-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -841,7 +847,6 @@
    "succes": [],
    "jeux": [
     "Writing & Reading",
-    "Co-working & Studying",
     "Petit Planet",
     "Fortnite",
     "Just Chatting"
@@ -1054,7 +1059,6 @@
     }
    ],
    "jeux": [
-    "The Legend of Zelda: Ocarina of Time",
     "CRACK",
     "Scentkeeper: Tidy Up the Perfume Archive!",
     "The Veil Express",
@@ -1169,10 +1173,10 @@
    "succes": [],
    "jeux": [
     "Among Us",
-    "Cat Chaos Tidy Up",
     "R.E.P.O.",
     "Aquatic Store Simulator",
-    "Parisian Bistro Simulator"
+    "Parisian Bistro Simulator",
+    "Sort the Pandas"
    ],
    "clip": null
   },
@@ -1225,8 +1229,8 @@
     "Petit Planet",
     "Special Events",
     "Just Chatting",
-    "Just Place It: Tidy Up the Cozy House",
-    "Adorable Adventures"
+    "Adorable Adventures",
+    "Coffee Talk"
    ],
    "clip": {
     "url": "https://www.twitch.tv/sakkiel/clip/OilyExcitedBeeWoofer-Hsj79DHplXAIJDnJ",
@@ -1248,6 +1252,11 @@
    "live": null,
    "premierStream": "2025-01-19",
    "succes": [
+    {
+     "type": "palier",
+     "palier": 600,
+     "date": "2027-01-02"
+    },
     {
      "type": "palier",
      "palier": 550,
@@ -1309,5 +1318,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-02T05:07:45.154Z"
+ "maj": "2027-01-02T08:07:43.647Z"
 }
