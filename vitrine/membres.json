@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2132,
+  "heuresLive30": 2135,
   "followsGagnes30": 593,
   "periode": {
    "du": "2026-12-03",
@@ -24,7 +24,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-10-24",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Rocket League",
+    "titre": "Rocket League/PS5",
+    "depuis": "2027-01-02T01:00:54Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alf_de_melmac-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -52,7 +58,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 10,
+    "viewers": 4,
     "jeu": "Konbini Cleanup",
     "titre": "⭐On continue la fête du 1er!❤️",
     "depuis": "2027-01-01T20:25:19Z",
@@ -769,7 +775,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 3,
+    "viewers": 4,
     "jeu": "ROB RUN",
     "titre": "WIPE ACTIVÉ ! On repart de ZÉRO, mais on va tout détruire !",
     "depuis": "2027-01-01T13:42:03Z",
@@ -1030,13 +1036,7 @@
    "type": "",
    "staff": false,
    "depuis": "2026-10-15",
-   "live": {
-    "viewers": 3,
-    "jeu": "Euro Truck Simulator 2",
-    "titre": "🦊 Bonsoir les Foxy ! Bonne année 2027 à tous ! 🥳 on repart avec le volvo ! Sur HaulMP!!",
-    "depuis": "2027-01-01T19:00:02Z",
-    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nyxenfox-440x248.jpg"
-   },
+   "live": null,
    "premierStream": "2025-08-17",
    "succes": [],
    "jeux": [
@@ -1256,7 +1256,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-28",
-   "live": null,
+   "live": {
+    "viewers": 14,
+    "jeu": "Hogwarts Legacy",
+    "titre": "🕯️[#3] VLIGHT RP - Edith Thornwick, Surveillante Serdaigle 🕯️!rs !discord",
+    "depuis": "2027-01-02T00:11:32Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tata_gazouille-440x248.jpg"
+   },
    "premierStream": "2025-01-19",
    "succes": [
     {
@@ -1320,5 +1326,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-02T00:07:40.908Z"
+ "maj": "2027-01-02T01:07:41.090Z"
 }
