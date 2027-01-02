@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2147,
+  "heuresLive30": 2148,
   "followsGagnes30": 602,
   "periode": {
    "du": "2026-12-03",
@@ -703,7 +703,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-09-20",
-   "live": null,
+   "live": {
+    "viewers": 9,
+    "jeu": "Disney Dreamlight Valley",
+    "titre": "🐰Retour chez mickey et ses amis",
+    "depuis": "2027-01-02T08:32:13Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_liiapin-440x248.jpg"
+   },
    "premierStream": "2022-04-19",
    "succes": [
     {
@@ -935,7 +941,13 @@
    "type": "affiliate",
    "staff": false,
    "depuis": "2026-12-02",
-   "live": null,
+   "live": {
+    "viewers": 4,
+    "jeu": "Dead by Daylight",
+    "titre": "Le tueur me veut mais je ne suis pas disponible !",
+    "depuis": "2027-01-02T08:33:55Z",
+    "apercu": "https://static-cdn.jtvnw.net/previews-ttv/live_user_miilae-440x248.jpg"
+   },
    "premierStream": null,
    "succes": [],
    "jeux": [
@@ -1318,5 +1330,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-02T08:07:43.647Z"
+ "maj": "2027-01-02T09:07:39.721Z"
 }
