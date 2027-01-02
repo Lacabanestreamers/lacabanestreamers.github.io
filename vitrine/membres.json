@@ -7,7 +7,7 @@
   "membres": 55,
   "affilies": 50,
   "nouveaux30": 9,
-  "heuresLive30": 2129,
+  "heuresLive30": 2132,
   "followsGagnes30": 593,
   "periode": {
    "du": "2026-12-03",
@@ -52,7 +52,7 @@
    "staff": true,
    "depuis": "2026-09-20",
    "live": {
-    "viewers": 9,
+    "viewers": 10,
     "jeu": "Konbini Cleanup",
     "titre": "⭐On continue la fête du 1er!❤️",
     "depuis": "2027-01-01T20:25:19Z",
@@ -67,8 +67,8 @@
     }
    ],
    "jeux": [
-    "Disney Dreamlight Valley",
     "Just Chatting",
+    "Disney Dreamlight Valley",
     "It Takes Two",
     "Among Us",
     "Overwatch"
@@ -769,7 +769,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 5,
+    "viewers": 3,
     "jeu": "ROB RUN",
     "titre": "WIPE ACTIVÉ ! On repart de ZÉRO, mais on va tout détruire !",
     "depuis": "2027-01-01T13:42:03Z",
@@ -1031,7 +1031,7 @@
    "staff": false,
    "depuis": "2026-10-15",
    "live": {
-    "viewers": 1,
+    "viewers": 3,
     "jeu": "Euro Truck Simulator 2",
     "titre": "🦊 Bonsoir les Foxy ! Bonne année 2027 à tous ! 🥳 on repart avec le volvo ! Sur HaulMP!!",
     "depuis": "2027-01-01T19:00:02Z",
@@ -1320,5 +1320,5 @@
   "relais": "https://cabane-inscriptions.aulit.workers.dev",
   "clientId": "6k9f9c4ticoctec1u5yw9jauhsr2ru"
  },
- "maj": "2027-01-01T23:07:42.617Z"
+ "maj": "2027-01-02T00:07:40.908Z"
 }
